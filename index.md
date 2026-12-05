@@ -16,7 +16,7 @@ Watch: https://vimeo.com/1252817886 (no login needed). Built from the HOA's 1,01
 What it shows:
 
 - **$1,005,150 contract.** Its release terms shift the risk of damage to the 6 homes above the wall onto all 92 homeowners.
-- **Likely total cost: $2.8M–$3.5M or more.** $612K–$748K is spent before the first nail is drilled, plus a 10–15 year bank loan and unbudgeted grout, standby and coastal-permit costs.
+- **Total cost with financing: about $2.8M–$3.5M.** Since January 2024 the HOA has spent $612,692 on the wall ($748,049 counting the $135,357 wall deficit it carried into 2024), all before the first nail. Add Regent's $1.5 million estimate repaid over 10–15 years (about $2.1M–$2.7M with interest, assuming 7.5%–8.5%), plus costs the contract leaves out: drainage, extra grout and standby time. Paid in cash with no loan, it is still about $2.1M–$2.25M before any overruns.
 - **Settlement account: $644,641 down to $885.28.** In July 2022 the Board wrote that settlement money would go toward homeowner refunds.
 - **No City permits** for the polyurethane foam injected behind the wall in 2021.
 - **A $0 way out, for now.** The contract lets the HOA walk away at no cost if the project does not proceed (Item b), as long as it acts more than 14 days before an agreed start date; after that a 10% to 15% penalty applies (item n). The HOA could then choose a permanent fix: filling earth against the wall instead of drilling more nails, with public conservation funding.
