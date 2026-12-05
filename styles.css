@@ -676,6 +676,34 @@ a {
 	text-decoration: none;
 }
 
+/* About / Contact / Privacy */
+.text-page {
+	margin-top: -26px;
+	position: relative;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 14px;
+	padding: 28px 30px;
+	box-shadow: 0 12px 30px rgba(11, 22, 40, 0.12);
+	max-width: 820px;
+}
+
+.text-page h2 {
+	font-size: 20px;
+	font-weight: 800;
+	margin: 18px 0 6px;
+}
+
+.text-page h2:first-child {
+	margin-top: 0;
+}
+
+.text-page p {
+	font-size: 16px;
+	color: #1e293b;
+	margin-bottom: 10px;
+}
+
 /* Footer */
 .site-footer {
 	margin: 34px 0 44px;
