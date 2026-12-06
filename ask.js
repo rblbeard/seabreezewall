@@ -364,17 +364,20 @@
 			});
 		}
 
-		form.addEventListener("submit", (e) => {
-			e.preventDefault();
-			runQuery(input.value);
-		});
-
 		chips.forEach((chip) => {
 			chip.addEventListener("click", () => {
+				chips.forEach((c) => c.classList.remove("is-active"));
+				chip.classList.add("is-active");
 				const q = chip.dataset.q || chip.textContent || "";
 				input.value = q;
 				runQuery(q, chip.dataset.topic || "");
 			});
+		});
+
+		form.addEventListener("submit", (e) => {
+			e.preventDefault();
+			chips.forEach((c) => c.classList.remove("is-active"));
+			runQuery(input.value);
 		});
 
 		input.addEventListener("focus", () => getIndex(), { once: true });
