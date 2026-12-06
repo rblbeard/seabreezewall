@@ -1,0 +1,258 @@
+/**
+ * Cloudflare Worker: Grounded Q&A Search Bot for seabreezewall.org
+ * Retrieves top verbatim excerpts from /search-index.json and calls Gemini 2.5 Flash
+ * with strict citation-only grounding. Zero npm dependencies.
+ */
+
+const ALLOWED_ORIGINS = new Set([
+	"https://seabreezewall.org",
+	"https://www.seabreezewall.org",
+]);
+
+const STOP_WORDS = new Set([
+	"the", "and", "for", "that", "this", "with", "from", "are", "was", "were",
+	"have", "has", "had", "not", "but", "what", "when", "where", "which", "who",
+	"how", "why", "can", "could", "would", "should", "will", "about", "into",
+	"they", "them", "their", "our", "your", "you", "does", "did", "been", "being",
+	"more", "than", "then", "also", "just", "over", "under", "after", "before",
+]);
+
+const SYSTEM_PROMPT = [
+	"You are the document search assistant for seabreezewall.org, an independent California Seabreeze homeowner information site in Costa Mesa, CA.",
+	"STRICT RULES:",
+	"1. Answer ONLY using facts explicitly stated in the provided SOURCE EXCERPTS below. Never invent numbers, dates, names, or claims.",
+	"2. Keep answers clear, factual, neutral, and concise (3 to 6 sentences or short bullet points) in plain English for homeowners.",
+	"3. Cite your sources inline by document name and page number when available (for example: [Zimprich Engineering Letter, p. 1]).",
+	"4. Distinguish carefully between verified facts and possibilities (e.g., public conservation funding via MRCA/Prop 4 is possible/unexplored, not guaranteed; the 2024 settlement agreement has not been produced; ALC wrote 'possibly clogged').",
+	"5. Do not give legal advice. If asked a legal question, summarize only what the posted documents state and note that homeowners should consult a California attorney.",
+	"6. Never speculate about or accuse individuals beyond what is explicitly written in the posted public records.",
+	"7. If the provided excerpts do not answer the question, reply clearly: 'I could not find that in the documents currently posted on seabreezewall.org.'",
+].join("\n");
+
+let cachedIndex = null;
+let cachedAt = 0;
+const INDEX_TTL_MS = 10 * 60 * 1000;
+
+const rateBuckets = new Map();
+const RATE_LIMIT_MAX = 20;
+const RATE_WINDOW_MS = 10 * 60 * 1000;
+
+const isAllowedOrigin = (origin) => {
+	if (!origin) return false;
+	if (ALLOWED_ORIGINS.has(origin)) return true;
+	return /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
+};
+
+const corsHeaders = (origin) => ({
+	"Access-Control-Allow-Origin": isAllowedOrigin(origin) ? origin : "https://seabreezewall.org",
+	"Access-Control-Allow-Methods": "POST, OPTIONS",
+	"Access-Control-Allow-Headers": "Content-Type",
+	"Vary": "Origin",
+});
+
+const jsonResponse = (body, status, origin) =>
+	new Response(JSON.stringify(body), {
+		status,
+		headers: {
+			"Content-Type": "application/json; charset=utf-8",
+			...corsHeaders(origin),
+		},
+	});
+
+const checkRateLimit = (ip) => {
+	const now = Date.now();
+	const recent = (rateBuckets.get(ip) || []).filter((ts) => now - ts < RATE_WINDOW_MS);
+	if (recent.length >= RATE_LIMIT_MAX) {
+		rateBuckets.set(ip, recent);
+		return false;
+	}
+	recent.push(now);
+	rateBuckets.set(ip, recent);
+	return true;
+};
+
+const stem = (word) => {
+	if (word.length <= 4) return word;
+	return word.replace(/(ation|ition|ing|ied|ies|ed|es|s)$/, "") || word;
+};
+
+const tokenize = (text) =>
+	text
+		.toLowerCase()
+		.replace(/[^a-z0-9$%.-]+/g, " ")
+		.split(/\s+/)
+		.filter((t) => t.length >= 2 && !STOP_WORDS.has(t))
+		.map(stem);
+
+const loadIndex = async (env) => {
+	const now = Date.now();
+	if (cachedIndex && now - cachedAt < INDEX_TTL_MS) {
+		return cachedIndex;
+	}
+	const indexUrl = env.INDEX_URL || "https://seabreezewall.org/search-index.json";
+	const res = await fetch(indexUrl, { cf: { cacheTtl: 600 } });
+	if (!res.ok) {
+		throw new Error(`Failed to fetch search-index.json (${res.status})`);
+	}
+	const data = await res.json();
+	cachedIndex = data;
+	cachedAt = now;
+	return data;
+};
+
+const retrieveChunks = (chunks, question, limit = 8) => {
+	const qLower = question.toLowerCase().trim();
+	const qTokens = tokenize(question);
+	if (!qTokens.length) return [];
+
+	const scored = chunks
+		.map((chunk) => {
+			const hay = `${chunk.title} ${chunk.category} ${chunk.text}`.toLowerCase();
+			let score = 0;
+			let matchedTerms = 0;
+
+			for (const tok of qTokens) {
+				if (hay.includes(tok)) {
+					matchedTerms += 1;
+					const occurrences = hay.split(tok).length - 1;
+					score += 3 + Math.min(occurrences, 4);
+					if (chunk.title.toLowerCase().includes(tok)) {
+						score += 4;
+					}
+				}
+			}
+
+			if (qLower.length >= 6 && hay.includes(qLower)) {
+				score += 12;
+			}
+			if (chunk.id.startsWith("web-")) {
+				score *= 1.15;
+			}
+			if (matchedTerms === 0) return null;
+			return { chunk, score: score + matchedTerms * 2 };
+		})
+		.filter(Boolean)
+		.sort((a, b) => b.score - a.score);
+
+	// Cap at max 2 chunks per document to preserve source diversity
+	const perDoc = new Map();
+	const picked = [];
+	for (const item of scored) {
+		const docKey = item.chunk.url;
+		const count = perDoc.get(docKey) || 0;
+		if (count >= 2) continue;
+		perDoc.set(docKey, count + 1);
+		picked.push(item.chunk);
+		if (picked.length >= limit) break;
+	}
+	return picked;
+};
+
+const callGemini = async (apiKey, question, excerpts) => {
+	const contextBlock = excerpts
+		.map((c, idx) => {
+			const pageTag = c.page ? `, p. ${c.page}` : "";
+			return `[SOURCE ${idx + 1}: ${c.title}${pageTag} | URL: ${c.url}]\n${c.text}`;
+		})
+		.join("\n\n---\n\n");
+
+	const userPrompt = `HOMEOWNER QUESTION:\n${question}\n\nSOURCE EXCERPTS:\n${contextBlock}`;
+	const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+
+	const res = await fetch(endpoint, {
+		method: "POST",
+		headers: { "Content-Type": "application/json" },
+		body: JSON.stringify({
+			systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+			contents: [{ role: "user", parts: [{ text: userPrompt }] }],
+			generationConfig: {
+				temperature: 0.15,
+				maxOutputTokens: 650,
+			},
+		}),
+	});
+
+	if (!res.ok) {
+		const errText = await res.text();
+		throw new Error(`Gemini API ${res.status}: ${errText.slice(0, 200)}`);
+	}
+	const data = await res.json();
+	const parts = data?.candidates?.[0]?.content?.parts || [];
+	return parts.map((p) => p.text || "").join("").trim();
+};
+
+export default {
+	async fetch(request, env) {
+		const origin = request.headers.get("Origin") || "";
+		const url = new URL(request.url);
+
+		if (request.method === "OPTIONS") {
+			return new Response(null, { status: 204, headers: corsHeaders(origin) });
+		}
+
+		if (url.pathname === "/health") {
+			return jsonResponse({ ok: true, service: "seabreezewall-ask" }, 200, origin);
+		}
+
+		if (request.method !== "POST" || (url.pathname !== "/api/ask" && url.pathname !== "/")) {
+			return jsonResponse({ error: "Not found" }, 404, origin);
+		}
+
+		const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+		if (!checkRateLimit(ip)) {
+			return jsonResponse(
+				{ error: "Too many questions in a short period. Please wait a few minutes or use instant search below." },
+				429,
+				origin,
+			);
+		}
+
+		if (!env.GEMINI_API_KEY) {
+			return jsonResponse({ error: "Assistant API key not configured yet." }, 503, origin);
+		}
+
+		let payload;
+		try {
+			payload = await request.json();
+		} catch {
+			return jsonResponse({ error: "Invalid JSON request." }, 400, origin);
+		}
+
+		const question = String(payload?.question || "").trim();
+		if (question.length < 3 || question.length > 400) {
+			return jsonResponse({ error: "Please enter a question between 3 and 400 characters." }, 400, origin);
+		}
+
+		try {
+			const index = await loadIndex(env);
+			const excerpts = retrieveChunks(index.chunks || [], question, 8);
+			if (!excerpts.length) {
+				return jsonResponse(
+					{
+						answer: "I could not find matching passages in the documents currently posted on seabreezewall.org. Try simpler keywords like 'soil nails', 'foam', 'Item b', 'MRCA', or 'Dec 10'.",
+						sources: [],
+					},
+					200,
+					origin,
+				);
+			}
+
+			const answer = await callGemini(env.GEMINI_API_KEY, question, excerpts);
+			const sources = excerpts.slice(0, 5).map((c) => ({
+				title: c.title,
+				category: c.category,
+				url: c.url,
+				page: c.page,
+				snippet: c.text.slice(0, 240) + (c.text.length > 240 ? "…" : ""),
+			}));
+
+			return jsonResponse({ answer, sources }, 200, origin);
+		} catch (err) {
+			return jsonResponse(
+				{ error: "The Q&A assistant is temporarily busy. Instant document matches are shown below." },
+				502,
+				origin,
+			);
+		}
+	},
+};

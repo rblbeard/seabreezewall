@@ -77,6 +77,7 @@
 			<div class="nav-links">
 				<a href="index.html#film" class="active">The Film</a>
 				<a href="index.html#meetings">Dec 10 Hearing</a>
+				<a href="index.html#ask">Search &amp; Ask</a>
 				<a href="index.html#downloads">Documents</a>
 				<a href="/funding/">Funding Path</a>
 				<a href="videos.html">Video Archive</a>
@@ -141,6 +142,32 @@
 				<p>Questions, photos and updates before the Dec 10 hearing and Dec 16 Board meeting, in the California Seabreeze Community Facebook group.</p>
 			</div>
 			<a class="fb-cta" href="https://www.facebook.com/groups/cabreeze" target="_blank" rel="noopener noreferrer">Open the Facebook group →</a>
+		</section>
+
+		<section class="ask-section" id="ask" aria-label="Search and ask the public records">
+			<div class="ask-head">
+				<span class="cat-badge" style="color:#0f766e;background:#0f766e16">Instant Document Search &amp; Q&amp;A</span>
+				<h2>Search or ask a question about the wall records</h2>
+				<p>Searches all 17 posted PDFs and summaries with verbatim passages and page links — no login needed.</p>
+			</div>
+			<form class="ask-form" id="ask-form" data-api-url="">
+				<input class="ask-input" id="ask-input" type="search" maxlength="400" placeholder="Ask a question or search (e.g., How much has been spent? Can the HOA cancel?)" aria-label="Search or ask a question about the California Seabreeze wall records" required>
+				<button class="ask-btn" id="ask-submit" type="submit">Ask / Search</button>
+			</form>
+			<div class="ask-chips" aria-label="Suggested questions">
+				<button type="button" class="ask-chip" data-q="How much has the HOA spent so far and what is the total financed cost?">Total cost &amp; spend so far</button>
+				<button type="button" class="ask-chip" data-q="Can the HOA cancel the soil nail contract for $0?">Can the HOA cancel for $0?</button>
+				<button type="button" class="ask-chip" data-q="What did engineers say about drilling, vibration, and foam-clogged drains?">Engineering &amp; foam warnings</button>
+				<button type="button" class="ask-chip" data-q="What did Harold Hilfiker warn about in 2011?">Harold Hilfiker 2011 warning</button>
+				<button type="button" class="ask-chip" data-q="How can MRCA and Prop 4 help fund backfilling?">MRCA &amp; Prop 4 backfill funding</button>
+			</div>
+			<div class="ask-status" id="ask-status" aria-live="polite"></div>
+			<div class="ask-ai-box" id="ask-ai-box" hidden>
+				<div class="ask-ai-label">Document-Grounded Summary</div>
+				<div class="ask-ai-body" id="ask-ai-body"></div>
+				<div class="ask-ai-note">Generated strictly from the posted seabreezewall.org records — always verify against the linked source PDFs below. Not legal advice.</div>
+			</div>
+			<div class="ask-results" id="ask-results"></div>
 		</section>
 
 		<div class="downloads-banner" id="downloads">
@@ -409,5 +436,6 @@
 		<p class="disclaimer">Independent homeowner informational resource — not an official website of California Seabreeze Community Association or Regent Association Services.</p>
 	</footer>
 	</main>
+	<script src="ask.js" defer></script>
 </body>
 </html>
