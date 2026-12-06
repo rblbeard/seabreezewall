@@ -33,6 +33,7 @@ What it shows:
 - [Geotech Addendum Crib Wall Distress 2024 03 29](https://seabreezewall.org/downloads/Geotech-Addendum-Crib-Wall-Distress-2024-03-29.pdf)
 - [Harold Hilfiker Warning Email 2011 01 17 Forwarded 2023 07 04](https://seabreezewall.org/downloads/Harold-Hilfiker-Warning-Email-2011-01-17-Forwarded-2023-07-04.pdf)
 - [HOA Board Written Response 2022 07 27 Refund Promise](https://seabreezewall.org/downloads/HOA-Board-Written-Response-2022-07-27-Refund-Promise.pdf)
+- [MRCA Backfill Public Funding Path 2026 12 06](https://seabreezewall.org/downloads/MRCA-Backfill-Public-Funding-Path-2026-12-06.pdf)
 - [Official CCC Dec10 Th8 Staff Report](https://seabreezewall.org/downloads/Official-CCC-Dec10-Th8-Staff-Report.pdf)
 - [Official CCC Emergency Permit G 5 26 0109 2026 11 23](https://seabreezewall.org/downloads/Official-CCC-Emergency-Permit-G-5-26-0109-2026-11-23.pdf)
 - [Regent HOA Hilfiker Wall FAQ 2026 12 03](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf)
@@ -42,6 +43,7 @@ What it shows:
 
 ## More
 
+- Funding path (MRCA & Prop 4 backfill roadmap): https://seabreezewall.org/funding/
 - Video archive (earlier briefings): https://seabreezewall.org/videos.html
 - About (including the author's own stake): https://seabreezewall.org/about/
 - Contact: https://seabreezewall.org/contact/ · rb@varx1.com
