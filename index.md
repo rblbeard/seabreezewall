@@ -2,7 +2,7 @@
 
 Independent homeowner resource on the California Seabreeze hillside retaining wall in Costa Mesa, California (318 feet long, 45 feet tall, Hilfiker system). Run by Randall L. Beard, a California Seabreeze homeowner and California licensed contractor (#871188). Not an official website of the California Seabreeze Community Association or Regent Association Services.
 
-The HOA has signed a $1,005,150 contract to repair the wall. This site has a 13-minute homeowner film and the 14 public records behind it, so every owner can see the facts before the December 10 hearing and the December 16 Board meeting.
+The HOA has signed a $1,005,150 contract to repair the wall. This site has a 13-minute homeowner film and the 15 public records behind it, so every owner can see the facts before the December 10 hearing and the December 16 Board meeting.
 
 ## Upcoming meetings
 
@@ -37,6 +37,7 @@ What it shows:
 - [Regent HOA Hilfiker Wall FAQ 2026 12 03](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf)
 - [Seabreeze Homeowner 4Page Visual Handout 11x17](https://seabreezewall.org/downloads/Seabreeze-Homeowner-4Page-Visual-Handout-11x17.pdf)
 - [VCA Code Plan Check Evidence Packet 2026 11 30](https://seabreezewall.org/downloads/VCA-Code-Plan-Check-Evidence-Packet-2026-11-30.pdf)
+- [Zimprich Engineering Letter 2024 01 23](https://seabreezewall.org/downloads/Zimprich-Engineering-Letter-2024-01-23.pdf)
 
 ## More
 
