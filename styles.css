@@ -770,11 +770,16 @@ a {
 	color: #f8fafc;
 	border: 1px solid #1e3a5f;
 	border-radius: 12px;
-	overflow: hidden;
+	padding: 14px;
 	display: grid;
-	grid-template-columns: 320px 1fr;
-	gap: 0;
+	grid-template-columns: 340px 1fr;
+	gap: 18px;
 	align-items: center;
+}
+
+.ask-video-box[hidden],
+.ask-ai-box[hidden] {
+	display: none;
 }
 
 .ask-video-box video {
@@ -782,10 +787,11 @@ a {
 	aspect-ratio: 16 / 9;
 	display: block;
 	background: #000000;
+	border-radius: 8px;
 }
 
 .ask-video-copy {
-	padding: 16px 20px;
+	padding: 4px 6px 4px 0;
 }
 
 .ask-video-tag {
