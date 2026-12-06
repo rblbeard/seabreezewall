@@ -202,6 +202,7 @@
 		const speakUrl = apiUrl ? apiUrl.replace(/\/api\/ask\/?$/, "/api/speak") : "";
 		let indexPromise = null;
 		let lastAnswerText = "";
+		let lastSpeakToken = "";
 		let lastAudioUrl = "";
 
 		const getIndex = () => {
@@ -273,8 +274,15 @@
 			btn.disabled = true;
 			statusEl.textContent = "Searching all 17 documents…";
 			aiBox.hidden = true;
+			lastAnswerText = "";
+			lastSpeakToken = "";
+			if (lastAudioUrl) {
+				URL.revokeObjectURL(lastAudioUrl);
+				lastAudioUrl = "";
+			}
 			if (audioEl) {
 				audioEl.pause();
+				audioEl.removeAttribute("src");
 				audioEl.hidden = true;
 			}
 			if (speakBtn) speakBtn.hidden = true;
@@ -305,9 +313,10 @@
 				const data = await res.json();
 				if (res.ok && data.answer) {
 					lastAnswerText = data.answer;
+					lastSpeakToken = data.speakToken || "";
 					aiBody.innerHTML = `<p>${formatAnswerHtml(data.answer)}</p>`;
 					aiBox.hidden = false;
-					if (speakBtn && speakUrl) {
+					if (speakBtn && speakUrl && data.voiceEnabled !== false && lastSpeakToken) {
 						speakBtn.hidden = false;
 						speakBtn.disabled = false;
 						speakBtn.textContent = "▶ Listen in Randy's Voice";
@@ -325,18 +334,23 @@
 
 		if (speakBtn && audioEl) {
 			speakBtn.addEventListener("click", async () => {
-				if (!speakUrl || !lastAnswerText) return;
+				if (!speakUrl || !lastAnswerText || !lastSpeakToken) return;
+				if (lastAudioUrl) {
+					audioEl.currentTime = 0;
+					audioEl.hidden = false;
+					await audioEl.play().catch(() => {});
+					return;
+				}
 				speakBtn.disabled = true;
 				speakBtn.textContent = "Loading voice…";
 				try {
 					const res = await fetch(speakUrl, {
 						method: "POST",
 						headers: { "Content-Type": "application/json" },
-						body: JSON.stringify({ text: lastAnswerText }),
+						body: JSON.stringify({ text: lastAnswerText, token: lastSpeakToken }),
 					});
 					if (!res.ok) throw new Error("Speak unavailable");
 					const blob = await res.blob();
-					if (lastAudioUrl) URL.revokeObjectURL(lastAudioUrl);
 					lastAudioUrl = URL.createObjectURL(blob);
 					audioEl.src = lastAudioUrl;
 					audioEl.hidden = false;
