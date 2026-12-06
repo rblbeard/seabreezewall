@@ -2,6 +2,55 @@
 	const INDEX_URL = "/search-index.json";
 	const DEFAULT_API_URL = ""; // Set to deployed Cloudflare Worker URL once live
 
+	// Pre-recorded ~30s HeyGen avatar briefings for top 5 homeowner questions
+	const TOPIC_VIDEOS = {
+		cost: {
+			ready: true,
+			src: "/assets/videos/qa-01-cost.mp4",
+			title: "How much has been spent — and what is the real total cost?",
+			summary: "Ledger-verified $612,692 already spent since Jan 2024, plus Regent's $1.5M estimate financed 10-15 years = $2.8M-$3.5M+ total.",
+			link: "/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf",
+			linkLabel: "Open Regent Dec 3 FAQ →",
+			keywords: ["cost", "spent", "million", "612", "748", "loan", "interest", "debt", "assessment", "budget"],
+		},
+		cancel: {
+			ready: true,
+			src: "/assets/videos/qa-02-cancel.mp4",
+			title: "Can the HOA cancel the $1,005,150 contract for $0?",
+			summary: "Page 8 (Item b) lets the HOA walk away for $0 if the project doesn't proceed more than 14 days before an agreed start date.",
+			link: "/downloads/Access-Limited-Contract-2024-12-30-Item-b-pages-8-9.pdf",
+			linkLabel: "Open Contract Pages 8-9 (Item b) →",
+			keywords: ["cancel", "walk", "walkaway", "item b", "item n", "penalty", "contract", "terminate", "warranty"],
+		},
+		engineers: {
+			ready: true,
+			src: "/assets/videos/qa-03-engineers.mp4",
+			title: "What did engineers warn about drilling, vibration & foam?",
+			summary: "Zimprich (1/23/2024) and Soil Pacific (2/15/2024) warned against drilling/vibrating the distressed wall; ALC (3/4/2024) flagged foam-clogged drains.",
+			link: "/downloads/Zimprich-Engineering-Letter-2024-01-23.pdf",
+			linkLabel: "Open Zimprich Jan 23, 2024 Letter →",
+			keywords: ["drill", "vibrat", "shake", "foam", "drain", "clog", "zimprich", "soil pacific", "alc", "engineer"],
+		},
+		hilfiker: {
+			ready: true,
+			src: "/assets/videos/qa-04-hilfiker.mp4",
+			title: "What did Harold Hilfiker warn in 2011 (forwarded to the Board in 2023)?",
+			summary: "The wall's own president warned compacted fill is required in front of the footings (at least 10% of wall height) and urged pumping concrete before panels move.",
+			link: "/downloads/Harold-Hilfiker-Warning-Email-2011-01-17-Forwarded-2023-07-04.pdf",
+			linkLabel: "Open Harold Hilfiker 2011 Warning →",
+			keywords: ["harold", "2011", "footing", "sandbag", "manufacturer", "15 year", "2023"],
+		},
+		funding: {
+			ready: true,
+			src: "/assets/videos/qa-05-funding.mp4",
+			title: "How can MRCA & Prop 4 help fund permanent backfilling?",
+			summary: "Private HOAs cannot apply directly for Prop 4 grants, but neighboring preserve owner MRCA IS an eligible public applicant under a cooperative MOU.",
+			link: "/funding/",
+			linkLabel: "Read the 6-Step Funding Path →",
+			keywords: ["mrca", "prop 4", "grant", "funding", "backfill", "berm", "buttress", "conservancy", "government", "94020"],
+		},
+	};
+
 	const STOP_WORDS = new Set([
 		"the", "and", "for", "that", "this", "with", "from", "are", "was", "were",
 		"have", "has", "had", "not", "but", "what", "when", "where", "which", "who",
@@ -105,6 +154,24 @@
 		return picked;
 	};
 
+	const matchTopicVideo = (query, forcedTopic) => {
+		if (forcedTopic && TOPIC_VIDEOS[forcedTopic]?.ready) {
+			return TOPIC_VIDEOS[forcedTopic];
+		}
+		const lower = query.toLowerCase();
+		let best = null;
+		let bestHits = 0;
+		for (const cfg of Object.values(TOPIC_VIDEOS)) {
+			if (!cfg.ready) continue;
+			const hits = cfg.keywords.filter((k) => lower.includes(k)).length;
+			if (hits > bestHits) {
+				bestHits = hits;
+				best = cfg;
+			}
+		}
+		return bestHits >= 1 ? best : null;
+	};
+
 	const formatAnswerHtml = (text) =>
 		escapeHtml(text)
 			.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
@@ -117,15 +184,25 @@
 		const input = document.getElementById("ask-input");
 		const btn = document.getElementById("ask-submit");
 		const statusEl = document.getElementById("ask-status");
+		const videoBox = document.getElementById("ask-video-box");
+		const videoEl = document.getElementById("ask-video");
+		const videoTitle = document.getElementById("ask-video-title");
+		const videoSummary = document.getElementById("ask-video-summary");
+		const videoLink = document.getElementById("ask-video-link");
 		const aiBox = document.getElementById("ask-ai-box");
 		const aiBody = document.getElementById("ask-ai-body");
+		const speakBtn = document.getElementById("ask-speak-btn");
+		const audioEl = document.getElementById("ask-audio");
 		const resultsEl = document.getElementById("ask-results");
 		const chips = Array.from(document.querySelectorAll(".ask-chip"));
 
 		if (!form || !input || !resultsEl) return;
 
 		const apiUrl = (form.dataset.apiUrl || DEFAULT_API_URL || "").trim();
+		const speakUrl = apiUrl ? apiUrl.replace(/\/api\/ask\/?$/, "/api/speak") : "";
 		let indexPromise = null;
+		let lastAnswerText = "";
+		let lastAudioUrl = "";
 
 		const getIndex = () => {
 			if (!indexPromise) {
@@ -166,14 +243,45 @@
 				.join("");
 		};
 
-		const runQuery = async (rawQuery) => {
+		const showTopicVideo = (topicCfg, autoplay = false) => {
+			if (!videoBox || !videoEl) return;
+			if (!topicCfg) {
+				videoEl.pause();
+				videoBox.hidden = true;
+				return;
+			}
+			const changed = videoEl.getAttribute("src") !== topicCfg.src;
+			if (changed) {
+				videoEl.src = topicCfg.src;
+				videoEl.load();
+			}
+			videoTitle.textContent = topicCfg.title;
+			videoSummary.textContent = topicCfg.summary;
+			videoLink.href = topicCfg.link;
+			videoLink.textContent = topicCfg.linkLabel;
+			videoBox.hidden = false;
+			if (autoplay) {
+				videoEl.currentTime = 0;
+				videoEl.play().catch(() => {});
+			}
+		};
+
+		const runQuery = async (rawQuery, forcedTopic = "") => {
 			const query = rawQuery.trim();
 			if (query.length < 2) return;
 
 			btn.disabled = true;
 			statusEl.textContent = "Searching all 17 documents…";
 			aiBox.hidden = true;
+			if (audioEl) {
+				audioEl.pause();
+				audioEl.hidden = true;
+			}
+			if (speakBtn) speakBtn.hidden = true;
 			resultsEl.innerHTML = "";
+
+			const topicVideo = matchTopicVideo(query, forcedTopic);
+			showTopicVideo(topicVideo, Boolean(forcedTopic));
 
 			const idx = await getIndex();
 			const matches = searchChunks(idx.chunks || [], query, 6);
@@ -196,8 +304,14 @@
 				});
 				const data = await res.json();
 				if (res.ok && data.answer) {
+					lastAnswerText = data.answer;
 					aiBody.innerHTML = `<p>${formatAnswerHtml(data.answer)}</p>`;
 					aiBox.hidden = false;
+					if (speakBtn && speakUrl) {
+						speakBtn.hidden = false;
+						speakBtn.disabled = false;
+						speakBtn.textContent = "▶ Listen in Randy's Voice";
+					}
 					statusEl.textContent = `Answer grounded strictly in the matching source excerpts below (${matches.length} passages).`;
 				} else {
 					statusEl.textContent = data.error || `Showing ${matches.length} direct document matches below.`;
@@ -209,6 +323,33 @@
 			}
 		};
 
+		if (speakBtn && audioEl) {
+			speakBtn.addEventListener("click", async () => {
+				if (!speakUrl || !lastAnswerText) return;
+				speakBtn.disabled = true;
+				speakBtn.textContent = "Loading voice…";
+				try {
+					const res = await fetch(speakUrl, {
+						method: "POST",
+						headers: { "Content-Type": "application/json" },
+						body: JSON.stringify({ text: lastAnswerText }),
+					});
+					if (!res.ok) throw new Error("Speak unavailable");
+					const blob = await res.blob();
+					if (lastAudioUrl) URL.revokeObjectURL(lastAudioUrl);
+					lastAudioUrl = URL.createObjectURL(blob);
+					audioEl.src = lastAudioUrl;
+					audioEl.hidden = false;
+					await audioEl.play();
+					speakBtn.textContent = "▶ Replay Voice";
+				} catch {
+					speakBtn.textContent = "Voice unavailable right now";
+				} finally {
+					speakBtn.disabled = false;
+				}
+			});
+		}
+
 		form.addEventListener("submit", (e) => {
 			e.preventDefault();
 			runQuery(input.value);
@@ -218,11 +359,10 @@
 			chip.addEventListener("click", () => {
 				const q = chip.dataset.q || chip.textContent || "";
 				input.value = q;
-				runQuery(q);
+				runQuery(q, chip.dataset.topic || "");
 			});
 		});
 
-		// Pre-warm index quietly on focus
 		input.addEventListener("focus", () => getIndex(), { once: true });
 	};
 

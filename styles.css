@@ -734,6 +734,23 @@ a {
 	box-shadow: 0 10px 26px rgba(15, 23, 42, 0.08);
 }
 
+.ask-head {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin-bottom: 14px;
+}
+
+.ask-avatar {
+	width: 68px;
+	height: 68px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 3px solid #0f766e;
+	box-shadow: 0 4px 12px rgba(15, 23, 42, 0.16);
+	flex-shrink: 0;
+}
+
 .ask-head h2 {
 	font-size: 22px;
 	font-weight: 900;
@@ -744,7 +761,110 @@ a {
 .ask-head p {
 	font-size: 14.5px;
 	color: #475569;
-	margin-bottom: 14px;
+	margin-bottom: 0;
+}
+
+.ask-video-box {
+	margin-top: 14px;
+	background: #0b1628;
+	color: #f8fafc;
+	border: 1px solid #1e3a5f;
+	border-radius: 12px;
+	overflow: hidden;
+	display: grid;
+	grid-template-columns: 320px 1fr;
+	gap: 0;
+	align-items: center;
+}
+
+.ask-video-box video {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	display: block;
+	background: #000000;
+}
+
+.ask-video-copy {
+	padding: 16px 20px;
+}
+
+.ask-video-tag {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 800;
+	text-transform: uppercase;
+	letter-spacing: 0.7px;
+	color: #fbbf24;
+	margin-bottom: 6px;
+}
+
+.ask-video-copy h3 {
+	font-size: 17px;
+	font-weight: 800;
+	color: #ffffff;
+	margin-bottom: 6px;
+}
+
+.ask-video-copy p {
+	font-size: 13.5px;
+	color: #cbd5e1;
+	margin-bottom: 10px;
+}
+
+.ask-video-copy a {
+	color: #fbbf24;
+	font-weight: 800;
+	font-size: 13.5px;
+	text-decoration: none;
+}
+
+.ask-ai-top {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	flex-wrap: wrap;
+	margin-bottom: 8px;
+}
+
+.ask-ai-who {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.ask-ai-mini {
+	width: 34px;
+	height: 34px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 2px solid #0f766e;
+}
+
+.ask-speak-btn {
+	background: #0b1628;
+	color: #ffffff;
+	border: 0;
+	border-radius: 999px;
+	padding: 6px 13px;
+	font-size: 12.5px;
+	font-weight: 700;
+	cursor: pointer;
+}
+
+.ask-speak-btn:hover {
+	background: #1e293b;
+}
+
+.ask-speak-btn:disabled {
+	opacity: 0.6;
+	cursor: wait;
+}
+
+@media (max-width: 760px) {
+	.ask-video-box {
+		grid-template-columns: 1fr;
+	}
 }
 
 .ask-form {

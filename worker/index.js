@@ -181,6 +181,33 @@ const callGemini = async (apiKey, question, excerpts) => {
 	return parts.map((p) => p.text || "").join("").trim();
 };
 
+const callElevenLabs = async (apiKey, text, voiceId = "2f7OxSB2EYIoRmzxLRiz") => {
+	const clean = text.replace(/\[[^\]]+\]/g, "").replace(/\s+/g, " ").trim().slice(0, 900);
+	const endpoint = `https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(voiceId)}/stream`;
+	const res = await fetch(endpoint, {
+		method: "POST",
+		headers: {
+			"xi-api-key": apiKey,
+			"Content-Type": "application/json",
+			Accept: "audio/mpeg",
+		},
+		body: JSON.stringify({
+			text: clean,
+			model_id: "eleven_multilingual_v2",
+			voice_settings: {
+				stability: 0.62,
+				similarity_boost: 0.85,
+				style: 0.0,
+				use_speaker_boost: true,
+			},
+		}),
+	});
+	if (!res.ok) {
+		throw new Error(`ElevenLabs ${res.status}`);
+	}
+	return res.arrayBuffer();
+};
+
 export default {
 	async fetch(request, env) {
 		const origin = request.headers.get("Origin") || "";
@@ -191,7 +218,44 @@ export default {
 		}
 
 		if (url.pathname === "/health") {
-			return jsonResponse({ ok: true, service: "seabreezewall-ask" }, 200, origin);
+			return jsonResponse(
+				{ ok: true, service: "seabreezewall-ask", voiceEnabled: Boolean(env.ELEVENLABS_API_KEY) },
+				200,
+				origin,
+			);
+		}
+
+		if (request.method === "POST" && url.pathname === "/api/speak") {
+			const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+			if (!checkRateLimit(ip)) {
+				return jsonResponse({ error: "Rate limit reached. Please wait a few minutes." }, 429, origin);
+			}
+			if (!env.ELEVENLABS_API_KEY) {
+				return jsonResponse({ error: "Voice readout not enabled yet." }, 503, origin);
+			}
+			let body;
+			try {
+				body = await request.json();
+			} catch {
+				return jsonResponse({ error: "Invalid JSON." }, 400, origin);
+			}
+			const text = String(body?.text || "").trim();
+			if (text.length < 5 || text.length > 1200) {
+				return jsonResponse({ error: "Invalid text length." }, 400, origin);
+			}
+			try {
+				const audio = await callElevenLabs(env.ELEVENLABS_API_KEY, text, env.ELEVENLABS_VOICE_ID || "2f7OxSB2EYIoRmzxLRiz");
+				return new Response(audio, {
+					status: 200,
+					headers: {
+						"Content-Type": "audio/mpeg",
+						"Cache-Control": "public, max-age=3600",
+						...corsHeaders(origin),
+					},
+				});
+			} catch {
+				return jsonResponse({ error: "Voice readout temporarily unavailable." }, 502, origin);
+			}
 		}
 
 		if (request.method !== "POST" || (url.pathname !== "/api/ask" && url.pathname !== "/")) {

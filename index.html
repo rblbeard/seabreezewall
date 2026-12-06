@@ -146,26 +146,45 @@
 
 		<section class="ask-section" id="ask" aria-label="Search and ask the public records">
 			<div class="ask-head">
-				<span class="cat-badge" style="color:#0f766e;background:#0f766e16">Instant Document Search &amp; Q&amp;A</span>
-				<h2>Search or ask a question about the wall records</h2>
-				<p>Searches all 17 posted PDFs and summaries with verbatim passages and page links — no login needed.</p>
+				<img class="ask-avatar" src="assets/images/randy-avatar.jpg" alt="Randall L. Beard, California Seabreeze homeowner" width="68" height="68">
+				<div>
+					<span class="cat-badge" style="color:#0f766e;background:#0f766e16">Ask &amp; Search All 17 Records</span>
+					<h2>Ask a question or search the wall records</h2>
+					<p>Instant search across all 17 posted PDFs with verbatim passages and page links — plus quick avatar briefings on the top 5 homeowner questions.</p>
+				</div>
 			</div>
 			<form class="ask-form" id="ask-form" data-api-url="">
 				<input class="ask-input" id="ask-input" type="search" maxlength="400" placeholder="Ask a question or search (e.g., How much has been spent? Can the HOA cancel?)" aria-label="Search or ask a question about the California Seabreeze wall records" required>
 				<button class="ask-btn" id="ask-submit" type="submit">Ask / Search</button>
 			</form>
 			<div class="ask-chips" aria-label="Suggested questions">
-				<button type="button" class="ask-chip" data-q="How much has the HOA spent so far and what is the total financed cost?">Total cost &amp; spend so far</button>
-				<button type="button" class="ask-chip" data-q="Can the HOA cancel the soil nail contract for $0?">Can the HOA cancel for $0?</button>
-				<button type="button" class="ask-chip" data-q="What did engineers say about drilling, vibration, and foam-clogged drains?">Engineering &amp; foam warnings</button>
-				<button type="button" class="ask-chip" data-q="What did Harold Hilfiker warn about in 2011?">Harold Hilfiker 2011 warning</button>
-				<button type="button" class="ask-chip" data-q="How can MRCA and Prop 4 help fund backfilling?">MRCA &amp; Prop 4 backfill funding</button>
+				<button type="button" class="ask-chip" data-topic="cost" data-q="How much has the HOA spent so far and what is the total financed cost?">▶ Total cost &amp; spend so far</button>
+				<button type="button" class="ask-chip" data-topic="cancel" data-q="Can the HOA cancel the soil nail contract for $0?">▶ Can the HOA cancel for $0?</button>
+				<button type="button" class="ask-chip" data-topic="engineers" data-q="What did engineers say about drilling, vibration, and foam-clogged drains?">▶ Engineering &amp; foam warnings</button>
+				<button type="button" class="ask-chip" data-topic="hilfiker" data-q="What did Harold Hilfiker warn about in 2011?">▶ Harold Hilfiker 2011 warning</button>
+				<button type="button" class="ask-chip" data-topic="funding" data-q="How can MRCA and Prop 4 help fund backfilling?">▶ MRCA &amp; Prop 4 backfill funding</button>
 			</div>
 			<div class="ask-status" id="ask-status" aria-live="polite"></div>
+			<div class="ask-video-box" id="ask-video-box" hidden>
+				<video id="ask-video" controls playsinline preload="metadata" poster="assets/images/randy-video-poster.jpg"></video>
+				<div class="ask-video-copy">
+					<span class="ask-video-tag">Randy's 30-Second Record Briefing (AI Avatar · Verified Script)</span>
+					<h3 id="ask-video-title"></h3>
+					<p id="ask-video-summary"></p>
+					<a id="ask-video-link" href="#downloads" target="_blank" rel="noopener noreferrer">Open source document →</a>
+				</div>
+			</div>
 			<div class="ask-ai-box" id="ask-ai-box" hidden>
-				<div class="ask-ai-label">Document-Grounded Summary</div>
+				<div class="ask-ai-top">
+					<div class="ask-ai-who">
+						<img class="ask-ai-mini" src="assets/images/randy-avatar.jpg" alt="Randy avatar" width="34" height="34">
+						<div class="ask-ai-label" style="margin:0;">Document-Grounded Summary</div>
+					</div>
+					<button type="button" class="ask-speak-btn" id="ask-speak-btn" hidden>▶ Listen in Randy's Voice</button>
+				</div>
 				<div class="ask-ai-body" id="ask-ai-body"></div>
-				<div class="ask-ai-note">Generated strictly from the posted seabreezewall.org records — always verify against the linked source PDFs below. Not legal advice.</div>
+				<audio id="ask-audio" hidden controls style="width:100%;margin-top:10px;"></audio>
+				<div class="ask-ai-note">AI summary / voice grounded strictly in the posted seabreezewall.org records — always verify against the linked source PDFs below. Not legal advice.</div>
 			</div>
 			<div class="ask-results" id="ask-results"></div>
 		</section>
