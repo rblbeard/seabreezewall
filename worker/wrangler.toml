@@ -2,5 +2,8 @@ name = "seabreezewall-ask"
 main = "index.js"
 compatibility_date = "2026-12-01"
 
+[ai]
+binding = "AI"
+
 [vars]
 INDEX_URL = "https://seabreezewall.org/search-index.json"

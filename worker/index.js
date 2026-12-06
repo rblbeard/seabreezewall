@@ -218,15 +218,44 @@ const retrieveChunks = (chunks, question, limit = 8) => {
 	return picked;
 };
 
-const callGemini = async (apiKey, question, excerpts) => {
+const buildContextPrompt = (question, excerpts) => {
 	const contextBlock = excerpts
 		.map((c, idx) => {
 			const pageTag = c.page ? `, p. ${c.page}` : "";
 			return `[SOURCE ${idx + 1}: ${c.title}${pageTag} | URL: ${c.url}]\n${c.text}`;
 		})
 		.join("\n\n---\n\n");
+	return `HOMEOWNER QUESTION:\n${question}\n\nSOURCE EXCERPTS:\n${contextBlock}`;
+};
 
-	const userPrompt = `HOMEOWNER QUESTION:\n${question}\n\nSOURCE EXCERPTS:\n${contextBlock}`;
+const callWorkersAI = async (ai, question, excerpts) => {
+	const userPrompt = buildContextPrompt(question, excerpts);
+	const models = [
+		"@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+		"@cf/meta/llama-3.1-8b-instruct-fast",
+	];
+	let lastErr = null;
+	for (const model of models) {
+		try {
+			const res = await ai.run(model, {
+				messages: [
+					{ role: "system", content: SYSTEM_PROMPT },
+					{ role: "user", content: userPrompt },
+				],
+				temperature: 0.1,
+				max_tokens: 550,
+			});
+			const text = String(res?.response || res?.choices?.[0]?.message?.content || "").trim();
+			if (text) return text;
+		} catch (err) {
+			lastErr = err;
+		}
+	}
+	throw lastErr || new Error("Workers AI unavailable");
+};
+
+const callGemini = async (apiKey, question, excerpts) => {
+	const userPrompt = buildContextPrompt(question, excerpts);
 	const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
 
 	const res = await fetch(endpoint, {
@@ -249,6 +278,23 @@ const callGemini = async (apiKey, question, excerpts) => {
 	const data = await res.json();
 	const parts = data?.candidates?.[0]?.content?.parts || [];
 	return parts.map((p) => p.text || "").join("").trim();
+};
+
+const generateGroundedAnswer = async (env, question, excerpts) => {
+	if (env.AI) {
+		try {
+			return await callWorkersAI(env.AI, question, excerpts);
+		} catch (aiErr) {
+			if (env.GEMINI_API_KEY) {
+				return await callGemini(env.GEMINI_API_KEY, question, excerpts);
+			}
+			throw aiErr;
+		}
+	}
+	if (env.GEMINI_API_KEY) {
+		return await callGemini(env.GEMINI_API_KEY, question, excerpts);
+	}
+	throw new Error("No AI provider configured");
 };
 
 const cleanSpeechText = (text) =>
@@ -384,8 +430,8 @@ export default {
 			);
 		}
 
-		if (!env.GEMINI_API_KEY) {
-			return jsonResponse({ error: "Assistant API key not configured yet." }, 503, origin);
+		if (!env.AI && !env.GEMINI_API_KEY) {
+			return jsonResponse({ error: "Assistant AI provider not configured yet." }, 503, origin);
 		}
 
 		let payload;
@@ -410,7 +456,7 @@ export default {
 				return jsonResponse({ answer, sources: [], voiceEnabled, speakToken }, 200, origin);
 			}
 
-			const answer = await callGemini(env.GEMINI_API_KEY, question, excerpts);
+			const answer = await generateGroundedAnswer(env, question, excerpts);
 			const voiceEnabled = Boolean(env.ELEVENLABS_API_KEY);
 			const speakToken = voiceEnabled ? await signSpeakToken(getSigningSecret(env), answer) : "";
 			const sources = excerpts.slice(0, 5).map((c) => ({
