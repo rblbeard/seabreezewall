@@ -1,6 +1,6 @@
 # Who pays if the wall fails?
 
-Independent homeowner resource on the California Seabreeze hillside retaining wall in Costa Mesa, California (318 feet long, 45 feet tall, Hilfiker system). Run by Randall L. Beard, a California Seabreeze homeowner and California licensed contractor (#871188). Not an official website of the California Seabreeze Community Association or Regent Association Services.
+Independent homeowner resource on the California Seabreeze hillside retaining wall in Costa Mesa, California (318 feet long, 45 feet tall, Hilfiker system). Run by Randall L. Beard, a California Seabreeze homeowner and California licensed contractor. Not an official website of the California Seabreeze Community Association or Regent Association Services.
 
 The HOA has signed a $1,005,150 contract to repair the wall. This site has a 13-minute homeowner film and the 16 public records behind it, so every owner can see the facts before the December 10 hearing and the December 16 Board meeting.
 
@@ -23,13 +23,9 @@ What it shows:
 
 ## Public documents (PDF)
 
-- [Access Limited Contract 2024 12 30 Item b pages 8 9](https://seabreezewall.org/downloads/Access-Limited-Contract-2024-12-30-Item-b-pages-8-9.pdf)
 - [ALC Engineering Retaining Wall Report 2024 03 04](https://seabreezewall.org/downloads/ALC-Engineering-Retaining-Wall-Report-2024-03-04.pdf)
 - [Coastal Commission Dec10 Th8 Visual Aid Slides](https://seabreezewall.org/downloads/Coastal-Commission-Dec10-Th8-Visual-Aid-Slides.pdf)
 - [Coastal Commission ECDP G 5 26 0109 Supplemental Exhibits 2026 12 04](https://seabreezewall.org/downloads/Coastal-Commission-ECDP-G-5-26-0109-Supplemental-Exhibits-2026-12-04.pdf)
-- [Costa Mesa BPCF 26 0077 Technical Supplement 2026 12 04](https://seabreezewall.org/downloads/Costa-Mesa-BPCF-26-0077-Technical-Supplement-2026-12-04.pdf)
-- [Costa Mesa City Hall Counter Briefing 2026 11 30](https://seabreezewall.org/downloads/Costa-Mesa-City-Hall-Counter-Briefing-2026-11-30.pdf)
-- [Costa Mesa City Hall Quick Reference 2026 11 30](https://seabreezewall.org/downloads/Costa-Mesa-City-Hall-Quick-Reference-2026-11-30.pdf)
 - [Geotech Addendum Crib Wall Distress 2024 03 29](https://seabreezewall.org/downloads/Geotech-Addendum-Crib-Wall-Distress-2024-03-29.pdf)
 - [Harold Hilfiker Warning Email 2011 01 17 Forwarded 2023 07 04](https://seabreezewall.org/downloads/Harold-Hilfiker-Warning-Email-2011-01-17-Forwarded-2023-07-04.pdf)
 - [HOA Board Written Response 2022 07 27 Refund Promise](https://seabreezewall.org/downloads/HOA-Board-Written-Response-2022-07-27-Refund-Promise.pdf)
@@ -38,7 +34,6 @@ What it shows:
 - [Official CCC Emergency Permit G 5 26 0109 2026 11 23](https://seabreezewall.org/downloads/Official-CCC-Emergency-Permit-G-5-26-0109-2026-11-23.pdf)
 - [Regent HOA Hilfiker Wall FAQ 2026 12 03](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf)
 - [Seabreeze Homeowner 4Page Visual Handout 11x17](https://seabreezewall.org/downloads/Seabreeze-Homeowner-4Page-Visual-Handout-11x17.pdf)
-- [VCA Code Plan Check Evidence Packet 2026 11 30](https://seabreezewall.org/downloads/VCA-Code-Plan-Check-Evidence-Packet-2026-11-30.pdf)
 - [Zimprich Engineering Letter 2024 01 23](https://seabreezewall.org/downloads/Zimprich-Engineering-Letter-2024-01-23.pdf)
 
 ## More

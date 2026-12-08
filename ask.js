@@ -28,8 +28,8 @@
 			src: "/assets/videos/qa-02-cancel.mp4",
 			title: "Can the HOA cancel the $1,005,150 contract for $0?",
 			summary: "Page 8 (Item b) lets the HOA walk away for $0 if the project doesn't proceed more than 14 days before an agreed start date.",
-			link: "/downloads/Access-Limited-Contract-2024-12-30-Item-b-pages-8-9.pdf",
-			linkLabel: "Open Contract Pages 8-9 (Item b) →",
+			link: "/#film",
+			linkLabel: "Read the contract summary →",
 			keywords: ["cancel", "walk", "walkaway", "item b", "item n", "penalty", "contract", "terminate", "warranty"],
 		},
 		engineers: {
