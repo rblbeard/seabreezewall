@@ -230,7 +230,7 @@
 		const renderMatches = (matches, query) => {
 			if (!matches.length) {
 				resultsEl.innerHTML =
-					'<div class="ask-empty">No matching passages found in the 24 documents. Try shorter terms like <strong>Plan Check</strong>, <strong>shotcrete</strong>, <strong>buttress</strong>, <strong>soil nails</strong>, <strong>Item b</strong>, <strong>foam</strong>, <strong>$612,692</strong>, or <strong>MRCA</strong>.</div>';
+					'<div class="ask-empty">No matching passages found in the 20 documents. Try shorter terms like <strong>insurance</strong>, <strong>$10,000</strong>, <strong>reserve study</strong>, <strong>$84,014</strong>, <strong>2022 vote</strong>, <strong>Plan Check</strong>, <strong>buttress</strong>, <strong>foam</strong>, or <strong>MRCA</strong>.</div>';
 				return;
 			}
 			resultsEl.innerHTML = matches
@@ -283,7 +283,7 @@
 			if (query.length < 2) return;
 
 			btn.disabled = true;
-			statusEl.textContent = "Searching all 23 documents…";
+			statusEl.textContent = "Searching all 20 documents…";
 			aiBox.hidden = true;
 			lastAnswerText = "";
 			lastSpeakToken = "";
@@ -308,7 +308,7 @@
 
 			if (!apiUrl) {
 				statusEl.textContent = matches.length
-					? `Found ${matches.length} matching passage${matches.length === 1 ? "" : "s"} across the 23 posted records.`
+					? `Found ${matches.length} matching passage${matches.length === 1 ? "" : "s"} across the 20 posted records.`
 					: "No exact keyword matches found.";
 				btn.disabled = false;
 				return;

@@ -1,11 +1,11 @@
 # seabreezewall.org
 
-> Independent homeowner resource on the California Seabreeze hillside retaining wall (318 ft long, 45 ft tall, Hilfiker system) in Costa Mesa, California. Run by Randall L. Beard, a homeowner and California licensed contractor. Not an official site of the California Seabreeze Community Association or Regent Association Services.
+> Independent homeowner resource on the California Seabreeze hillside retaining wall (318 ft long, 45 ft tall, Hilfiker system) in Costa Mesa, California. Run by Randall L. Beard, a California Seabreeze homeowner. Not an official site of the California Seabreeze Community Association or Regent Association Services.
 
-Key facts on the site: the HOA signed a $1,005,150 repair contract; $612,692 already spent on the wall since Jan 2024 (per the HOA general ledgers); estimated total cost with a 10–15 year loan about $2.8M–$3.5M (about $2.1M–$2.25M if paid in cash); a $644,641 settlement account now holds $885.28; no City permits were found for polyurethane foam injected behind the wall in 2021. Upcoming: California Coastal Commission hearing Thursday Dec 10, 2026 (agenda item Th8, emergency permit G-5-26-0109, Newport Beach Civic Center or Zoom); HOA Board meeting Wednesday Dec 16, 2026, 6:00 PM, Greenleaf Park Clubhouse.
+Key facts on the site: the HOA signed a $1,005,150 repair contract; $612,692 already spent on the wall since Jan 2024 ($748,049 including the $135,357 deficit carried into 2024); estimated total cost with a 10–15 year loan about $2.8M–$3.5M (about $2.1M–$2.25M if paid in cash); $1,008,813.54 recorded across GL 2133 ($364,172) and GL 2134 ($644,641.54), with the separate settlement bank account down to $885.28; the Feb 13, 2026 Reserve Study (no on-site inspection) projects reserves dropping from $1,080,817 (63% funded) to $84,014 in 2027 with wall repairs ($1.2M) consuming 73% of reserve funding; 2024–2026 HOA commercial package insurance policies exclude retaining walls from main property, cap retaining walls at $10,000, exclude soil-testing/subsidence/groundwater/construction defects, and carry $1M CGL; a July 28, 2022 Bank Loan & Special Assessment member vote failed quorum (53 of 62 ballots); four 2021–2023 grouting/soil-improvement Board votes (including a Feb 23, 2023 EagleLIFT contract approved March 22, 2023) recorded no cost in minutes and no City building permits were found on file. Upcoming: California Coastal Commission hearing Thursday Dec 10, 2026 (agenda item Th8, emergency permit G-5-26-0109, Newport Beach Civic Center or Zoom); HOA Board meeting Wednesday Dec 16, 2026, 6:00 PM, Greenleaf Park Clubhouse.
 
 ## Pages
-- [Home: film, meetings and documents](https://seabreezewall.org/)
+- [Home: film, meetings and 20 documents](https://seabreezewall.org/)
 - [Public conservation funding path for backfilling & MRCA partnership](https://seabreezewall.org/funding/)
 - [Video archive: earlier briefings](https://seabreezewall.org/videos.html)
 - [About](https://seabreezewall.org/about/)
@@ -15,16 +15,24 @@ Key facts on the site: the HOA signed a $1,005,150 repair contract; $612,692 alr
 ## Film
 - [Who Pays If the Wall Fails? (13:43, Vimeo)](https://vimeo.com/1252817886)
 
-## Public documents (PDF)
-- [ALC Engineering Retaining Wall Report 2024 03 04](https://seabreezewall.org/downloads/ALC-Engineering-Retaining-Wall-Report-2024-03-04.pdf)
-- [Coastal Commission Dec10 Th8 Visual Aid Slides](https://seabreezewall.org/downloads/Coastal-Commission-Dec10-Th8-Visual-Aid-Slides.pdf)
-- [Coastal Commission ECDP G 5 26 0109 Supplemental Exhibits 2026 12 04](https://seabreezewall.org/downloads/Coastal-Commission-ECDP-G-5-26-0109-Supplemental-Exhibits-2026-12-04.pdf)
-- [Geotech Addendum Crib Wall Distress 2024 03 29](https://seabreezewall.org/downloads/Geotech-Addendum-Crib-Wall-Distress-2024-03-29.pdf)
-- [Harold Hilfiker Warning Email 2011 01 17 Forwarded 2023 07 04](https://seabreezewall.org/downloads/Harold-Hilfiker-Warning-Email-2011-01-17-Forwarded-2023-07-04.pdf)
-- [HOA Board Written Response 2022 07 27 Refund Promise](https://seabreezewall.org/downloads/HOA-Board-Written-Response-2022-07-27-Refund-Promise.pdf)
-- [MRCA Backfill Public Funding Path 2026 12 06](https://seabreezewall.org/downloads/MRCA-Backfill-Public-Funding-Path-2026-12-06.pdf)
-- [Official CCC Dec10 Th8 Staff Report](https://seabreezewall.org/downloads/Official-CCC-Dec10-Th8-Staff-Report.pdf)
-- [Official CCC Emergency Permit G 5 26 0109 2026 11 23](https://seabreezewall.org/downloads/Official-CCC-Emergency-Permit-G-5-26-0109-2026-11-23.pdf)
-- [Regent HOA Hilfiker Wall FAQ 2026 12 03](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf)
-- [Seabreeze Homeowner 4Page Visual Handout 11x17](https://seabreezewall.org/downloads/Seabreeze-Homeowner-4Page-Visual-Handout-11x17.pdf)
-- [Zimprich Engineering Letter 2024 01 23](https://seabreezewall.org/downloads/Zimprich-Engineering-Letter-2024-01-23.pdf)
+## All 20 public documents & homeowner summaries (PDF)
+- [Seabreeze Reserves, Insurance & 2021-2026 Wall Governance Fact Sheet (Dec 8, 2026)](https://seabreezewall.org/downloads/Seabreeze-Reserve-Insurance-Governance-Facts-2026-12-08.pdf)
+- [Costa Mesa PRR #1630 Breaking Findings Brief (Dec 7, 2026)](https://seabreezewall.org/downloads/Costa-Mesa-PRR-1630-Breaking-Findings-Brief-2026-12-07.pdf)
+- [VCA Code Plan Check #2 Technical Objection (Dec 7, 2026)](https://seabreezewall.org/downloads/VCA-Code-Plan-Check-2-Technical-Objection-2026-12-07.pdf)
+- [Official Costa Mesa Plan Check #1 Correction Sheet (Nov 12, 2026)](https://seabreezewall.org/downloads/Costa-Mesa-BPCF-26-0077-Plan-Check-1-Correction-Sheet-2026-11-12.pdf)
+- [HOA Permit Authorization Letter to Costa Mesa (Oct 20, 2026)](https://seabreezewall.org/downloads/HOA-Permit-Authorization-Letter-BPCF-26-0077-2026-10-20.pdf)
+- [Applied GeoKinetics Emergency Repair Letter (Oct 21, 2026)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Emergency-Repair-Letter-2026-10-21.pdf)
+- [Applied GeoKinetics Conceptual Alternatives & 2:1 Buttress Plan (Dec 12, 2025)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Conceptual-Alternatives-Buttress-Plan-2025-12-12.pdf)
+- [Applied GeoKinetics Preliminary Geotech Report Extract (Apr 7, 2025)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Prelim-Geotech-Report-Extract-2025-04-07.pdf)
+- [Regent HOA Hilfiker Wall FAQ (Dec 3, 2026)](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf)
+- [Coastal Commission ECDP G-5-26-0109 Supplemental Exhibits (Dec 4, 2026)](https://seabreezewall.org/downloads/Coastal-Commission-ECDP-G-5-26-0109-Supplemental-Exhibits-2026-12-04.pdf)
+- [Coastal Commission Dec 10 Hearing (Item Th8) Visual Aid Slides](https://seabreezewall.org/downloads/Coastal-Commission-Dec10-Th8-Visual-Aid-Slides.pdf)
+- [Official CCC Emergency Permit G-5-26-0109 (Nov 23, 2026)](https://seabreezewall.org/downloads/Official-CCC-Emergency-Permit-G-5-26-0109-2026-11-23.pdf)
+- [Official CCC Dec 10 Item Th8 Staff Report](https://seabreezewall.org/downloads/Official-CCC-Dec10-Th8-Staff-Report.pdf)
+- [MRCA Backfill Public Funding Path (Dec 6, 2026)](https://seabreezewall.org/downloads/MRCA-Backfill-Public-Funding-Path-2026-12-06.pdf)
+- [Seabreeze Homeowner 4-Page Visual Handout (11x17)](https://seabreezewall.org/downloads/Seabreeze-Homeowner-4Page-Visual-Handout-11x17.pdf)
+- [HOA Board Written Response — Refund Notice (July 27, 2022)](https://seabreezewall.org/downloads/HOA-Board-Written-Response-2022-07-27-Refund-Promise.pdf)
+- [ALC Engineering Retaining Wall Report (Mar 4, 2024)](https://seabreezewall.org/downloads/ALC-Engineering-Retaining-Wall-Report-2024-03-04.pdf)
+- [Zimprich Engineering Letter (Jan 23, 2024)](https://seabreezewall.org/downloads/Zimprich-Engineering-Letter-2024-01-23.pdf)
+- [Soil Pacific Geotechnical Addendum — Crib-Wall Distress (Mar 29, 2024)](https://seabreezewall.org/downloads/Geotech-Addendum-Crib-Wall-Distress-2024-03-29.pdf)
+- [Harold Hilfiker Written Warning (Jan 17, 2011 · Forwarded July 4, 2023)](https://seabreezewall.org/downloads/Harold-Hilfiker-Warning-Email-2011-01-17-Forwarded-2023-07-04.pdf)
