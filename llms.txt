@@ -13,6 +13,15 @@ Key facts on the site: the HOA signed a $1,005,150 repair contract; $612,692 alr
 - [Contact](https://seabreezewall.org/contact/)
 - [Privacy](https://seabreezewall.org/privacy/)
 
+## Plain-text (Markdown) versions of every page
+- [Home](https://seabreezewall.org/index.md)
+- [Court record](https://seabreezewall.org/court-record/index.md)
+- [Funding path](https://seabreezewall.org/funding/index.md)
+- [Video archive](https://seabreezewall.org/videos.md)
+- [About](https://seabreezewall.org/about/index.md)
+- [Contact](https://seabreezewall.org/contact/index.md)
+- [Privacy](https://seabreezewall.org/privacy/index.md)
+
 ## Film
 - [Who Pays If the Wall Fails? (13:43, Vimeo)](https://vimeo.com/1252817886)
 
