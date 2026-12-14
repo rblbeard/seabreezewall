@@ -9,7 +9,7 @@
 			src: "/assets/videos/prr-1630-breaking-update.mp4",
 			poster: "/assets/images/prr-1630-video-poster.jpg",
 			title: "Breaking Update (Dec 7): What Costa Mesa's PRR #1630 City File Reveals",
-			summary: "VCA Plan Check #1 rejected the soil-nail plans on 4 structural defects, GeoKinetics' Oct 21 letter recommends a permanent repair under an emergency permit, and a previously undisclosed Dec 2025 Sheet 1 already mapped a permanent 2:1 earth buttress with a smaller footprint than soil-nail staging.",
+			summary: "VCA Plan Check #1 returned the soil-nail plans with structural corrections on 4 sheets, GeoKinetics' Oct 21 letter recommends a permanent repair under an emergency permit, and a Dec 2025 Sheet 1 already mapped a permanent 2:1 earth buttress with a smaller footprint than soil-nail staging.",
 			link: "/downloads/Costa-Mesa-PRR-1630-Breaking-Findings-Brief-2026-12-07.pdf",
 			linkLabel: "Open 2-Page PRR #1630 Brief →",
 			keywords: ["prr", "1630", "plan check", "vca", "shotcrete", "proof", "gk-1", "boring", "corrosive", "1005", "sheet 1", "buttress", "geokinetics", "dec 7", "objection"],

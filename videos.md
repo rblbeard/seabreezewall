@@ -8,7 +8,7 @@ Homeowner video briefings on the Hilfiker retaining wall, Costa Mesa PRR #1630 r
 
 ### BREAKING UPDATE (Dec 7, 2026): City PRR #1630 Records & Dec. 2025 Sheet 1 Buttress Plan (1:39)
 
-99-second briefing on Costa Mesa's Dec 7 CPRA release: Plan Check #1 structural defects, GeoKinetics' Oct 21 permanent-repair letter, omitted shotcrete/proof testing, and the Dec 2025 Sheet 1 earth buttress plan.
+99-second briefing on Costa Mesa's Dec 7 CPRA release: Plan Check #1 structural corrections, GeoKinetics' Oct 21 permanent-repair letter, omitted shotcrete/proof testing, and the Dec 2025 Sheet 1 earth buttress plan.
 
 [View all PRR #1630 records →](https://seabreezewall.org/#prr-1630)
 

@@ -19,8 +19,8 @@
 			linkLabel: "Open Zimprich Jan. 23, 2024 Letter →"
 		},
 		prr1630: {
-			title: "City Plan Check #1 Defects & the Undisclosed 2:1 Earth Buttress Sheet 1",
-			summary: "Costa Mesa's VCA Plan Check #1 flagged 4 core structural/geotechnical defects (BPCF-26-0077 remains In Review), while Dec. 2025 Sheet 1 mapped a permanent 2:1 earth buttress.",
+			title: "City Plan Check #1 Corrections & the Dec. 2025 2:1 Earth Buttress Sheet 1",
+			summary: "Costa Mesa's VCA Plan Check #1 returned structural/geotechnical corrections on 4 sheets (BPCF-26-0077 remains In Review), while Dec. 2025 Sheet 1 mapped a permanent 2:1 earth buttress.",
 			src: "assets/videos/prr-1630-breaking-update.mp4",
 			link: "downloads/Costa-Mesa-PRR-1630-Breaking-Findings-Brief-2026-12-07.pdf",
 			linkLabel: "Open 2-Page PRR #1630 Brief →"
