@@ -53,11 +53,11 @@
 		funding: {
 			ready: true,
 			src: "/assets/videos/qa-05-funding.mp4",
-			title: "How can MRCA & Prop 4 help fund permanent backfilling?",
-			summary: "Private HOAs cannot apply directly for Prop 4 grants, but neighboring preserve owner MRCA IS an eligible public applicant under a cooperative MOU.",
+			title: "MRCA Status & Public Conservation Funding Background (Updated Dec 14)",
+			summary: "On Dec 4, 2026 MRCA staff issued a non-objection letter supporting soil nails over canyon fill/soldier piles on the Preserve, while confirming no construction access license is executed yet (Condition 26 still unmet; zero MRCA Board items on Nov 4 or Dec 9). See /funding/ for full context.",
 			link: "/funding/",
-			linkLabel: "Read the 6-Step Funding Path →",
-			keywords: ["mrca", "prop 4", "grant", "funding", "backfill", "berm", "buttress", "conservancy", "government", "94020"],
+			linkLabel: "Read the Dec 14 MRCA Update & Funding Background →",
+			keywords: ["mrca", "prop 4", "grant", "funding", "backfill", "berm", "buttress", "conservancy", "government", "94020", "condition 26", "non-objection"],
 		},
 	};
 

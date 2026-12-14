@@ -6,6 +6,8 @@ Regent's December 3 FAQ says the HOA checked only FEMA and Cal OES before dismis
 
 **Honest ground rules first:** Private HOAs generally **cannot** apply directly for California Proposition 4 conservation grants, no application has been filed yet, and MRCA is not legally required to pay for Seabreeze's private wall. **However, MRCA — the public agency that owns the 387-acre Frank & Joan Randall Preserve starting roughly 12 inches past our wall face — is an eligible public-agency applicant.** Through a formal cooperative agreement (MOU) with MRCA, state conservation grants could potentially fund or co-fund preserve-side earthwork, bluff stabilization, and native habitat restoration. No funding is guaranteed, but the Board has never formally pursued it.
 
+**December 14, 2026 MRCA Status Update:** On **December 4, 2026**, MRCA staff issued a *Letter of Non-Objection* to the Association supporting soil-nail emergency repair under Coastal Commission permit `G-5-26-0109` and stating that *"the alternatives to fill the canyon or to build a secondary soldier pile wall on the Preserve are not suitable to preserve the site's habitat and hydrology"* — noting that Association representatives had informed MRCA of the proposed alternatives. At the same time, MRCA's letter confirmed **no construction access license agreement has been executed yet**, MRCA Governing Board agendas for **November 4 and December 9, 2026** show zero Seabreeze or Right-of-Entry items, and on December 14 the Association confirmed in writing it holds no executed MRCA right-of-entry (leaving Coastal Commission **Condition 26** unmet). This page remains posted as background on why an independent engineering peer review and clear MRCA license terms matter before committing to an uninsured soil-nail plan.
+
 [View Printable 2-Page Roadmap (PDF)](https://seabreezewall.org/downloads/MRCA-Backfill-Public-Funding-Path-2026-12-06.pdf)   [Download PDF](https://seabreezewall.org/downloads/MRCA-Backfill-Public-Funding-Path-2026-12-06.pdf)
 
 ## Why MRCA and state agencies have a direct public interest in backfilling
@@ -36,7 +38,7 @@ Regent's December 3 FAQ says the HOA checked only FEMA and Cal OES before dismis
 - **Shoring / soldier piles (Soil Pacific 2/15/2024 Addendum & Zimprich 1/23/2024):** Drills 24-inch concrete/I-beam piles 30 ft deep in front of the wall with lagging and slurry — distinct from backfilling, and the most expensive structural replacement option.
 - **Engineered earth buttress / backfill slope (this roadmap):** Permanently places compacted engineered earth against the wall face to form a natural vegetated coastal slope without drilling into failing panels — eligible to pursue a joint MRCA public-conservation partnership.
 
-[← Back to home page & 25 public records](https://seabreezewall.org/)
+[← Back to home page & 26 public records](https://seabreezewall.org/)
 
 ---
 
