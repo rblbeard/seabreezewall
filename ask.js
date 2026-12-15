@@ -8,11 +8,11 @@
 			ready: true,
 			src: "/assets/videos/prr-1630-breaking-update.mp4",
 			poster: "/assets/images/prr-1630-video-poster.jpg",
-			title: "Breaking Update (Dec 7): What Costa Mesa's PRR #1630 City File Reveals",
-			summary: "VCA Plan Check #1 returned the soil-nail plans with structural corrections on 4 sheets, GeoKinetics' Oct 21 letter recommends a permanent repair under an emergency permit, and a Dec 2025 Sheet 1 already mapped a permanent 2:1 earth buttress with a smaller footprint than soil-nail staging.",
-			link: "/downloads/Costa-Mesa-PRR-1630-Breaking-Findings-Brief-2026-12-07.pdf",
-			linkLabel: "Open 2-Page PRR #1630 Brief →",
-			keywords: ["prr", "1630", "plan check", "vca", "shotcrete", "proof", "gk-1", "boring", "corrosive", "1005", "sheet 1", "buttress", "geokinetics", "dec 7", "objection"],
+			title: "PRR #1630 & Dec 15 City Plan Viewing: Zero Shotcrete, 40mm Hollow Bars & Foam/Subdrain Photos",
+			summary: "Dec 15 in-person City plan viewing (GSI #244209CA01) confirmed zero shotcrete drawn (50% of 2-ft panel rows un-nailed) and 40mm Titan hollow bars in 1,005 Ω-cm soil (vs. FHWA Table 3.9 <2,000 Ω-cm), while GeoKinetics' own May 7, 2024 photos (Doc #29) show exploding foam & two 4-inch wall subdrains.",
+			link: "/downloads/GeoKinetics-May7-2024-Foam-Vault-Photos-and-Corrosion-Lab-Extract-2025-04-07.pdf",
+			linkLabel: "Open Doc #29: GeoKinetics Photos & Corrosion Lab →",
+			keywords: ["prr", "1630", "plan check", "vca", "shotcrete", "proof", "gk-1", "boring", "corrosive", "1005", "1,005", "sheet 1", "buttress", "geokinetics", "dec 7", "dec 15", "objection", "titan", "hollow", "fhwa", "subdrain", "subdrains", "510", "565", "gsi", "244209ca01", "pothol", "avongard"],
 		},
 		cost: {
 			ready: true,
@@ -53,10 +53,10 @@
 		funding: {
 			ready: true,
 			src: "/assets/videos/qa-05-funding.mp4",
-			title: "MRCA Status & Public Conservation Funding Background (Updated Dec 14)",
-			summary: "On Dec 4, 2026 MRCA staff issued a redacted public Letter of Non-Objection supporting soil nails over canyon fill/soldier piles while confirming no access license is executed yet (Condition 26 unmet; zero MRCA Board items on Nov 4 or Dec 9; Coastal Dec 14 PRA also shows 3:1 ESHA mitigation, 0.422 ac wetlands & unsigned Condition 1 form). See /funding/ and Docs #27–#28.",
+			title: "MRCA Status & Public Conservation Funding Background (Updated Dec 15)",
+			summary: "On Dec 4, 2026 MRCA staff issued a redacted public Letter of Non-Objection supporting soil nails over canyon fill/soldier piles while confirming no access license is executed yet (Condition 26 unmet; zero MRCA Board items on Nov 4 or Dec 9; Coastal Dec 14 PRA also shows 3:1 ESHA mitigation, 0.422 ac wetlands & unsigned Condition 1 form; Dec 15 City plan viewing also confirmed zero shotcrete drawn & Plan Check #2 still Not Started after 33 days). See /funding/ and Docs #27–#29.",
 			link: "/funding/",
-			linkLabel: "Read the Dec 14 MRCA Update & Funding Background →",
+			linkLabel: "Read the Dec 15 MRCA Update & Funding Background →",
 			keywords: ["mrca", "prop 4", "grant", "funding", "backfill", "berm", "buttress", "conservancy", "government", "94020", "condition 26", "non-objection"],
 		},
 	};
@@ -230,7 +230,7 @@
 		const renderMatches = (matches, query) => {
 			if (!matches.length) {
 				resultsEl.innerHTML =
-					'<div class="ask-empty">No matching passages found in the 28 documents. Try shorter terms like <strong>TESSA</strong>, <strong>umbrella</strong>, <strong>D&amp;O</strong>, <strong>shotcrete</strong>, <strong>856,887</strong>, <strong>3:1</strong>, <strong>Plan Check</strong>, <strong>MRCA</strong>, <strong>two-thirds</strong>, or <strong>backfill</strong>.</div>';
+					'<div class="ask-empty">No matching passages found in the 29 documents. Try shorter terms like <strong>shotcrete</strong>, <strong>Titan</strong>, <strong>FHWA</strong>, <strong>1,005</strong>, <strong>subdrains</strong>, <strong>510</strong>, <strong>TESSA</strong>, <strong>umbrella</strong>, <strong>D&amp;O</strong>, <strong>856,887</strong>, <strong>3:1</strong>, <strong>MRCA</strong>, or <strong>two-thirds</strong>.</div>';
 				return;
 			}
 			resultsEl.innerHTML = matches
@@ -283,7 +283,7 @@
 			if (query.length < 2) return;
 
 			btn.disabled = true;
-			statusEl.textContent = "Searching all 28 documents…";
+			statusEl.textContent = "Searching all 29 documents…";
 			aiBox.hidden = true;
 			lastAnswerText = "";
 			lastSpeakToken = "";
@@ -308,7 +308,7 @@
 
 			if (!apiUrl) {
 				statusEl.textContent = matches.length
-					? `Found ${matches.length} matching passage${matches.length === 1 ? "" : "s"} across the 28 posted records.`
+					? `Found ${matches.length} matching passage${matches.length === 1 ? "" : "s"} across the 29 posted records.`
 					: "No exact keyword matches found.";
 				btn.disabled = false;
 				return;

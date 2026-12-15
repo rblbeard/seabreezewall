@@ -1285,6 +1285,49 @@ a {
 }
 
 /* Live Costa Mesa TESSA Portal Proof Card */
+.gk-photo-proof-card {
+	background: #0b192e;
+	color: #f8fafc;
+	border: 1.5px solid #dc2626;
+	border-radius: 14px;
+	overflow: hidden;
+	margin: 18px 0 18px;
+	box-shadow: 0 12px 30px rgba(15, 23, 42, 0.22);
+}
+.gk-photo-proof-card > a {
+	display: block;
+	background: #071120;
+	border-bottom: 1.5px solid #263f66;
+}
+.gk-photo-proof-card img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+.gk-photo-proof-body {
+	padding: 16px 20px 18px;
+}
+.gk-photo-proof-body h3 {
+	margin: 8px 0 10px;
+	font-size: 1.12rem;
+	color: #fff;
+}
+.gk-photo-proof-body ul {
+	margin: 0;
+	padding-left: 20px;
+	display: grid;
+	gap: 8px;
+	font-size: 0.93rem;
+	line-height: 1.48;
+	color: #e2e8f0;
+}
+.gk-photo-proof-body code {
+	background: rgba(255, 255, 255, 0.12);
+	color: #fde68a;
+	padding: 1px 5px;
+	border-radius: 4px;
+}
+
 .tessa-proof-card {
 	display: grid;
 	grid-template-columns: 1.15fr 1fr;
