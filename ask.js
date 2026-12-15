@@ -54,7 +54,7 @@
 			ready: true,
 			src: "/assets/videos/qa-05-funding.mp4",
 			title: "MRCA Status & Public Conservation Funding Background (Updated Dec 14)",
-			summary: "On Dec 4, 2026 MRCA staff issued a non-objection letter supporting soil nails over canyon fill/soldier piles on the Preserve, while confirming no construction access license is executed yet (Condition 26 still unmet; zero MRCA Board items on Nov 4 or Dec 9). See /funding/ for full context.",
+			summary: "On Dec 4, 2026 MRCA staff issued a redacted public Letter of Non-Objection supporting soil nails over canyon fill/soldier piles while confirming no access license is executed yet (Condition 26 unmet; zero MRCA Board items on Nov 4 or Dec 9; Coastal Dec 14 PRA also shows 3:1 ESHA mitigation, 0.422 ac wetlands & unsigned Condition 1 form). See /funding/ and Docs #27–#28.",
 			link: "/funding/",
 			linkLabel: "Read the Dec 14 MRCA Update & Funding Background →",
 			keywords: ["mrca", "prop 4", "grant", "funding", "backfill", "berm", "buttress", "conservancy", "government", "94020", "condition 26", "non-objection"],
@@ -230,7 +230,7 @@
 		const renderMatches = (matches, query) => {
 			if (!matches.length) {
 				resultsEl.innerHTML =
-					'<div class="ask-empty">No matching passages found in the 26 documents. Try shorter terms like <strong>Dec 11</strong>, <strong>two-thirds</strong>, <strong>March 2024</strong>, <strong>backfill</strong>, <strong>negative reserves</strong>, <strong>court record</strong>, <strong>insurance</strong>, <strong>$10,000</strong>, <strong>Plan Check</strong>, or <strong>MRCA</strong>.</div>';
+					'<div class="ask-empty">No matching passages found in the 28 documents. Try shorter terms like <strong>TESSA</strong>, <strong>umbrella</strong>, <strong>D&amp;O</strong>, <strong>shotcrete</strong>, <strong>856,887</strong>, <strong>3:1</strong>, <strong>Plan Check</strong>, <strong>MRCA</strong>, <strong>two-thirds</strong>, or <strong>backfill</strong>.</div>';
 				return;
 			}
 			resultsEl.innerHTML = matches
@@ -283,7 +283,7 @@
 			if (query.length < 2) return;
 
 			btn.disabled = true;
-			statusEl.textContent = "Searching all 26 documents…";
+			statusEl.textContent = "Searching all 28 documents…";
 			aiBox.hidden = true;
 			lastAnswerText = "";
 			lastSpeakToken = "";
@@ -308,7 +308,7 @@
 
 			if (!apiUrl) {
 				statusEl.textContent = matches.length
-					? `Found ${matches.length} matching passage${matches.length === 1 ? "" : "s"} across the 26 posted records.`
+					? `Found ${matches.length} matching passage${matches.length === 1 ? "" : "s"} across the 28 posted records.`
 					: "No exact keyword matches found.";
 				btn.disabled = false;
 				return;
