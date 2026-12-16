@@ -2,6 +2,20 @@
 
 *Plain-text companion to https://seabreezewall.org/fhwa-fact-check/ · Independent homeowner fact-check · December 16, 2026*
 
+## Breaking Record Check: Management's Dec. 16 (2:17 PM) "Is It Really an Emergency?" E-Blast (`#dec16-qa`)
+
+Three and a half hours before the Dec. 16 (6:00 PM) Board meeting, management e-blasted a 2-page Q&A titled *"Hilfiker Wall: Is It Really an Emergency?"* Five verified record facts left out of that handout:
+
+1. **Admits corrosive soil rusted out the steel wire mesh (p. 1) — undercutting hollow-bar soil nails:** Today's sheet states *"the wire mesh reinforcement system has steadily deteriorated due to rust and corrosion"* and has *"come loose in places."* Yet `FHWA-NHI-14-007` Sec. 10.4.3 (p. 269) states hollow-bar steel soil nails are **"not recommended"** in aggressive soil (`1,005 Ω-cm` vs. `> 3,000 Ω-cm`), and submitted plans draw **zero shotcrete** even though the HOA's own geotechnical firm recommended *"shotcrete and soil nails"* plus ~5% (~14) proof tests (Apr. 7, 2025 & Oct. 21, 2026).
+2. **Confirms City, County & Fish & Wildlife permits are ALL still "in process" (p. 2):** Live Costa Mesa TESSA records checked at 2:03 PM today confirm permit `BPCF-26-0077` remains **In Review (56%)** with **Plan Check #2: Not Started after 34 days** — and the Association confirmed in writing Dec. 14 it holds **no countersigned construction contract** and **no executed Preserve access license**.
+3. **Reports Dec. 3 Coastal permit acceptance before tonight's meeting (p. 2):** Today's sheet states the Association *"formally accepted"* Coastal permit `G-5-26-0109` on Dec. 3, 2026 (carrying Attorney General indemnity under Conditions 6–7 and a May 22, 2027 Regular CDP deadline under Condition 8), yet Coastal's Dec. 14 public file contained only an unsigned form and no open Board meeting took place between Nov. 18 and tonight.
+4. **Omits excluded 25-ft upslope backyard potholing & $0 HOA insurance:** Both proposals (Dec. 30, 2024 pp. 4 & 8 Item q; Feb. 11, 2026 p. 4) exclude utility locating and 25-ft potholing (~13 vertical yard holes), leaving excavation and upslope yard restoration on the HOA (`CC&Rs Art. II § 7`, est. `$15k–$45k+` extra) while the HOA's `$16M` insurance tower provides **$0 coverage** for earth movement or load-bearing wall work (and Board D&O Exclusions K & L exclude property damage and failure to maintain adequate insurance/bonds).
+5. **No homeowner vote tonight & the $856,887 wall reserve:** Borrowing requires a **67% formal 30-day secret mail-in ballot** (`CC&Rs Art. II § 2(c)` p. 7; `Civ. Code §§ 5100, 5115`) — not a show of hands tonight. Board special-assessment authority without a vote is capped at 5% of FY 2026–27 gross expenses (`$364,320 × 5% = $18,216` total, or `~$198/lot` under `Civ. Code § 5605(b)` & `CC&Rs Art. V § 4` p. 30), while p. 9 of the March 31, 2026 Annual Mailer already allocates **$856,887 in reserves** toward *Hilfiker Wall Repairs* (`$1,200,000` cost).
+
+**Management's Dec. 16 (2:17 PM) "Is It Really an Emergency?" E-Blast (Doc #32, 2 pp., metadata stripped):** https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-Emergency-QA-2026-12-16.pdf
+
+---
+
 Permit filings for Costa Mesa `BPCF-26-0077` (p. 2), Coastal Emergency Application `Att. 2` (Oct. 28, 2026), and the Nov. 23, 2026 HOA Board update state that hollow-bar soil nails will extend the life of the 1990 Hilfiker wall by **50 to 75 years** (or ~50 years) under Federal Highway Administration (FHWA) standards.
 
 Comparing the submitted plans (`GSI #244209CA01`, viewed Dec. 15 under `H&S Code § 19851`) and GeoKinetics' own April 7, 2025 City report (`PRR #1630`) against the official 425-page **`FHWA-NHI-14-007` (Feb. 2015)**, **`FHWA-CFL/TD-10-002` (Aug. 2010)**, and **Caltrans (2022–Jan. 2026)** manuals reveals six major discrepancies:
