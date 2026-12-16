@@ -8,11 +8,11 @@
 			ready: true,
 			src: "/assets/videos/prr-1630-breaking-update.mp4",
 			poster: "/assets/images/prr-1630-video-poster.jpg",
-			title: "PRR #1630 & Dec 15 City Plan Viewing: Zero Shotcrete, 40mm Hollow Bars & Foam/Subdrain Photos",
-			summary: "Dec 15 in-person City plan viewing (GSI #244209CA01) confirmed zero shotcrete drawn (50% of 2-ft panel rows un-nailed) and 40mm Titan hollow bars in 1,005 Ω-cm soil (vs. FHWA Table 3.9 <2,000 Ω-cm), while GeoKinetics' own May 7, 2024 photos (Doc #29) show exploding foam & two 4-inch wall subdrains.",
-			link: "/downloads/GeoKinetics-May7-2024-Foam-Vault-Photos-and-Corrosion-Lab-Extract-2025-04-07.pdf",
-			linkLabel: "Open Doc #29: GeoKinetics Photos & Corrosion Lab →",
-			keywords: ["prr", "1630", "plan check", "vca", "shotcrete", "proof", "gk-1", "boring", "corrosive", "1005", "1,005", "sheet 1", "buttress", "geokinetics", "dec 7", "dec 15", "objection", "titan", "hollow", "fhwa", "subdrain", "subdrains", "510", "565", "gsi", "244209ca01", "pothol", "avongard"],
+			title: "PRR #1630, Dec 15 Plan Viewing & Official FHWA-NHI-14-007 / Caltrans Fact-Check",
+			summary: "Dec 15 in-person City plan viewing (GSI #244209CA01) confirmed zero shotcrete drawn (50% of 2-ft panel rows un-nailed) and 40mm Titan hollow bars in 1,005 Ω-cm corrosive soil — where FHWA-NHI-14-007 Tables 7.1–7.3 (>3,000 Ω-cm non-aggressive) & Sec. 10.4.3 state hollow bars are 'not recommended,' Sec. 6.9.1 excludes hydrostatic pressure, and GeoKinetics' own May 7, 2024 photos (Doc #29) show extruded foam & two wet 4-inch subdrains.",
+			link: "/fhwa-fact-check/",
+			linkLabel: "Read Full FHWA-NHI-14-007 & Caltrans Fact-Check + Doc #30 PDF →",
+			keywords: ["prr", "1630", "plan check", "vca", "shotcrete", "proof", "gk-1", "boring", "corrosive", "1005", "1,005", "sheet 1", "buttress", "geokinetics", "dec 7", "dec 15", "dec 16", "objection", "titan", "hollow", "fhwa", "nhi-14-007", "caltrans", "50 year", "50-year", "75 year", "lifespan", "hydrostatic", "precast", "table 7.2", "10.4.3", "subdrain", "subdrains", "510", "565", "gsi", "244209ca01", "pothol", "avongard"],
 		},
 		cost: {
 			ready: true,
@@ -230,7 +230,7 @@
 		const renderMatches = (matches, query) => {
 			if (!matches.length) {
 				resultsEl.innerHTML =
-					'<div class="ask-empty">No matching passages found in the 29 documents. Try shorter terms like <strong>shotcrete</strong>, <strong>Titan</strong>, <strong>FHWA</strong>, <strong>1,005</strong>, <strong>subdrains</strong>, <strong>510</strong>, <strong>TESSA</strong>, <strong>umbrella</strong>, <strong>D&amp;O</strong>, <strong>856,887</strong>, <strong>3:1</strong>, <strong>MRCA</strong>, or <strong>two-thirds</strong>.</div>';
+					'<div class="ask-empty">No matching passages found in the 31 documents. Try shorter terms like <strong>FHWA</strong>, <strong>Caltrans</strong>, <strong>50-year</strong>, <strong>hydrostatic</strong>, <strong>shotcrete</strong>, <strong>Titan</strong>, <strong>1,005</strong>, <strong>subdrains</strong>, <strong>TESSA</strong>, <strong>umbrella</strong>, <strong>D&amp;O</strong>, <strong>856,887</strong>, or <strong>two-thirds</strong>.</div>';
 				return;
 			}
 			resultsEl.innerHTML = matches
@@ -283,7 +283,7 @@
 			if (query.length < 2) return;
 
 			btn.disabled = true;
-			statusEl.textContent = "Searching all 29 documents…";
+			statusEl.textContent = "Searching all 31 documents…";
 			aiBox.hidden = true;
 			lastAnswerText = "";
 			lastSpeakToken = "";
@@ -308,7 +308,7 @@
 
 			if (!apiUrl) {
 				statusEl.textContent = matches.length
-					? `Found ${matches.length} matching passage${matches.length === 1 ? "" : "s"} across the 29 posted records.`
+					? `Found ${matches.length} matching passage${matches.length === 1 ? "" : "s"} across the 31 posted records.`
 					: "No exact keyword matches found.";
 				btn.disabled = false;
 				return;
