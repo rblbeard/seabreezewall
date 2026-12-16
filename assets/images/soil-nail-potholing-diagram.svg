@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" role="img" aria-labelledby="potholeTitle potholeDesc">
+	<title id="potholeTitle">Illustrative Cross-Section: What Potholing Every 25 Feet Involves on a Soil-Nail Wall Retrofit</title>
+	<desc id="potholeDesc">Engineering schematic showing vertical hydro-vac potholes dug straight down from the horizontal ground surface of upslope backyards every 25 feet (about 13 holes along a 318-foot wall) to expose and monitor buried utilities before 38-foot soil nails are drilled at 20 degrees (35.7 feet horizontally) beneath the yards.</desc>
+	<defs>
+		<marker id="arrowRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+			<path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"/>
+		</marker>
+		<marker id="arrowNavy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+			<path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+		</marker>
+		<marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+			<path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+		</marker>
+	</defs>
+
+	<!-- Solid Light Sky Background (consistent across all browsers & PDF viewers) -->
+	<rect width="1120" height="620" fill="#f8fafc" rx="12"/>
+	<rect x="0" y="64" width="1120" height="456" fill="#eff6ff"/>
+
+	<!-- Header Banner -->
+	<rect x="0" y="0" width="1120" height="64" fill="#0f172a" rx="12"/>
+	<rect x="0" y="48" width="1120" height="16" fill="#0f172a"/>
+	<text x="26" y="27" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="800" fill="#fbbf24" letter-spacing="1.1">ILLUSTRATIVE ENGINEERING CROSS-SECTION (NOT TO SCALE) · WHAT “POTHOLING EVERY 25 FEET” MEANS</text>
+	<text x="26" y="50" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18.5" font-weight="900" fill="#ffffff">Horizontal Surface Potholes Dug Down Through Upslope Yards — Not Into the Wall Face</text>
+
+	<!-- Ground & Soil Mass (solid warm earth layers) -->
+	<polygon points="365,164 1096,164 1096,522 24,522 24,476 335,476 365,164" fill="#ecd9bc"/>
+	<polygon points="365,330 1096,330 1096,522 24,522 24,476 335,476" fill="#dfc49c" opacity="0.65"/>
+
+	<!-- Grass / Patio Surface above wall -->
+	<rect x="365" y="154" width="380" height="12" fill="#4ade80" stroke="#15803d" stroke-width="1"/>
+	<rect x="745" y="154" width="160" height="12" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+	<text x="372" y="146" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#166534">HORIZONTAL BACKYARD SURFACE (Patios, Turf &amp; Utility Zone)</text>
+
+	<!-- Stylized Upslope Home Silhouette on far right -->
+	<rect x="920" y="96" width="154" height="68" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+	<polygon points="910,98 997,72 1084,98" fill="#64748b"/>
+	<rect x="940" y="114" width="32" height="22" fill="#bae6fd" stroke="#475569" stroke-width="1.5"/>
+	<rect x="990" y="114" width="32" height="22" fill="#bae6fd" stroke="#475569" stroke-width="1.5"/>
+	<rect x="925" y="164" width="144" height="18" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+	<text x="997" y="154" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="900" fill="#0f172a">UPSLOPE HOMES</text>
+	<text x="997" y="177" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#ffffff">Foundations / Slabs</text>
+
+	<!-- Horizontal spacing dimension line between potholes -->
+	<line x1="484" y1="106" x2="672" y2="106" stroke="#b91c1c" stroke-width="2" marker-start="url(#arrowRed)" marker-end="url(#arrowRed)"/>
+	<line x1="484" y1="98" x2="484" y2="146" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2"/>
+	<line x1="672" y1="98" x2="672" y2="146" stroke="#b91c1c" stroke-width="1.4" stroke-dasharray="3,2"/>
+	<rect x="478" y="74" width="202" height="44" rx="6" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+	<text x="579" y="92" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="900" fill="#991b1b">EVERY 25 FEET ALONG WALL</text>
+	<text x="579" y="109" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#7f1d1d">318 ft ÷ 25 ft ≈ 13 Potholes</text>
+
+	<!-- Pothole callout label -->
+	<rect x="700" y="74" width="198" height="58" rx="7" fill="#ffffff" stroke="#b91c1c" stroke-width="1.5"/>
+	<text x="710" y="92" font-family="system-ui, sans-serif" font-size="11.5" font-weight="900" fill="#991b1b">Vertical Hydro-Vac Pothole</text>
+	<text x="710" y="107" font-family="system-ui, sans-serif" font-size="10.5" fill="#1e293b">8"–18" wide × 2–10+ ft deep</text>
+	<text x="710" y="122" font-family="system-ui, sans-serif" font-size="10.5" fill="#1e293b">Kept exposed &amp; monitored</text>
+	<line x1="700" y1="112" x2="688" y2="152" stroke="#b91c1c" stroke-width="1.5"/>
+
+	<!-- Pothole #1 (Vertical hydro-vac hole dug down from backyard surface) -->
+	<rect x="462" y="154" width="44" height="90" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="5,3"/>
+	<rect x="454" y="148" width="60" height="7" fill="#b91c1c" rx="2"/>
+	<circle cx="477" cy="218" r="9" fill="#f59e0b" stroke="#78350f" stroke-width="2"/>
+	<text x="477" y="221.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff">G</text>
+	<circle cx="494" cy="232" r="8" fill="#0284c7" stroke="#0c4a6e" stroke-width="2"/>
+	<text x="494" y="235" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8" font-weight="900" fill="#ffffff">W</text>
+
+	<!-- Pothole #2 (25 ft spacing illustration) -->
+	<rect x="650" y="154" width="44" height="122" fill="#ffffff" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="5,3"/>
+	<rect x="642" y="148" width="60" height="7" fill="#b91c1c" rx="2"/>
+	<circle cx="672" cy="252" r="11" fill="#16a34a" stroke="#14532d" stroke-width="2"/>
+	<text x="672" y="255.5" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8.5" font-weight="900" fill="#ffffff">S</text>
+	<circle cx="660" cy="224" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.8"/>
+	<text x="660" y="227" text-anchor="middle" font-family="system-ui, sans-serif" font-size="7.5" font-weight="900" fill="#ffffff">E</text>
+
+	<!-- Horizontal Nail Reach Dimension Bar (35.7 ft beneath yards) -->
+	<line x1="370" y1="184" x2="880" y2="184" stroke="#0f172a" stroke-width="2" marker-start="url(#arrowNavy)" marker-end="url(#arrowNavy)"/>
+	<line x1="880" y1="176" x2="880" y2="412" stroke="#0f172a" stroke-width="1.3" stroke-dasharray="4,3"/>
+	<rect x="514" y="170" width="248" height="24" rx="5" fill="#0f172a"/>
+	<text x="638" y="186" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.3" font-weight="800" fill="#ffffff">38-ft Nails @ 20° = ~35.7 ft Under Yards</text>
+
+	<!-- 40-ft Existing Hilfiker Precast Concrete MSE Wall -->
+	<g id="hilfikerWall">
+		<rect x="335" y="164" width="32" height="31" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="195" width="32" height="31" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="226" width="32" height="31" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="257" width="32" height="31" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="288" width="32" height="31" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="319" width="32" height="31" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="350" width="32" height="31" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="381" width="32" height="31" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="412" width="32" height="31" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+		<rect x="335" y="443" width="32" height="33" fill="#e2e8f0" stroke="#334155" stroke-width="1.5"/>
+	</g>
+
+	<!-- Soil Nails drilled at 20 degrees downward every other panel row -->
+	<g stroke-linecap="round">
+		<!-- Row 1 (38 ft long, reaches x=880 under backyards!) -->
+		<line x1="333" y1="210" x2="880" y2="409" stroke="#64748b" stroke-width="12" opacity="0.45"/>
+		<line x1="333" y1="210" x2="880" y2="409" stroke="#1e293b" stroke-width="4.5"/>
+		<!-- Row 2 -->
+		<line x1="333" y1="272" x2="840" y2="456" stroke="#64748b" stroke-width="12" opacity="0.45"/>
+		<line x1="333" y1="272" x2="840" y2="456" stroke="#1e293b" stroke-width="4.5"/>
+		<!-- Row 3 -->
+		<line x1="333" y1="334" x2="770" y2="493" stroke="#64748b" stroke-width="12" opacity="0.45"/>
+		<line x1="333" y1="334" x2="770" y2="493" stroke="#1e293b" stroke-width="4.5"/>
+		<!-- Row 4 -->
+		<line x1="333" y1="396" x2="670" y2="516" stroke="#64748b" stroke-width="12" opacity="0.45"/>
+		<line x1="333" y1="396" x2="670" y2="516" stroke="#1e293b" stroke-width="4.5"/>
+	</g>
+	<!-- Exposed steel bearing plates on wall face (NO shotcrete) -->
+	<rect x="328" y="200" width="7" height="20" fill="#dc2626"/>
+	<rect x="328" y="262" width="7" height="20" fill="#dc2626"/>
+	<rect x="328" y="324" width="7" height="20" fill="#dc2626"/>
+	<rect x="328" y="386" width="7" height="20" fill="#dc2626"/>
+
+	<!-- Caltrans 2.5 ft clearance callout between Pothole #2 utility & Top Soil Nail -->
+	<line x1="672" y1="276" x2="672" y2="332" stroke="#0f766e" stroke-width="2.4" marker-start="url(#arrowTeal)" marker-end="url(#arrowTeal)"/>
+	<rect x="688" y="274" width="186" height="44" rx="6" fill="#ecfdf5" stroke="#0f766e" stroke-width="1.5"/>
+	<text x="697" y="292" font-family="system-ui, sans-serif" font-size="11.2" font-weight="900" fill="#065f46">≥ 2.5 ft Utility Clearance</text>
+	<text x="697" y="307" font-family="system-ui, sans-serif" font-size="10" fill="#064e3b">Caltrans Soil Nail Manual (2026, p. 6)</text>
+
+	<!-- Left-side Explanatory Callouts (Preserve / Wall Face Side) -->
+	<rect x="24" y="84" width="290" height="122" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+	<text x="38" y="105" font-family="system-ui, sans-serif" font-size="12.5" font-weight="900" fill="#0f172a">1. Why Potholes Are Required</text>
+	<text x="38" y="124" font-family="system-ui, sans-serif" font-size="11.2" fill="#334155">• Cal. Gov. Code § 4216.4 (DigAlert 811):</text>
+	<text x="48" y="139" font-family="system-ui, sans-serif" font-size="11.2" fill="#334155">Must expose lines before rotary drilling</text>
+	<text x="38" y="157" font-family="system-ui, sans-serif" font-size="11.2" fill="#334155">• Prevents severing gas, sewer, water, pool</text>
+	<text x="48" y="172" font-family="system-ui, sans-serif" font-size="11.2" fill="#334155">or electrical lines &amp; grout blow-through</text>
+	<text x="38" y="190" font-family="system-ui, sans-serif" font-size="11.2" fill="#334155">• Monitors ground settlement during drilling</text>
+
+	<rect x="24" y="220" width="290" height="122" rx="9" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5"/>
+	<text x="38" y="241" font-family="system-ui, sans-serif" font-size="12.5" font-weight="900" fill="#991b1b">2. Excluded From Both Proposals!</text>
+	<text x="38" y="260" font-family="system-ui, sans-serif" font-size="11.2" fill="#1e293b">• Dec. 30, 2024 Soil-Nail Proposal (pp. 4, 8):</text>
+	<text x="48" y="275" font-family="system-ui, sans-serif" font-size="11.2" font-weight="700" fill="#991b1b">Checks Potholing &amp; Utilities EXCLUDED</text>
+	<text x="38" y="293" font-family="system-ui, sans-serif" font-size="11.2" fill="#1e293b">• Feb. 11, 2026 Civil Eng. Proposal (p. 4):</text>
+	<text x="48" y="308" font-family="system-ui, sans-serif" font-size="11.2" font-weight="700" fill="#991b1b">Excludes Utility Survey &amp; Potholing</text>
+	<text x="38" y="328" font-family="system-ui, sans-serif" font-size="11.2" fill="#334155">→ HOA bears 100% of cost + yard repair</text>
+
+	<rect x="24" y="356" width="290" height="86" rx="9" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+	<text x="38" y="376" font-family="system-ui, sans-serif" font-size="12" font-weight="900" fill="#92400e">3. Existing 40-ft Hilfiker Wall Face</text>
+	<text x="38" y="394" font-family="system-ui, sans-serif" font-size="11" fill="#1e293b">• Submitted plans draw ZERO shotcrete</text>
+	<text x="38" y="410" font-family="system-ui, sans-serif" font-size="11" fill="#1e293b">• 50% of 2-ft panel rows get ZERO nails</text>
+	<text x="38" y="426" font-family="system-ui, sans-serif" font-size="11" fill="#1e293b">• Base vault: two 4" subdrains un-scoped</text>
+	<line x1="314" y1="396" x2="328" y2="396" stroke="#b45309" stroke-width="1.6"/>
+
+	<!-- Base Toe & Vault -->
+	<rect x="282" y="454" width="48" height="22" fill="#64748b" stroke="#0f172a" stroke-width="1.5"/>
+	<circle cx="298" cy="465" r="5" fill="#38bdf8" stroke="#0c4a6e" stroke-width="1.5"/>
+	<circle cx="314" cy="465" r="5" fill="#38bdf8" stroke="#0c4a6e" stroke-width="1.5"/>
+	<text x="38" y="498" font-family="system-ui, sans-serif" font-size="11.2" font-weight="800" fill="#334155">RANDALL PRESERVE / TOE</text>
+	<text x="218" y="498" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#0369a1">Base Vault (2 × 4" Subdrains)</text>
+
+	<!-- Legend & Bottom Disclaimer Bar -->
+	<rect x="24" y="532" width="1072" height="74" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+	<circle cx="46" cy="552" r="7" fill="#f59e0b" stroke="#78350f" stroke-width="1.5"/>
+	<text x="59" y="556" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a">G = Gas Line</text>
+	<circle cx="152" cy="552" r="7" fill="#0284c7" stroke="#0c4a6e" stroke-width="1.5"/>
+	<text x="165" y="556" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a">W = Water / Irrigation</text>
+	<circle cx="315" cy="552" r="7" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+	<text x="328" y="556" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a">S = Sewer / Storm / Pool Drain</text>
+	<circle cx="520" cy="552" r="7" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+	<text x="533" y="556" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a">E = Electric / Fiber</text>
+	<rect x="665" y="546" width="16" height="12" fill="#dc2626"/>
+	<text x="687" y="556" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f172a">Exposed 8"×8" Steel Nail Plate (No Shotcrete)</text>
+
+	<text x="38" y="579" font-family="system-ui, sans-serif" font-size="10.5" fill="#475569">Note: Illustrative engineering schematic prepared by a California Seabreeze homeowner from Dec. 15, 2026 in-person Costa Mesa plan viewing (GSI #244209CA01),</text>
+	<text x="38" y="594" font-family="system-ui, sans-serif" font-size="10.5" fill="#475569">California Gov. Code § 4216.4, FHWA-NHI-14-007 (Sec. 2.5.2), Caltrans Soil Nail Walls Manual (Jan. 2026, pp. 2 &amp; 6), and HOA proposals. Not drawn to scale.</text>
+</svg>

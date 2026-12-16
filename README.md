@@ -12,5 +12,7 @@
 - `funding/` — MRCA & public conservation funding background and Dec 15 update.
 - `videos.html` — Cleaned-up Video Archive of earlier community briefings (duplicates removed).
 - `downloads/` — All 31 verified federal FHWA, Caltrans, City of Costa Mesa, California Coastal Commission, MRCA, official owner-wide disclosure, and homeowner summary PDFs served directly from `seabreezewall.org/downloads/`.
+- `assets/images/og-fhwa-potholing-dec16.jpg` — Bold 1200×675 Dec. 16 forward/OpenGraph graphic highlighting the FHWA/Caltrans 50-year check & potholing exclusions.
+- `assets/images/soil-nail-potholing-diagram.svg` — Illustrative engineering cross-section diagram explaining horizontal-surface hydro-vac potholing every 25 feet (~13 holes) & contract exclusions.
 - `assets/images/og-preview.jpg` — Optimized 1200×675 Open Graph / social preview thumbnail.
 - `CNAME` — Custom domain configuration (`seabreezewall.org`).

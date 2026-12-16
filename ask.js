@@ -12,7 +12,7 @@
 			summary: "Dec 15 in-person City plan viewing (GSI #244209CA01) confirmed zero shotcrete drawn (50% of 2-ft panel rows un-nailed) and 40mm Titan hollow bars in 1,005 Ω-cm corrosive soil — where FHWA-NHI-14-007 Tables 7.1–7.3 (>3,000 Ω-cm non-aggressive) & Sec. 10.4.3 state hollow bars are 'not recommended,' Sec. 6.9.1 excludes hydrostatic pressure, and GeoKinetics' own May 7, 2024 photos (Doc #29) show extruded foam & two wet 4-inch subdrains.",
 			link: "/fhwa-fact-check/",
 			linkLabel: "Read Full FHWA-NHI-14-007 & Caltrans Fact-Check + Doc #30 PDF →",
-			keywords: ["prr", "1630", "plan check", "vca", "shotcrete", "proof", "gk-1", "boring", "corrosive", "1005", "1,005", "sheet 1", "buttress", "geokinetics", "dec 7", "dec 15", "dec 16", "objection", "titan", "hollow", "fhwa", "nhi-14-007", "caltrans", "50 year", "50-year", "75 year", "lifespan", "hydrostatic", "precast", "table 7.2", "10.4.3", "subdrain", "subdrains", "510", "565", "gsi", "244209ca01", "pothol", "avongard"],
+			keywords: ["prr", "1630", "plan check", "vca", "shotcrete", "proof", "gk-1", "boring", "corrosive", "1005", "1,005", "sheet 1", "buttress", "geokinetics", "dec 7", "dec 15", "dec 16", "objection", "titan", "hollow", "fhwa", "nhi-14-007", "caltrans", "50 year", "50-year", "75 year", "lifespan", "hydrostatic", "precast", "table 7.2", "10.4.3", "subdrain", "subdrains", "510", "565", "gsi", "244209ca01", "pothol", "potholing", "pothole", "daylight", "hydro-vac", "hydrovac", "item q", "4216", "avongard"],
 		},
 		cost: {
 			ready: true,
@@ -230,7 +230,7 @@
 		const renderMatches = (matches, query) => {
 			if (!matches.length) {
 				resultsEl.innerHTML =
-					'<div class="ask-empty">No matching passages found in the 31 documents. Try shorter terms like <strong>FHWA</strong>, <strong>Caltrans</strong>, <strong>50-year</strong>, <strong>hydrostatic</strong>, <strong>shotcrete</strong>, <strong>Titan</strong>, <strong>1,005</strong>, <strong>subdrains</strong>, <strong>TESSA</strong>, <strong>umbrella</strong>, <strong>D&amp;O</strong>, <strong>856,887</strong>, or <strong>two-thirds</strong>.</div>';
+					'<div class="ask-empty">No matching passages found in the 31 documents. Try shorter terms like <strong>FHWA</strong>, <strong>Caltrans</strong>, <strong>potholing</strong>, <strong>50-year</strong>, <strong>hydrostatic</strong>, <strong>shotcrete</strong>, <strong>Titan</strong>, <strong>1,005</strong>, <strong>subdrains</strong>, <strong>TESSA</strong>, <strong>umbrella</strong>, <strong>D&amp;O</strong>, <strong>856,887</strong>, or <strong>two-thirds</strong>.</div>';
 				return;
 			}
 			resultsEl.innerHTML = matches

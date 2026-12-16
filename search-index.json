@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-16-fhwa-uncut-chapters",
+  "version": "2026-12-16-potholing-and-fhwa",
   "docCount": 31,
-  "chunkCount": 277,
+  "chunkCount": 278,
   "chunks": [
     {
       "id": "web-dec11-faq-check",
@@ -2218,6 +2218,14 @@
       "url": "/downloads/FHWA-NHI-14-007-Complete-Ch7-Corrosion-Ch10-Hollow-Bars-and-Sec6-9-Drainage.pdf",
       "page": 1,
       "text": "Complete uncut 34-page public-domain federal extract from USDOT FHWA-NHI-14-007 (Geotechnical Engineering Circular No. 7: Soil Nail Walls Reference Manual, February 2015, Lazarte et al.), hosted directly as Doc #31 alongside the full 425-page official USDOT ROSA P record (https://rosap.ntl.bts.gov/view/dot/40556): includes complete Section 6.9 Drainage and Drainage Details (Manual pp. 188-193: facings are not designed to resist hydrostatic forces, groundwater kept at least 2 ft below nails and wall toe), complete Chapter 7 Corrosion Protection (Manual pp. 205-223: Tables 7.1-7.3, Figure 7.2 decision flowchart, Section 7.6.2 grout cover cannot be relied upon in aggressive conditions, Equation 7.1 sacrificial steel for controlled MSE backfill, Section 7.6.7 minimum 2 in. exterior nail-head cover, Section 7.7.2b low risk tolerance where failure risks injury or life, Section 7.9 unusual marine/chloride conditions), and complete Chapter 10 Considerations for Hollow Bar Soil Nails (Manual pp. 265-271: Section 10.4.1 coating abrasion during rotary drilling, Section 10.4.3 if soil is classified as aggressive under Table 7.2 >3,000 ohm-cm the use of HBSNs is not recommended)."
+    },
+    {
+      "id": "web-dec16-potholing",
+      "doc": "What Potholing Every 25 Feet Looks Like, Contract Exclusions & Who Pays (Dec. 16, 2026)",
+      "category": "City Plan Check & Engineering",
+      "url": "/#potholing",
+      "page": 1,
+      "text": "Potholing every 25 feet (approximately 13 vertical hydro-vac test holes across the 318-foot Hilfiker wall) noted on the final sheet of submitted City plans (GSI #244209CA01, viewed Dec. 15, 2026): Under California Government Code section 4216.4 (DigAlert 811), potholing (daylighting) digs narrow 8-to-18-inch wide by 2-to-10+ foot deep vertical holes straight down from the horizontal ground surface — primarily inside the six upslope backyards where 38-foot soil nails angled at 20 degrees extend approximately 35.7 feet horizontally beneath patios, lawns, and buried gas, water, sewer, electrical, pool, and drain pipes (and/or along buried toe storm drains) — NOT into the vertical concrete wall face. Holes are kept exposed (plated/barricaded between shifts) and monitored during drilling to verify at least 2.5 ft clearance (Caltrans Soil Nail Walls Jan. 2026 p. 6), watch for pressurized hollow-bar grout blowing into cracked sewers/drains, and monitor ground settlement. Caltrans (Jan. 2026 p. 2) explicitly lists utilities behind the wall within the soil-nail reinforced zone as making soil nail walls not feasible. Contract Coverage & Who Pays: On page 4 (Scope Responsibility table) of the Dec. 30, 2024 soil-nail contractor proposal, both Utilities Location and Potholing are checked Excluded; page 8 (Item q) assigns pre-mobilization utility locating to the Owner (HOA) and excludes specific locating (potholing), removal, and relocation from the contractor scope, while page 4 conditions pricing on continuous unobstructed work from mobilization. The Feb. 11, 2026 civil engineering proposal (p. 4) also excludes Geophysical Utility Survey and Potholing. Under CC&Rs Article II Section 7 (p. 11), the Association (all 92 homeowners) bears 100% of locating, hydro-vac excavation/monitoring, utility relocation or rig standby, and restoring cut backyard patios, pavers, turf, and irrigation — an illustrative homeowner cost estimate of $15,000 to $45,000+ across ~13 tight-access holes before utility relocation or standby (no vendor potholing bid has been published by the Board). Illustrative diagram: /assets/images/soil-nail-potholing-diagram.svg."
     }
   ]
 }
