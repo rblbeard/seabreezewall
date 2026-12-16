@@ -17,11 +17,11 @@
 		cost: {
 			ready: true,
 			src: "/assets/videos/qa-01-cost.mp4",
-			title: "How much has been spent — and what is the real total cost?",
-			summary: "Ledger-verified $612,692 already spent since Jan 2024, plus Regent's $1.5M estimate financed 10-15 years = $2.8M-$3.5M+ total.",
-			link: "/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf",
-			linkLabel: "Open Regent Dec 3 FAQ →",
-			keywords: ["cost", "spent", "million", "612", "748", "loan", "interest", "debt", "assessment", "budget"],
+			title: "How much has been spent — and what is the HOA's Nov. 30 financial health?",
+			summary: "Ledger-verified $621,397 spent since Jan. 2024 (incl. $8,705 in Nov. 2026), $1,073,414 total reserve cash with 3 negative reserve lines (-$558,960), a $264,406 CD maturing Dec. 18, plus Regent's $1.5M estimate financed 10–15 yrs = $2.8M–$3.5M+ total.",
+			link: "/#financial-health",
+			linkLabel: "Read Nov. 30 Financial Health Snapshot & Cost Calculator →",
+			keywords: ["cost", "spent", "million", "612", "621", "748", "756", "loan", "interest", "debt", "assessment", "budget", "financial", "health", "balance sheet", "nov 30", "november", "cd", "264,406", "541,096", "1,073,414"],
 		},
 		cancel: {
 			ready: true,

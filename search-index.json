@@ -1,7 +1,7 @@
 {
-  "version": "2026-12-15",
+  "version": "2026-12-15-evening",
   "docCount": 29,
-  "chunkCount": 273,
+  "chunkCount": 274,
   "chunks": [
     {
       "id": "web-dec11-faq-check",
@@ -2186,6 +2186,14 @@
       "url": "/downloads/GeoKinetics-May7-2024-Foam-Vault-Photos-and-Corrosion-Lab-Extract-2025-04-07.pdf",
       "page": 4,
       "text": "Page 4 (Report p. 347, Applied GeoKinetics Apr. 7, 2025 City PRR #1630): Project X Corrosion Engineering Laboratory Report S250228B (Page 2, March 4, 2025, Client HAI, Job Name Seabreeze, Client Job Number GK-25-001) for boring GK-1 at 19 to 38 feet depth: Minimum Electrical Resistivity 1,005 ohm-cm and As-Received Resistivity 1,139 ohm-cm (ASTM G187), pH 8.9 (ASTM G51), Sulfates 195.4 mg/kg / 0.0195 wt% (ASTM D4327), Chlorides 88.2 mg/kg / 0.0088 wt% (ASTM D4327). Under FHWA-NHI-14-007 Table 3.9, soil electrical resistivity below 2,000 ohm-cm is classified as aggressive and corrosive, calling for Class I full-length PVC or HDPE corrosion encapsulation rather than bare hollow-bar grouted anchors."
+    },
+    {
+      "id": "web-dec15-financial-health",
+      "title": "November 30, 2026 HOA Financial Health Snapshot & Homeowner Estimate (Updated Dec. 15)",
+      "category": "Reserves, Insurance & Governance",
+      "url": "/#financial-health",
+      "page": null,
+      "text": "Plain-English summary compiled from the California Seabreeze Community Association November 30, 2026 Balance Sheet and Income & Expense Statement (posted to owners December 15, 2026; no raw report pages or bank account numbers published), October 31, 2026 Balance Sheet, February 13, 2026 Reserve Study, and 2026-2027 Annual Mailer (p. 9). Total reserve cash across all accounts as of November 30, 2026 is $1,073,413.66 (+$5,145.28 vs. Oct. 31, after $17,941.37 inflows minus $12,796.09 total November reserve spending), plus $79,324.80 operating cash. Another $8,704.99 was spent on the Hilfiker wall in November 2026, pushing post-January 2024 wall spending to $621,397 ($756,754 counting the $135,357 deficit carried into 2024), all before a City permit is issued or a single soil nail is drilled. Three reserve categories are now negative totaling -$558,960.09: GL 2322 Hilfiker Wall Reserve (-$541,096.46), GL 2113 Access/Entry System Reserve (-$13,952.96), and newly negative GL 2195 Electrical Reserve (-$3,910.67). Non-wall positive reserve categories total over $558,000 plus $50,380 reserve interest: Streets/Drive $257,088, Pool/Spa $107,732, Lighting $44,571, Sewer Pump $36,326, Irrigation $24,630, Painting $20,981, Roofs $20,415, Fountain $19,546, Fence & Gates $18,878, Monuments $17,811, Gate Operators $3,970, Mailboxes $1,201, Termite $32. Dedicated Special Assessment cash holds $301,977.34 ($37,571.18 liquid after a -$8,687.48 November cash drop plus a $264,406.16 Special Assessment CD maturing Friday, December 18, 2026), and the dedicated Settlement bank account holds $885.39, while paper reserve liabilities still carry $1,008,813.54 across GL 2133 HSA ($364,172) and GL 2134 Settlement ($644,641.54). Operating YTD net income (8 months into FY) is -$983.24, with Access Gates ($11,687 vs. $10,000 budget), Income Taxes ($8,400 vs. $2,700 budget), Pool Extras ($4,539 vs. $4,500), and Common Area Maintenance ($3,125 vs. $1,200) over annual budget, and Operating Legal Services (GL 5221) showing $0 in November ($2,613.50 YTD vs. $10,000 annual budget). Homeowner Financial Health Estimate (explicitly labeled as projection with assumptions): Financial cushion is tight/strained because -$558,960 in negative reserve categories are offset on paper by non-wall components and legacy special-assessment/settlement lines. Path A (Feb. 13, 2026 Reserve Study baseline): projects total reserves dropping from $1,080,817 (63% funded) to $84,014 in 2027 (~92% depletion). Path B (Borrowing $1.5M over 10-15 years, homeowner estimate at 8.0% APR across 92 equal lots): preserves non-wall reserves only by adding +$156 to +$237 per month per home above $330/month regular dues (+47% to +72% monthly increase, ~$30,000-$38,000 per home all-in) before change orders, shotcrete/corrosion redesign, 3:1 Coastal ESHA mitigation, or $0 HOA earth-movement insurance coverage."
     }
   ]
 }

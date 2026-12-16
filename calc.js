@@ -1,12 +1,12 @@
 (() => {
 	const HOMES = 92;
-	const SPENT_SINCE_2024 = 612692;
+	const SPENT_SINCE_2024 = 621397;
 	const RATE = 0.08;
 
 	const QUICK_CLIPS = {
 		cost: {
 			title: "How much has been spent — and what is the real total cost?",
-			summary: "Ledger-verified $612,692 already spent since Jan. 2024, plus Regent's $1.5M estimate financed 10–15 years (~$2.8M–$3.5M total, or ~$30k–$38k/home).",
+			summary: "Ledger-verified $621,397 already spent since Jan. 2024 (incl. $8,705 in Nov. 2026), plus Regent's $1.5M estimate financed 10–15 years (~$2.8M–$3.5M total, or ~$30k–$38k/home).",
 			src: "assets/videos/qa-01-cost.mp4",
 			link: "#action-hub",
 			linkLabel: "Open Per-Home Cost Calculator →"
