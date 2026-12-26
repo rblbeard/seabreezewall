@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//seabreezewall.org//California Seabreeze Homeowner Reminder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:seabreeze-hoa-board-meeting-20261216@seabreezewall.org
+DTSTAMP:20261213T132000Z
+DTSTART:20261217T020000Z
+DTEND:20261217T040000Z
+SUMMARY:California Seabreeze HOA Board Meeting — Hilfiker Wall (6:00 PM)
+LOCATION:Greenleaf Park Clubhouse, 1750 Whittier Ave, Costa Mesa, CA 92627
+DESCRIPTION:California Seabreeze HOA Board Meeting — Wednesday, December 16, 2026 at 6:00 PM.\n\nPer Q13 of Regent Management's Dec 11 handout, the Association's engineers, contractor, and attorney are expected to attend and answer homeowner questions on the Hilfiker retaining wall.\n\nReview all 25 public records and 5 questions to ask at https://seabreezewall.org
+URL:https://seabreezewall.org/#action-hub
+BEGIN:VALARM
+TRIGGER:-PT60M
+ACTION:DISPLAY
+DESCRIPTION:Reminder: California Seabreeze HOA Board Meeting starts in 1 hour at Greenleaf Park Clubhouse (1750 Whittier Ave.)
+END:VALARM
+END:VEVENT
+END:VCALENDAR

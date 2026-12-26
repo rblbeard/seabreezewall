@@ -1,0 +1,14 @@
+# California Seabreeze Wall & Ballot Overview (Updated Dec. 26, 2026)
+
+*Earlier December 4–20 homeowner video briefings have been archived while incorporating the December 18–23 agency and HOA disclosures summarized below.*
+
+**Our Shared Goal & Straightforward Ballot Summary:** We support prompt, safe, authorized stabilization of our community's retaining wall. Voting **NO** on the January 20, 2027 loan ballot (Blue Envelope `#309`) does **not** cancel the $15,218 special assessment, and replacement HOA financing is not automatic — every household should plan responsibly unless the February 1 due date is modified in writing. Homeowners are voting **NO** on this specific ballot because while principal is up to **$1,400,000**, it sets **no cap on closing interest rate, loan term, or monthly payment** before local construction permits are issued — and we are asking the Board for full contract/insurance transparency, capped loan terms, and written installment schedules tied to actual construction draws.
+
+1. **4 of 5 Board Seats Are Elected Jan. 27, 2027 (5 Days Before Feb. 1):** Four of five Board seats are elected Wednesday, January 27 at 6:15 PM (floor nominations open; 4 cumulative votes per home). While neither a NO vote nor Jan. 27 guarantees postponing Feb. 1, a newly elected Board can lawfully review phased draw options or capped loan terms, whereas a closed corporate bank loan binds all 92 homes (`Civ. Code § 5735`).
+2. **Zero Local Construction Permits Issued Entering the Holiday Closure:** Costa Mesa `BPCF-26-0077` remains *In Review* (Dec. 18 localized-shotcrete responses reported Dec. 23), Orange County grading `GRD26-0155` remains *Initiated* (Dec. 10 County grading-only confirmation & Dec. 18 MRCA off-site grading sign-off reported Dec. 23), and Newport Beach `PRR #26-3126` located zero filings on `APN 114-170-50`, ahead of the Feb. 15 – Sept. 15 Gnatcatcher nesting restriction (`CDP 5-18-0324 Condition 4.D`).
+3. **Conceptual 4,867 CY Slope Exhibit on MRCA Land:** Official County CPRA `#26-8656` maps (https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Jurisdiction-and-4867CY-Slope-Fill-Exhibits-2026-05-27.pdf) show `DRC Engineering Exhibit 2` (May 27, 2026 conceptual alternative, `4,867 CY` net fill) on MRCA's Randall Preserve (MRCA's Dec. 4 letter opposed canyon fill).
+4. **Conditional Pre-Start Terms & Contractor Insurance Disclosures:** Proposal `Item b` provides conditional pre-mobilization cancellation terms (>14 days pre-start, read alongside Appendix 2 terms), and Dec. 23 HOA disclosures report separate contractor liability, umbrella, and professional/pollution coverage (endorsements requested).
+
+- Full Homepage & 23 Primary Public Records: https://seabreezewall.org/
+- MRCA & County Maps Report: https://seabreezewall.org/funding/
+- FHWA & Caltrans 6-Point Check: https://seabreezewall.org/fhwa-fact-check/

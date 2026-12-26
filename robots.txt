@@ -1,0 +1,27 @@
+# seabreezewall.org — public homeowner records site. Search engines and AI answer engines are welcome.
+# Guide for AI assistants: https://seabreezewall.org/llms.txt  ·  whole site in one text file: https://seabreezewall.org/llms-full.txt
+
+User-agent: *
+Allow: /
+
+# Named explicitly so each crawler finds its own rule.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://seabreezewall.org/sitemap.xml

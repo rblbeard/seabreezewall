@@ -1,0 +1,685 @@
+<!-- SOURCE: llms.txt -->
+# seabreezewall.org
+
+> Independent homeowner resource on the California Seabreeze hillside retaining wall (318 ft long, 45 ft tall, Hilfiker system) in Costa Mesa, California. Run by Randall L. Beard, a California Seabreeze homeowner. Not an official site of the California Seabreeze Community Association or Regent Association Services.
+
+Every figure below is cited to a public agency record or an Association notice sent to all owners. Cost projections and readings of the records are one homeowner's analysis and are marked as estimates on the pages. Nothing here is legal, engineering, or financial advice. Last updated: December 26, 2026.
+
+- Whole site in one text file (all pages plus links to all 23 primary source PDFs): https://seabreezewall.org/llms-full.txt
+- Corrections: rb@varx1.com
+
+## Key facts (as of December 26, 2026)
+
+## Updated Dec. 26, 2026 Record Check — The Board's Official Q&A (Version 6) & What the "Vote YES or Pay $15,218 on Feb. 1" Claim Leaves Out
+
+We support prompt, safe emergency wall stabilization. Voting NO on Jan. 20 does NOT cancel the $15,218 assessment (and replacement HOA financing is not automatic — owners should plan responsibly unless modified in writing); homeowners are voting NO on this specific ballot because it sets no cap on interest rate, term, or monthly payment while asking the Board for full contract/insurance transparency, capped loan terms, and written installment accommodations tied to real construction draws. On December 23, 2026 (3:50 PM), management emailed *"Hilfiker Wall Repair: Official Questions and Answers from the Board (Version 6),"* stating that if 62 of 92 homes do not approve the $1,400,000 loan ballot on January 20, *"the full amount of the assessment [$15,218] remains due on February 1, 2027."* Four calendar and public-record facts (https://seabreezewall.org/#dec23-qa-check):
+
+1. **4 of 5 Board Seats Are Elected Jan. 27, 2027 — 5 Days BEFORE February 1:** Loan ballots count **Wed., Jan. 20, 2027 (6:00 PM)**. Just **7 days later — Wed., Jan. 27, 2027 (6:15 PM)** — **4 of the 5 Board seats come up for homeowner election** (per the Dec. 22 Annual Election Notice; floor nominations open, **4 cumulative votes per lot**) — **five days before February 1** (and 20 days before Feb. 16 delinquency under `Civ. Code § 5650(b)`). Once 62 owners vote YES and a corporate bank loan closes, all 92 homes' assessment income is pledged to a bank (`Civ. Code § 5735`). While neither a NO vote nor the Jan. 27 election guarantees canceling or postponing Feb. 1, a Board-set due date remains an internal Board resolution that a newly elected Board majority on **Jan. 27** has lawful authority to review for written installment schedules tied to actual construction draws or a properly capped loan.
+2. **Zero Local Construction Permits Are Issued Entering the Holiday Closure:** Entering the Dec. 24 – Jan. 4 City Hall closure, **Costa Mesa `BPCF-26-0077`** remains unissued (*In Review*; the Dec. 23 Q&A states engineers submitted responses on Dec. 18 adding localized shotcrete, while the City portal still shows *Plan Check #2: Not Started* and *IssueDate: None*), **Orange County grading `GRD26-0155`** remains unissued at *Step 2: Initiated* (HOA disclosures state County staff confirmed Dec. 10 no separate County building permit is required, while an executed **MRCA access license** under `Condition 26` remains pending), **Newport Beach `PRR #26-3126`** located zero permit records for `APN 114-170-50`, the Dec. 23 Q&A states work *"must be finished by January 22, 2027 under the permit"* (`ECDP G-5-26-0109 Condition 3`, unless extended for good cause), while temporary staging permit `ECDP G-5-26-0109` covers Preserve access/staging and requires biological monitoring and a follow-up regular CDP.
+3. **Questioning a "2.5-Year" `Civ. Code § 5610` Bypass — & Individual Financing Remains Open:** Under `Civ. Code § 5605(b)`, special assessments over 5% of budgeted gross expenses require a member vote unless `Civ. Code § 5610(b)` applies (newly discovered personal-safety threat). Yet Page 1 of the Dec. 23 Q&A states the Board *"has spent the past two and a half years working this problem"* (and signed the soil-nail proposal Dec. 30, 2024). Page 3 also confirms *"Owners remain free to obtain their own individual financing at any time"* — without locking all 92 homes into an HOA corporate loan ballot with **no stated cap on interest rate, term, or monthly payment**.
+4. **Constructive Early-2027 Path (City Building Official & OC District 5):** On **Dec. 21**, Costa Mesa's Chief Building Official wrote: *"I encourage you to coordinate a meeting with the HOA, the geotechnical engineer, and the structural engineer to address your concerns..."* On **Dec. 23**, a representative from **OC 5th District Supervisor Katrina Foley's Office** called regarding reconnecting in early 2027 on constructive multi-agency dialogue. Although MRCA's Dec. 4 letter stated canyon fill is unsuitable for habitat/hydrology, we have invited the Board and its engineers to an early-January technical session and believe an interagency roundtable should revisit DRC Engineering's May 27, 2026 `2:1` earth-buttress study (`4,867 CY`, `Doc #37`). *(Homeowner analysis and opinion; not legal or financial advice.)*
+
+
+### The ballot calendar and the work window
+- Dec. 17, 2026: the Association mailed a Loan Authorization Ballot Packet. Ballots are irrevocable once received and are counted Wednesday, Jan. 20, 2027 at 6:00 PM at 1750 Whittier Ave., Costa Mesa (summary: Doc #35).
+- Jan. 22, 2027: Condition 3 of Revised Coastal Emergency Permit (ECDP) G-5-26-0109 expires, 48 hours after the count. Orange County's MP26-0161 letter (Doc #33) estimates 25–35 working days (5–7 weeks) of work.
+- Feb. 15 – Sept. 15: Temporary staging permit ECDP G-5-26-0109 requires biological monitoring and a follow-up regular CDP (while prior 2022 Preserve drainage permit CDP 5-18-0324 Special Condition 4.D included a Feb. 15 – Sept. 15 California Gnatcatcher nesting condition).
+- Homeowner reading of these three dates: no approved window for heavy canyon work before Fall 2027, which leaves about eight months (Jan.–Sept. 2027) to work with MRCA.
+- A regular Coastal Development Permit application is due by May 22, 2027 (ECDP Condition 8).
+
+### Three local jurisdictions with no approval issued
+- City of Newport Beach: APN 114-170-50 (W. 17th St Preserve gate and haul access) sits inside Newport Beach per Orange County Surveyor GIS. Zero grading, haul-route, or encroachment applications are on file per PRR #26-3126.
+- Unincorporated Orange County: APN 114-170-52 / 114-170-56 (32,000+ sq ft staging and grading zone). MP26-0161 (Dec. 4, 2026; released Dec. 18 under CPRA #26-8656; Doc #33) is a Planning Approval in Concept. It states: "The applicant will need to obtain a grading permit and building permits from the County of Orange, consistent with the Emergency CDP approval. Additionally, the applicant will need to obtain permission from the landowner to encroach on their property."
+- City of Costa Mesa: building permit BPCF-26-0077 remains unissued (In Review, 56%, IssueDate: None) as City Hall closed after Dec. 23 through Jan. 4. first-review correction list issued 11/12/2026 (Dec. 18 responses reported); the Dec. 23 Board Q&A states engineers submitted responses on Dec. 18, while the City portal still shows Plan Check #2: Not Started.
+- Also not issued: CDFW § 1602 agreement, Santa Ana RWQCB Region 8 Report of Waste Discharge, and an MRCA access license (ECDP Condition 26). MRCA's Dec. 4, 2026 staff letter of non-objection confirms no license is executed.
+
+### The 4,867 CY earth buttress and MRCA's land
+- MP26-0161 Attachment 2 (jurisdiction map) and Attachment 6 (DRC Engineering Exhibit 2, plotted May 27, 2026) are Doc #37. Exhibit 2 shows 1,581 CY cut, 6,449 CY fill, 4,867 CY net fill: a 2:1 earth buttress and a 42-inch storm drain extension.
+- The maps place the canyon toe and the buttress on the Mountains Recreation and Conservation Authority's (MRCA) 387-acre Frank & Joan Randall Preserve (APN 114-170-56), next to soil remediation regulated by the Water Board.
+- County-approved GRD19-0075 (Soil Pacific June 25, 2023 Addendum, p. 14) records a 100-ft × 20–25-ft lower-canyon cave-in that caused "a local undermining [of] the gravity wall". Factor of safety: FSmin = 0.969, restored to FS = 1.652 by compacted earth buttressing.
+- A private HOA is not an eligible applicant for state conservation grants. MRCA, as the public landowner, is eligible for CA Prop 4 (PRC § 94020; active $2M Randall Preserve grant), State Coastal Conservancy, Wildlife Conservation Board, and USACE Section 206 funds. Grants require a cooperative MOU with MRCA, none has been applied for, and none is guaranteed.
+- LSA's Oct. 30, 2026 draft wetland mapping: 0.422 ac CDFW/CCC and 0.158 ac RWQCB; Table C (p. 17) maps 0.000 ac federal USACE § 404 waters.
+
+### The loan on the ballot
+- Amount: up to $1,400,000 ($15,218 per lot across 92 lots), secured by a Civ. Code § 5735 UCC-1 pledge of all Association assessments.
+- Rate: "at the prevailing interest rate for association special-assessment loans at the time of closing". No maximum rate ($0 rate cap), no loan term in years, and no monthly payment schedule is stated.
+- Cover Letter p. 2 cites a $1,700,000 total repair cost: "Approximately $300,000 remains from a prior emergency special assessment".
+- Voting Instructions § 8: "This vote will proceed only if the Board has already levied the emergency special assessment for the Hilfiker Wall soil-nail repair under Civil Code section 5610".
+- Votes: 62 affirmative YES votes (67% of all 92 lots) are required under the 1989 CC&Rs Art. II § 2(c). The packet says the Board may extend the deadline. If 31 or more NO ballots are returned, at most 61 YES votes remain possible, so the loan cannot pass.
+- Homeowner estimate of scope: repriced base construction $1.20M–$1.38M ($1.005M–$1.15M plus about 20% two-year escalation) plus $400,000 of 60-month habitat monitoring (Dec. 16 agenda Item VIII.H: $250k + 60 months × $2,500) = $1.605M–$1.78M before exclusions (about 13 potholes, subdrains, shotcrete, Preserve restoration and bond, permits, loan interest).
+- Street deferral: updating the Reserve Study to defer 40-year-old street replacement by 8 years defers $173,326 of immediate crack-sealing identified by LaBelle Marvin (LMI 50679, Mar. 14, 2025); full road cost $894k–$1.10M versus $379,988 in the March 2026 Reserve Study.
+- Board-approved repair budget is $1,700,000 ($1,400,000 optional loan + ~$300,000 prior assessment), separate from $621,397 prior spend, multi-year loan interest, potential overruns, and contract exclusions (illustrative homeowner rate/term calculator: https://seabreezewall.org/#wall-calc).
+- Dec. 19, 2026: written homeowner notices were served under Civ. Code § 5105(a)(1) (equal mailing access), §§ 5110(b) and 5125 (inspector independence and ballot custody), and § 5105(h)(4) (election rules notice).
+
+### Contract and money already spent
+- The Association signed a Dec. 30, 2024 soil-nail repair proposal for $1,005,150. Item b provides conditional pre-mobilization cancellation terms if the project does not proceed more than 14 days before an agreed start date (to be read alongside Appendix 2 delay/termination provisions).
+- On Dec. 14, 2026 the Association confirmed in writing that it holds no countersigned soil-nail contract, no signed change orders, no executed MRCA right-of-entry, and no written Board approvals of loan terms.
+- $621,397 spent on the wall since Jan. 2024 (including $8,705 in Nov. 2026); $756,754 including the $135,357 deficit carried into 2024.
+- Nov. 30, 2026 financial statements (summary at https://seabreezewall.org/#financial-health): total reserve cash $1,073,414, operating cash $79,325; three reserve categories negative, -$558,960 combined (Hilfiker Wall -$541,096); Special Assessment cash $301,977, including a $264,406 CD that matured Dec. 18, 2026.
+- The March 31, 2026 Reserve Analysis (2026–2027 Annual Mailer, p. 9) allocates $856,887 in projected reserves toward Hilfiker Wall Repairs ($1,200,000 cost).
+- Insurance: the HOA's 2026–2027 commercial package caps retaining walls at $10,000 (p. 5) and excludes earth movement (pp. 82, 92), and the HOA's $15M umbrella excludes earth movement "whether or not the 'earth movement' results from manmade or natural causes" (p. 81) and load-bearing wall work (pp. 85–87). Owners instead rely on the contractor's separate policies ($2M/$4M CGL plus umbrella and professional/pollution policies stated in HOA disclosures, with limits under review and additional-insured endorsements requested).
+
+### Engineering record check (FHWA and Caltrans)
+- Submitted plans for BPCF-26-0077 (GSI Project #244209CA01, Oct. 22, 2026) specify 40mm TITAN 40/20 hollow-bar anchors; the permit describes "281 epoxy-coated steel soil nails". A Dec. 15, 2026 in-person plan viewing under Health & Safety Code § 19851 found no shotcrete drawn on those Oct. 22 sheets (the Board's Dec. 23 Q&A states revised responses adding localized shotcrete were submitted Dec. 18; copies requested).
+- Soil resistivity: 1,005 Ω-cm minimum at 19–38 ft depth in Bore GK-1 (1,139 Ω-cm as-received, pH 8.9; Project X S250228B, PRR #1630 p. 347). FHWA-NHI-14-007 Table 7.2 sets > 3,000 Ω-cm as non-aggressive; Sec. 10.4.3 (p. 269): "If the soil is classified as aggressive, the use of HBSNs is not recommended."
+- FHWA-NHI-14-007 Sec. 6.9.1: soil nail wall facings "are not designed to resist hydrostatic forces".
+- Ten nail rows at 4 ft vertical spacing across 2-ft precast panels leave 50% of panel rows with no nails. Plans note potholing every 25 ft (about 13 holes on a 318-ft wall); both vendor proposals exclude potholing.
+- Full six-point scorecard with page citations: https://seabreezewall.org/fhwa-fact-check/ (Docs #29, #30, #31).
+
+### Court record
+- Orange County Superior Court Case No. 30-2013-00686158: filed 2013, settled 2017 with a dedicated $485,000 repair fund, follow-up settlement finalized Nov. 29, 2023. Summary: https://seabreezewall.org/court-record/
+
+## Pages
+- [Home](https://seabreezewall.org/): 92-lot ballot meter, 4 ballot proofs, loan rate calculator, and the 23-document primary records vault
+- [Watch](https://seabreezewall.org/watch/): Dec. 26 overview & video archive notice
+- [MRCA and County maps report](https://seabreezewall.org/funding/): Dec. 20 special report on the closed winter calendar, the 4,867 CY slope plan on MRCA land, and public grant paths
+- [FHWA and Caltrans fact-check](https://seabreezewall.org/fhwa-fact-check/): the "50-to-75-year" soil-nail claim against FHWA-NHI-14-007 (2015) and Caltrans (Jan. 2026), six checks
+- [Record check on the Dec. 16 e-blast](https://seabreezewall.org/fhwa-fact-check/#dec16-qa): five points on management's "Is It Really an Emergency?" Q&A
+- [Potholing every 25 feet](https://seabreezewall.org/#potholing): diagram and who bears the excluded cost
+- [Court record](https://seabreezewall.org/court-record/): public OC Superior Court file, Case No. 30-2013-00686158
+- [Video archive](https://seabreezewall.org/videos.html): all briefings
+- [About](https://seabreezewall.org/about/): who runs the site and the author's own stake
+- [Contact](https://seabreezewall.org/contact/)
+- [Privacy](https://seabreezewall.org/privacy/)
+
+## Plain-text (Markdown) versions of every page
+- [Home](https://seabreezewall.org/index.md)
+- [Dec. 26 Overview](https://seabreezewall.org/watch/index.md)
+- [MRCA and County maps report](https://seabreezewall.org/funding/index.md)
+- [FHWA and Caltrans fact-check](https://seabreezewall.org/fhwa-fact-check/index.md)
+- [Court record](https://seabreezewall.org/court-record/index.md)
+- [Video archive](https://seabreezewall.org/videos.md)
+- [About](https://seabreezewall.org/about/index.md)
+- [Contact](https://seabreezewall.org/contact/index.md)
+- [Privacy](https://seabreezewall.org/privacy/index.md)
+- [Everything in one file](https://seabreezewall.org/llms-full.txt)
+
+
+## All 23 official primary public documents (PDF)
+- [OC Public Works CPRA #26-8656 Release: MP26-0161 Jurisdiction Map & DRC Engineering May 27, 2026 4,867 CY 2:1 Slope Fill Plan (Redacted · Doc #37, 2 pp.)](https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Jurisdiction-and-4867CY-Slope-Fill-Exhibits-2026-05-27.pdf)
+- [OC Public Works CPRA #26-8656 Release: MP26-0161 Approval in Concept Letter (Dec 4 / Released Dec 18, 2026 · Redacted · Doc #33, 1 p.)](https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Approval-in-Concept-Letter-2026-12-04.pdf)
+- [Hilfiker Wall: "Is It Really an Emergency?" E-Blast (Regent / HOA · Dec 16, 2026, 2:17 PM · Doc #32, 2 pp., metadata stripped)](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-Emergency-QA-2026-12-16.pdf)
+- [FHWA-NHI-14-007 (Feb. 2015) — Complete Uncut Ch. 7 (Corrosion), Ch. 10 (Hollow Bars) & Sec. 6.9 (Drainage / Hydrostatic) (Public Domain, 34 pp., Doc #31)](https://seabreezewall.org/downloads/FHWA-NHI-14-007-Complete-Ch7-Corrosion-Ch10-Hollow-Bars-and-Sec6-9-Drainage.pdf)
+- [Official FHWA-NHI-14-007 (2015), FHWA-CFL/TD-10-002 & Caltrans (2025–2026) Key Pages Extract (Public Domain, 23 pp., Doc #30)](https://seabreezewall.org/downloads/FHWA-NHI-14-007-and-Caltrans-Official-Key-Pages-Extract.pdf)
+- [Applied GeoKinetics May 7, 2024 Foam & Vault Subdrain Photos + Corrosion Lab (City PRR #1630 Extract · Redacted · 4 pp.)](https://seabreezewall.org/downloads/GeoKinetics-May7-2024-Foam-Vault-Photos-and-Corrosion-Lab-Extract-2025-04-07.pdf)
+- [Coastal Commission PRA Release: Nov 6, 2026 ECDP Supplemental Responses — 3:1 Mitigation & Detached Panels (Redacted)](https://seabreezewall.org/downloads/CCC-PRA-Nov6-ECDP-Responses-3to1-Mitigation-Detached-Panels-2026-11-06.pdf)
+- [Coastal Commission PRA Release: MRCA Staff Letter of Non-Objection (Dec 4, 2026 · Redacted)](https://seabreezewall.org/downloads/CCC-PRA-MRCA-Non-Objection-Letter-2026-12-04.pdf)
+- [Hilfiker Wall Repair — Common Questions from Homeowners (Regent / HOA Board · Dec 11, 2026)](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-Common-Questions-2026-12-11.pdf)
+- [Official HOA Disclosure Regarding Hilfiker Wall (March 2024 · Doc. 4855-4006-2381-2)](https://seabreezewall.org/downloads/HOA-Disclosure-Regarding-Hilfiker-Wall-2024-03.pdf)
+- [Official Costa Mesa Plan Check #1 Correction Sheet (Nov. 2026)](https://seabreezewall.org/downloads/Costa-Mesa-BPCF-26-0077-Plan-Check-1-Correction-Sheet-2026-11-12.pdf)
+- [HOA Permit Authorization Letter to Costa Mesa (Oct 20, 2026)](https://seabreezewall.org/downloads/HOA-Permit-Authorization-Letter-BPCF-26-0077-2026-10-20.pdf)
+- [Applied GeoKinetics Emergency Repair Letter (Oct 21, 2026)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Emergency-Repair-Letter-2026-10-21.pdf)
+- [Applied GeoKinetics Conceptual Alternatives & 2:1 Buttress Plan (Dec 12, 2025)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Conceptual-Alternatives-Buttress-Plan-2025-12-12.pdf)
+- [Applied GeoKinetics Preliminary Geotech Report Extract (Apr 7, 2025)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Prelim-Geotech-Report-Extract-2025-04-07.pdf)
+- [Regent HOA Hilfiker Wall FAQ (Dec 3, 2026)](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf)
+- [Official CCC Emergency Permit G-5-26-0109 (Nov 23, 2026)](https://seabreezewall.org/downloads/Official-CCC-Emergency-Permit-G-5-26-0109-2026-11-23.pdf)
+- [Official CCC Dec 10 Item Th8 Staff Report](https://seabreezewall.org/downloads/Official-CCC-Dec10-Th8-Staff-Report.pdf)
+- [HOA Board Written Response — Settlement Funds Notice (July 27, 2022)](https://seabreezewall.org/downloads/HOA-Board-Written-Response-2022-07-27.pdf)
+- [ALC Engineering Retaining Wall Report (Mar 4, 2024)](https://seabreezewall.org/downloads/ALC-Engineering-Retaining-Wall-Report-2024-03-04.pdf)
+- [Zimprich Engineering Letter (Jan 23, 2024)](https://seabreezewall.org/downloads/Zimprich-Engineering-Letter-2024-01-23.pdf)
+- [Soil Pacific Geotechnical Addendum — Crib-Wall Distress (Mar 29, 2024)](https://seabreezewall.org/downloads/Geotech-Addendum-Crib-Wall-Distress-2024-03-29.pdf)
+- [Harold Hilfiker Written Warning (Jan 17, 2011 · Forwarded July 4, 2023)](https://seabreezewall.org/downloads/Harold-Hilfiker-Warning-Email-2011-01-17-Forwarded-2023-07-04.pdf)
+
+---
+
+<!-- SOURCE: index.md -->
+# California Seabreeze Retaining Wall — Updated Dec. 26, 2026 Public-Records Briefing & 23 Primary Documents
+
+Independent homeowner resource on the California Seabreeze hillside retaining wall in Costa Mesa, California (318 feet long, 45 feet tall, Hilfiker system). Run by Randall L. Beard, a California Seabreeze homeowner. Not an official website of the California Seabreeze Community Association or Regent Association Services.
+
+- **Dec. 26, 2026 Factual Update & Neighbor Note on the Dec. 20 Videos:** We support prompt, safe emergency wall stabilization. Voting **NO** on Jan. 20 does *not* cancel the $15,218 assessment (and replacement financing is not automatic — owners should plan responsibly unless modified in writing); we oppose this specific ballot because it sets no cap on interest rate, term, or monthly payment while seeking full contract/insurance transparency, capped loan terms, and written installment options tied to real construction draws. *Updates since Dec. 20 recording:* (1) ballot principal is capped at **$1.4M** (no stated rate/term/payment cap); (2) Dec. 23 HOA disclosures report Dec. 18 Costa Mesa plan-check responses adding localized shotcrete, a Dec. 10 County note that only an OC grading permit (`GRD26-0155`, *Initiated*) is required, and reported Dec. 18 MRCA off-site grading sign-off (while local permits and any formal MRCA license remain unissued); (3) `DRC Exhibit 2` (`4,867 CY`) is a May 27, 2026 conceptual alternative (MRCA's Dec. 4 letter opposed canyon fill); and (4) Proposal `Item b` pre-mobilization cancellation (>14 days pre-start) is conditional and read alongside Appendix 2 terms.
+- **Why Homeowners Are Voting NO (`31+` Returned NO Votes Defeats This Open-Rate Loan Ballot):** Ballots in the Dec. 17 packet are **irrevocable once received** and are not counted until **Wednesday, Jan. 20, 2027 at 6:00 PM**. Official Orange County GIS and Dec. 18 CPRA `#26-8656` maps show (1) in our analysis, the winter canyon schedule does not appear achievable (`Jan. 22` Coastal ECDP Condition 3 deadline unless extended + `Feb. 15–Sept. 15` California Gnatcatcher nesting restriction), (2) **zero local construction permits are issued across three jurisdictions** (`Newport Beach APN 114-170-50` W. 17th St gate with `0` filings located per `PRR #26-3126`, `Unincorporated Orange County GRD26-0155` at *Step 2: Initiated*, and `Costa Mesa BPCF-26-0077` unissued/*In Review*), (3) 100% of DRC Engineering's May 27, 2026 conceptual `4,867 CY` 2:1 earth buttress (`Exhibit 2`) sits on **MRCA public parkland** where an early-2027 interagency roundtable can review public conservation grants, and (4) `31+` returned NO votes defeats this `$1,400,000` open-rate loan ballot (no stated cap on rate, term, or payment; `+8-yr` street deferral) while preserving conditional Proposal `Item b` pre-start review.
+
+Ahead of the January 20, 2027 (6:00 PM) Loan Ballot Tabulation Meeting and January 27, 2027 (6:15 PM) Annual Board Election, this site compiles the updated Dec. 26 Q&A Record Check (`/#dec23-qa-check`), the Dec. 24 5-question Neighbor Q&A (`/#neighbor-qa`), an interactive loan rate calculator (`/#wall-calc`), Orange County CPRA `#26-8656` maps (`/funding/`, `Docs #33 & #37`), the FHWA/Caltrans manual comparison (`/fhwa-fact-check/`, `Docs #29–#31`), the public OC Superior Court timeline (`/court-record/`), and all 23 official primary public records.
+
+
+## Updated Dec. 26, 2026 Record Check — The Board's Official Q&A (Version 6) & What the "Vote YES or Pay $15,218 on Feb. 1" Claim Leaves Out
+
+First, let's be clear with every neighbor: **we support prompt, safe emergency wall stabilization, and voting NO on Jan. 20 does NOT cancel the $15,218 assessment** (nor is replacement HOA financing automatic — owners should plan responsibly unless modified in writing). On December 23, 2026 (3:50 PM), management emailed *"Hilfiker Wall Repair: Official Questions and Answers from the Board (Version 6),"* stating that if 62 of 92 homes do not approve the $1,400,000 loan ballot on January 20, *"the full amount of the assessment [$15,218] remains due on February 1, 2027."* Why are homeowners voting NO on this specific ballot while asking the Board for full contract/insurance transparency, capped loan terms, and written installment accommodations tied to real construction draws? Four calendar and public-record facts (https://seabreezewall.org/#dec23-qa-check):
+
+1. **4 of 5 Board Seats Are Elected Jan. 27, 2027 — 5 Days BEFORE February 1:** Loan ballots count **Wed., Jan. 20, 2027 (6:00 PM)**. Just **7 days later — Wed., Jan. 27, 2027 (6:15 PM)** — **4 of the 5 Board seats come up for homeowner election** (per the Dec. 22 Annual Election Notice; floor nominations open, **4 cumulative votes per lot**) — **five days before February 1** (and 20 days before Feb. 16 delinquency under `Civ. Code § 5650(b)`). Once 62 owners vote YES and a corporate bank loan closes, all 92 homes' assessment income is pledged to a bank (`Civ. Code § 5735`). While neither a NO vote nor the Jan. 27 election guarantees canceling or postponing Feb. 1, a Board-set due date remains an internal Board resolution that a newly elected Board majority on **Jan. 27** has lawful authority to review for written installment schedules tied to actual construction draws or a properly capped loan.
+2. **Zero Local Construction Permits Are Issued Entering the Holiday Closure:** Entering the Dec. 24 – Jan. 4 City Hall closure, **Costa Mesa `BPCF-26-0077`** remains unissued (*In Review*; the Dec. 23 Q&A states engineers submitted responses on Dec. 18 adding localized shotcrete, while the City portal still shows *Plan Check #2: Not Started* and *IssueDate: None*), **Orange County grading `GRD26-0155`** remains unissued at *Step 2: Initiated* (HOA disclosures state County staff confirmed Dec. 10 no separate County building permit is required, while an executed **MRCA access license** under `Condition 26` remains pending), **Newport Beach `PRR #26-3126`** located zero permit records for `APN 114-170-50`, the Dec. 23 Q&A states work *"must be finished by January 22, 2027 under the permit"* (`ECDP G-5-26-0109 Condition 3`, unless extended for good cause), while temporary staging permit `ECDP G-5-26-0109` covers Preserve access/staging and requires biological monitoring and a follow-up regular CDP.
+3. **Questioning a "2.5-Year" `Civ. Code § 5610` Bypass — & Individual Financing Remains Open:** Under `Civ. Code § 5605(b)`, special assessments over 5% of budgeted gross expenses require a member vote unless `Civ. Code § 5610(b)` applies (newly discovered personal-safety threat). Yet Page 1 of the Dec. 23 Q&A states the Board *"has spent the past two and a half years working this problem"* (and signed the soil-nail proposal Dec. 30, 2024). Page 3 also confirms *"Owners remain free to obtain their own individual financing at any time"* — without locking all 92 homes into an HOA corporate loan ballot with **no stated cap on interest rate, term, or monthly payment**.
+4. **Constructive Early-2027 Path (City Building Official & OC District 5):** On **Dec. 21**, Costa Mesa's Chief Building Official wrote: *"I encourage you to coordinate a meeting with the HOA, the geotechnical engineer, and the structural engineer to address your concerns..."* On **Dec. 23**, a representative from **OC 5th District Supervisor Katrina Foley's Office** called regarding reconnecting in early 2027 on constructive multi-agency dialogue. Although MRCA's Dec. 4 letter stated canyon fill is unsuitable for habitat/hydrology, we have invited the Board and its engineers to an early-January technical session and believe an interagency roundtable should revisit DRC Engineering's May 27, 2026 `2:1` earth-buttress study (`4,867 CY`, `Doc #37`). *(Homeowner analysis and opinion; not legal or financial advice.)*
+
+
+## NEW Dec. 24, 2026 Neighbor Q&A — "Did These 5 Questions Come From Outside Engineers?" (Dec. 16 Meeting Verbal Answers vs. the HOA's Own Reports & City Hall Plans)
+
+Full section: https://seabreezewall.org/#neighbor-qa
+
+A homeowner who attended the December 16 meeting asked why verbal reassurances in the room about drilling vibration, 2021 foam and drainage, backyard potholes, buried utilities, and getting the project "done fast" sounded so different from this site — and whether outside engineers had been hired. **Zero outside engineers were hired or consulted.** Every question came directly from **the HOA's own 2024 engineering reports, the contractor's written exclusions, and the structural plans on file at Costa Mesa City Hall**:
+
+1. **Drilling Vibration (*Verbal answer: "Very little vibration is felt standing above drilling"*):** Came directly from the HOA's own **Soil Pacific Geotechnical Report (Feb. 23, 2024, p. 3)** warning that drilling the cribwall blocks *"will shake and vibrate the distressed wall that has a potential for further distress and potential for failure,"* following **Zimprich Engineering's Jan. 23, 2024 letter** advising against drilling into the wall, and **Costa Mesa Plan Check #1 (Nov. 12, 2026)** requesting vibration and wall-movement monitoring.
+2. **2021 Foam & Behind-Wall Drainage (*Verbal answer: "Drainage pipes are being installed so foam isn't a problem"*):** **ALC Engineering's March 4, 2024 report** flagged likely subdrain damage/clogging from movement and the 2021 foam. Subsurface drainage repair is marked **Excluded** (`Item s`) in the Dec. 30, 2024 soil-nail proposal, no new behind-wall weep/subdrain pipes appeared on the Oct. 22, 2026 structural drawings reviewed at City Hall on Dec. 15 (we have requested the Dec. 18 resubmittal to check), and Item 5 of the Board's **Dec. 23 Q&A (Version 6)** lists only surface canyon runoff work at the toe (*18-inch drainpipe, V-ditch swale, grate, riprap, footing slurry*) rather than behind-wall drainage.
+3. **Backyard Potholing & Restoration (*Verbal answer: "There won't be any damage above the wall"*):** The back sheet of the structural plans at Costa Mesa City Hall (`BPCF-26-0077`, reviewed Dec. 15) specifies **potholing every 25 feet** kept exposed and monitored during drilling, while both the Dec. 30, 2024 soil-nail proposal (`Item q`) and Feb. 11, 2026 civil proposal mark utility locating and potholing **Excluded** — shifting vacuum-excavation and patio/landscaping restoration costs (`CC&Rs Art. II § 7`) onto the HOA outside the base bid.
+4. **Existing Electrical & Plumbing Lines (*Verbal answer: "Nails go in much lower than any utilities"*):** While lower rows sit deep, 38-ft anchors at `20°` extend ~35.7 ft horizontally beneath upslope lots and upper rows sit much closer to backyard grade — which in our reading as a homeowner reviewing the plans is why the plans call for potholing every 25 feet to locate and monitor existing utilities during drilling (requested for technical clarification at an early-January joint engineer meeting).
+5. **Tall-Wall Experience & Why "Just Paying Now to Get It Over With Fast" Doesn't Match 2027 Reality:** Specialty contractors build tall walls, and newer owners understandably want this solved quickly — but with City Hall closed through Jan. 4, **zero local construction permits issued** across Costa Mesa (`BPCF-26-0077`), Orange County (`GRD26-0155`), and Newport Beach (`PRR #26-3126`), no signed **MRCA access license** (`Condition 26`), while biological monitoring and nesting-season protections apply in the adjacent Preserve, approving a multi-year bank pledge (`Civ. Code § 5735`, no stated cap on rate, term, or payment) **7 days before 4 of 5 Board seats are up for election on Jan. 27** will not make this go away fast. *(Homeowner analysis and opinion; not legal, engineering, or financial advice.)*
+
+
+## Dec 20, 2026 Special Report — What the Dec. 16 Presentation Missed: Winter Drilling Is Closed & the 4,867 CY Backfill Sits on MRCA Public Land
+
+- **Full Interactive Visual Report & Side-by-Side County Maps:** https://seabreezewall.org/funding/
+- **Official County Parcel & May 27, 2026 `4,867 CY` 2:1 Slope Fill Exhibits (`Doc #37`, 2 pp., redacted):** https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Jurisdiction-and-4867CY-Slope-Fill-Exhibits-2026-05-27.pdf
+- **In our analysis, the Winter 2026–27 schedule does not appear achievable:** Ballots aren't counted until **Jan. 20, 2027 (6:00 PM)**; Coastal Revised ECDP `G-5-26-0109` Condition 3 expires **48 hours later (Jan. 22)**; local construction permits remain unissued entering the Dec. 24–Jan. 4 holiday closure (`Costa Mesa BPCF-26-0077`, `OC grading/building permits`, `CDFW § 1602`, `RWQCB Region 8 WDR`, `MRCA license`); while temporary staging permit `ECDP G-5-26-0109` requires biological monitoring and a follow-up regular CDP.
+- **Two-property erosion problem & `4,867 CY` slope on MRCA land:** Official County maps (`MP26-0161 Att. 2` & `DRC Engineering Exhibit 2`, plotted May 27, 2026) prove 100% of the canyon toe sits on **MRCA's 387-acre Randall Preserve (`APN 114-170-56`)** and depict a complete **`4,867 CY` net fill 2:1 earth buttress & `42"` drain extension** next to active Water Board–regulated oil-field soil remediation. County-approved `GRD19-0075` (`Soil Pacific June 25, 2023 Addendum`, p. 14) also documents a **100-ft × 20–25-ft canyon cave-in** on the lower slope that caused *"a local undermining [of] the gravity wall"* (`FS = 0.969 → 1.652` buttressed). Structuring an **MRCA-led public Preserve restoration** opens access to **CA Prop 4 (`PRC § 94020`), State Coastal Conservancy, WCB (`>$1B`), and USACE `Section 206`** grants so Preserve earthwork, soil testing, Coastal/CDFW/tribal permits, and `$400,000` 60-month habitat monitoring shift into the public grant scope instead of crushing 92 families.
+
+
+## Dec 19, 2026 Evening Update — 5 Facts to Check on the Dec. 17 Mailed Loan Ballot Before You Vote
+
+- **No need to rush (32 days until Jan. 20 count; irrevocable once received):** Per the December 17 packet, ballots are **not counted until Wednesday, January 20, 2027 at 6:00 PM** (`1750 Whittier, Costa Mesa`) and are **irrevocable once received** (Official Secret Ballot, p. 1). No Individual Notice of Assessment under `Cal. Civ. Code § 5615` (required 30–60 days before any assessment due date) was enclosed, and Voting Instructions § 8 notes: *"This vote will proceed only if the Board has already levied the emergency special assessment for the Hilfiker Wall soil-nail repair under Civil Code section 5610."*
+- **1. The 48-Hour Permit Gap (Jan. 20 Ballot Count vs. Jan. 22 Coastal Permit Expiration):** Page 1 of the Dec. 17 Cover Letter states *"an Emergency Coastal Development Permit has been issued,"* without mentioning that **Condition 3 of Revised ECDP `G-5-26-0109` requires all emergency construction to be completed by January 22, 2027 — just 48 hours after the January 20 ballot count** — while **local construction permits remain unissued entering the Dec. 24–Jan. 4 holiday closure** (`MP26-0161` `Doc #33` still requires County grading & building permits + landowner permission; Costa Mesa `BPCF-26-0077` remains In Review (Dec. 18 responses reported); no MRCA license is executed; while `ECDP G-5-26-0109` requires biological monitoring and a follow-up regular CDP).
+- **2. Open-Ended Loan Authorization (`$0` Rate Cap, `0` Loan Years, `0` Monthly Payment Disclosed):** The Official Secret Ballot (p. 1) asks Members to authorize borrowing up to **`$1,400,000`** with zero interest rate, loan term, or collateral stated on the ballot face, while the Cover Letter (p. 2) pledges all Association assessment revenue (`Civ. Code § 5735` UCC-1 lien) *"at the prevailing interest rate for association special-assessment loans at the time of closing"* — **with no maximum interest-rate cap, no stated loan term in years, no monthly payment schedule per home, and no origination/closing cost disclosure**, while attaching a lien/foreclosure acknowledgment footnote directly to the "YES" vote box.
+- **3. Why Even the Cover Letter's New `$1,700,000` Estimate Falls Short (+8-Year Street Deferral):** Cover Letter p. 2 cites **`$1,700,000`** (`$1,400,000` plus an unexplained statement that *"Approximately $300,000 remains from a prior emergency special assessment"*). In this homeowner's estimate, a 2-year-old base proposal (`$1,005,150`; City valuation `$1,150,000`) + ~20% two-year escalation (`+$200k–$230k`) + the Dec. 16 agenda's 60-month habitat monitoring/restoration item (`$400,000`) already totals **`$1.60M–$1.78M` before** ~13 excluded backyard hydro-vac potholes (`Item q`), subdrains (`Item s`), GeoKinetics-recommended shotcrete, Preserve bond, County permits, or 10–15 years of interest — while pushing ~40-year-old street replacement out `+8 years` defers `LaBelle Marvin (LMI 50679)`'s `$173,326` immediate street repairs and crack sealing.
+- **4. Why Holding Now — and Returning `31+` "NO" Ballots — Beats Not Voting:** Under **1989 CC&Rs Article II, Section 2(c)**, at least **`62` affirmative "Yes" votes out of all 92 Lots (`67%` of total voting power)** are required to pass — while Voting Instructions § 5 claims the Board may **extend the deadline** if additional ballots are required. Keeping your ballot safe for full disclosures and returning **`31` "NO" ballots** mathematically defeats the loan authorization permanently regardless of extensions.
+- **5. Formal Equal-Access & Ballot-Custody Notices Served Dec. 19 (`Civ. Code §§ 5105–5145`):** Because Cover Letter p. 3 uses Association mailings to advocate for passage (*"Your support is needed to assist homeowners who cannot fund their share of the emergency special assessment in one lump sum."*), formal written demand was served Dec. 19 under **`Civ. Code § 5105(a)(1)`** for mandatory equal homeowner mailing access, alongside formal notice regarding Inspector independence and management-office ballot return custody (`Civ. Code §§ 5110(b), 5125` — naming a fellow homeowner as Inspector while routing return envelopes to the management company's Tustin P.O. Box and office under client ID `309`) and omission of the mandatory 12-point Election Operating Rules notice (`Civ. Code § 5105(h)(4)`).
+
+
+## Dec 19, 2026 Pre-Ballot Update — Three-Jurisdiction Permit Status (OC Public Works CPRA #26-8656) & Why the $1.4M Loan Math Falls Short
+
+- **Official County of Orange `MP26-0161` Approval in Concept Letter (`Doc #33`, released Dec. 18, redacted):** https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Approval-in-Concept-Letter-2026-12-04.pdf
+- **County of Orange (`MP26-0161`, CPRA `#26-8656` Batch 1 released Dec. 18, 2026):** Confirms `MP26-0161` (Dec. 4, 2026) is only an *Approval in Concept* (citing `APN 114-170-56` vs. `114-170-52`, with Section 2 of the Appendix B Agency Review Form blank/unsigned) and rules verbatim: *"The applicant will need to obtain a grading permit and building permits from the County of Orange, consistent with the Emergency CDP approval. Additionally, the applicant will need to obtain permission from the landowner to encroach on their property."* Batch 1 also released May 27, 2026 civil exhibits for Alternative 1 (2:1 slope fill, `4,867 CY` net fill) and Alternative 2 (soldier pile wall) plus 2023 County-approved `GRD19-0075` / `CDP 5-18-0324` plans & 149-page geotechnical reports documenting a prior ~100-ft × 20–25-ft canyon cave-in undermining the crib wall (`FSmin = 0.969`) and **Special Condition 4.D prohibiting riparian disturbance Feb. 15 – Sept. 15** (California Gnatcatcher breeding season).
+- **City of Costa Mesa (`BPCF-26-0077`) & Dec. 17 PRR `#1708`:** Live portal verified Dec. 18 at 5:00 PM shows `BPCF-26-0077` still **In Review (56%)**, first-review correction list issued 11/12/2026 (Dec. 18 responses reported), Plan Check #2 **Not Started (Day 36)**; on Dec. 17, the City Clerk confirmed in writing (`PRR #1708`) zero City records or permits exist for the Hilfiker wall or 2021 high-pressure foam work.
+- **Why a `$1.4M` (`$15,218/lot`) loan proposal falls short before drilling starts:** 2-year-old base proposal (`$1,005,150` / `$1,150,000` City valuation) + ~20% two-year escalation (`+$200k–$230k`) + Dec. 16 agenda Item VIII.H 60-month habitat monitoring/restoration (`$250,000 + 60 mos. × $2,500/mo. = $400,000`) = **`$1,605,150–$1,780,000`** *before* ~13 excluded hydro-vac potholes (`Item q`), subdrains (`Item s`), GeoKinetics-recommended shotcrete, Preserve restoration/bond, County grading/building permits, or 10–15 yr loan interest (illustrative homeowner financing scenarios modeled at `/#wall-calc`).
+- **The `+8-Year` Street Deferral:** Updating the Reserve Study to stretch replacement of nearly 40-year-old private streets out another 8 years shrinks paper reserve targets for bank underwriting while deferring the March 14, 2025 `LaBelle Marvin (LMI 50679)` pavement report's **`$173,326` immediate repairs & crack sealing** (`$894,154–$1,101,177` combined street need vs. `$379,988` carried in the March 2026 Reserve Study).
+
+## Dec 16, 2026 Update (2:17 PM) — Record Check on Management's "Is It Really an Emergency?" E-Blast
+
+Full section: https://seabreezewall.org/fhwa-fact-check/#dec16-qa
+
+- **Corrosion admission undercuts hollow bars (p. 1):** Management's 2:17 PM e-blast states *"the wire mesh reinforcement system has steadily deteriorated due to rust and corrosion"* and has *"come loose in places"* — yet `FHWA-NHI-14-007` Sec. 10.4.3 (p. 269) states hollow-bar steel soil nails are *"not recommended"* in aggressive soil (`1,005 Ω-cm` vs. `> 3,000 Ω-cm`), and submitted plans draw zero shotcrete despite the HOA's own geotechnical engineers recommending *"shotcrete and soil nails"* plus ~5% (~14) proof tests (Apr. 7, 2025 & Oct. 21, 2026).
+- **Permits & contracts still not ready (p. 2):** Today's e-blast confirms *"City, County and California Department of Fish and Wildlife permits are in process."* Live Costa Mesa TESSA records checked at 2:03 PM today confirm `BPCF-26-0077` remains **In Review (56%)** with **Plan Check #2: Not Started after 34 days**, and the Association confirmed in writing Dec. 14 it holds no countersigned construction contract and no executed Preserve access license.
+- **Dec. 3 Coastal acceptance (p. 2):** Today's e-blast states the Association *"formally accepted"* Coastal permit `G-5-26-0109` on Dec. 3, 2026 (Attorney General indemnity under Conditions 6–7; May 22, 2027 Regular CDP deadline under Condition 8), yet Coastal's Dec. 14 public file contained only an unsigned form and no open Board meeting occurred between Nov. 18 and tonight.
+- **Excluded backyard potholing, HOA policy exclusions & voting rules:** Omits both proposals' exclusion of 25-ft upslope backyard potholing/restoration (`CC&Rs Art. II § 7`; est. `$15k–$45k+` extra), the HOA package and `$15M` umbrella policies' earth-movement/load-bearing-wall exclusions (plus Board D&O Exclusions K & L, leaving owners reliant on separate contractor policies where endorsements have been requested), the 67% 30-day secret-ballot borrowing rule (`CC&Rs Art. II § 2(c)` p. 7; `Civ. Code §§ 5100, 5115`), the 5% / `~$198/lot` Board special-assessment cap (`$364,320 × 5% = $18,216` under `Civ. Code § 5605(b)` & `CC&Rs Art. V § 4` p. 30), and the `$856,887` Hilfiker Wall reserve projection on p. 9 of the March 31, 2026 Annual Mailer.
+
+## Dec 16, 2026 Update — The "50-to-75-Year" Soil-Nail Claim vs. Official FHWA-NHI-14-007 (2015) & Caltrans (Jan. 2026)
+
+Full article: https://seabreezewall.org/fhwa-fact-check/ · Complete uncut `FHWA-NHI-14-007` Ch. 7, Ch. 10 & Sec. 6.9 PDF (`Doc #31`, 34 pp.): https://seabreezewall.org/downloads/FHWA-NHI-14-007-Complete-Ch7-Corrosion-Ch10-Hollow-Bars-and-Sec6-9-Drainage.pdf · Official 23-page multi-agency quick extract (`Doc #30`): https://seabreezewall.org/downloads/FHWA-NHI-14-007-and-Caltrans-Official-Key-Pages-Extract.pdf · Full 425-page official manual on USDOT ROSA P: https://rosap.ntl.bts.gov/view/dot/40556
+
+- **Hollow bars "not recommended" in aggressive soil (`FHWA-NHI-14-007` Tables 7.1–7.3 & Sec. 10.4.3, pp. 211, 218–219, 269):** Non-aggressive soil requires resistivity `> 3,000 Ω-cm`. Seabreeze's own lab (`Project X S250228B`, `PRR #1630` p. 347, `Bore GK-1` at `19–38 ft` depth) recorded **`1,005 Ω-cm` minimum** (`1,139 Ω-cm` as-received, `pH 8.9`) — below FHWA's `>3,000 Ω-cm` cutoff and inside Table 7.1's `700–2,000 Ω-cm` "Corrosive" band. Aggressive soil (and low risk tolerance where failure risks homes/life, `Sec. 7.7.2b` p. 220) calls for **Class A corrugated PVC/HDPE Encapsulation**, and `Sec. 10.4.3` (p. 269) states: *"If the soil is classified as aggressive, the use of HBSNs is not recommended."* `Eq. 7.1` (`50–75 year` sacrificial steel, pp. 216, 268) was calibrated for MSE walls with *controlled imported fill* and applies only to non-aggressive soil with high risk tolerance.
+- **Hydrostatic pressure explicitly excluded (`Sec. 6.9.1`, pp. 188–189; `Sec. 6.9.3b`, p. 191):** *"Soil nail wall facings are assumed to be relatively lightly loaded and therefore lightly reinforced, and are not designed to resist hydrostatic forces."* Groundwater must remain `≥ 2 ft` below nails and toe at all times, and top-down strip drains cannot be placed behind an existing 40-ft wall.
+- **Shotcrete facing details on Oct. 22 plans & 50% un-nailed precast panels (`Sec. 2.2.2` p. 10, `Sec. 2.4.5` p. 19, `Sec. 3.3.7c` p. 59, `Sec. 7.6.7` p. 217):** Both GeoKinetics (Apr. 7, 2025 & Oct. 21, 2026) and FHWA call for structural facing and min. 2 in. exterior concrete/shotcrete cover over nail heads; the Oct. 22, 2026 plan set viewed Dec. 15 drew zero shotcrete and left 50% of 2-ft panel courses un-nailed (the Board's Dec. 23 Q&A reports Dec. 18 localized-shotcrete responses; sheets requested).
+- **Grout cracking & coating damage (`Sec. 7.6.2` p. 213; `FHWA-CFL/TD-10-002` pp. 9–10, 15, 37):** *"The protection provided by the grout cover cannot be relied upon in aggressive conditions because some cracking of the grout must be expected."* Rotary drilling inevitably strips epoxy/zinc coatings; GSI's `0.47–0.56` w/c grout exceeds FHWA's `0.40–0.50` / `SG 1.8–1.9` standard (`Sec. 3.2.3`, p. 38).
+- **Caltrans (2022–Jan. 2026) is even stricter:** Top-down cuts only (`Soil Nail Walls` Jan. 2026 p. 1); corrosive soil & groundwater above toe = *Unfavorable* (p. 2); utilities in nail zone & movement limits near structures = *Not Feasible* (p. 2); calls for `Plaxis`/`FLAC` deformation modeling (p. 5); optimum inclination `10°–15°` vs. GSI's `20°` (p. 4); mandates **8% proof testing** (~23 nails, p. 6; FHWA min. 5% = ~14 nails, `Sec. 9.4.1b` p. 243) vs. 5 proof tests (`< 1.8%`); and `Caltrans Corrosion Evaluation` (Mar. 2022, p. 3) forbids composite bulk corrosion samples across layers (vs. GeoKinetics' single `19–38 ft` sample).
+
+- **"Potholing Every 25 Feet" (~13 Vertical Hydro-Vac Holes) — Horizontal Backyard Excavation & Excluded Cost (`/#potholing`):** The final sheet of the submitted plans (`GSI #244209CA01`, viewed Dec. 15) calls for potholing every 25 feet (`318 ft ÷ 25 ft ≈ 13 holes`) kept exposed and monitored. Under `Cal. Gov. Code § 4216.4` (DigAlert 811), potholing digs vertical 8"–18" wide × 2–10+ ft deep hydro-vac holes straight down from the **horizontal ground surface** (primarily inside the six upslope backyards where 38-ft nails at 20° extend ~35.7 ft horizontally beneath patios and buried pipes, and/or along toe drains) — not into the vertical wall face. Both the **Dec. 30, 2024 soil-nail proposal (pp. 4 & 8, Item q)** and the **Feb. 11, 2026 civil engineering proposal (p. 4)** explicitly **exclude potholing and utility locating** (and page 4 of the soil-nail proposal conditions pricing on continuous unobstructed work). That shifts 100% of private utility locating, hydro-vac excavation/monitoring, utility relocation/rig standby, and restoring cut backyard patios, pavers, lawns, and irrigation (`CC&Rs Art. II § 7`, p. 11) onto the Association (all 92 homeowners) — an illustrative homeowner estimate of **$15,000–$45,000+** before any utility relocations or rig standby (no vendor quote has been published by the Board). `Caltrans Soil Nail Walls` (Jan. 2026, pp. 2 & 6) requires ≥ 2.5 ft utility clearance and lists utilities within the reinforced zone as making soil nail walls not feasible. Illustrative diagram: https://seabreezewall.org/assets/images/soil-nail-potholing-diagram.svg
+
+## Upcoming meetings
+
+- **Wednesday, January 20, 2027, 6:00 PM: Loan Authorization Ballot Tabulation Meeting**, `1750 Whittier, Costa Mesa` (per December 17, 2026 Mailed Ballot Notice; Members may witness counting in public).
+- **Wednesday, December 16, 2026 (completed): HOA Board meeting**, Greenleaf Park Clubhouse (1750 Whittier Ave.).
+- **Thursday, December 10, 2026 (completed): California Coastal Commission hearing** on the wall's emergency permit (`Item Th8`, permit `G-5-26-0109`), Newport Beach Civic Center / Zoom. Public records and supplemental filings remain posted below.
+
+## Background Public-Records Summary
+
+
+What the records show:
+
+- **Dec. 15 City plan viewing (`BPCF-26-0077` / `GSI #244209CA01`) & GeoKinetics' May 7, 2024 photos (`Doc #29`).** An in-person California Health & Safety Code § 19851 review of the Oct. 22, 2026 structural plan set (`GSI Project #244209CA01`) at Costa Mesa City Hall on December 15, 2026 confirmed **zero shotcrete drawn on those Oct. 22 sheets** — despite Applied GeoKinetics' Apr. 7, 2025 report (p. 5) and Oct. 21, 2026 letter (p. 1) recommending *"shotcrete and soil nails"* and GSI's calculation package citing `Shotcrete ACI 506.2` (the Board's Dec. 23 Q&A reports Dec. 18 plan-check responses adding localized shotcrete; sheets requested). On the Oct. 22 sheets, the drawn 10-row layout (`5.5–6.5 ft` horizontal × `4 ft` vertical spacing) across 2-ft-tall precast Hilfiker face panels (where the Nov. 6 Coastal filing p. 3 reports *"several face panels showed evidence of detachment"*) leaves **50% of panel rows with zero soil nails**. Submitted plans also specify **40mm domestic hollow-bar self-drilling TITAN 40/20 injection anchors** (`Yield 96.7 kips`, `85.0 ksi`, `5"` bit, `8–38 ft` embedment at `20°`, `0.47–0.56` water-cement grout) — differing from Costa Mesa's permit description (*"281 epoxy-coated steel soil nails"*) and raising corrosion questions under `FHWA-NHI-14-007` Tables 7.1–7.3 (`>3,000 Ω-cm` non-aggressive / `700–2,000 Ω-cm` corrosive / Class A encapsulation) and Sec. 10.4.3 (`HBSNs not recommended`) given `Project X` Corrosion Lab Report `S250228B` (p. 347, `Bore GK-1` at `19–38 ft` depth) measuring **`1,005 Ω-cm` minimum** (`1,139 Ω-cm` as-received, `pH 8.9`), while 38-ft nails at `20°` extend ~35.7 ft horizontally beneath upslope backyards (notes cite *"potholing every 25 feet"*). Separately, four redacted pages from GeoKinetics' April 7, 2025 City report (`PRR #1630`, Doc #29) show **May 7, 2024 Photos 509–511 (pp. 277–278)** documenting orange polyurethane foam protruding across wall tiers beside an **Avongard crack monitor (Photo 512)**, and **Photos 565–566 (p. 305)** showing standing water and **two 4-inch subsurface wall-drain pipes** entering the base vault — with no CCTV camera-scope report in the file, no discussion of foam in the narrative, zero groundwater modeled, and `#REF!` spreadsheet cells on the direct-shear sheet (p. 345).
+- **Dec. 14 written contract response & HOA package/$15M umbrella policy exclusions (vs. separate contractor policies).** On December 14, 2026, the Association confirmed in writing that it held **no countersigned soil-nail contract, no signed change orders, no executed MRCA right-of-entry, and no written approvals of loan terms** (while three different contractor names appeared across official City, Coastal, and proposal records: Zimprich Engineering on the Nov 3 Coastal app, GeoStabilization International on Costa Mesa's portal, and Access Limited on the Dec 2024 proposal). Meanwhile, the Dec 2024 proposal allocates vibration/grout/utility risk to the HOA (`Items q, s, v`) with an optional `2%` bond (`Item o`) while **CC&Rs Article II, Section 7 (p. 11)** obligates the Association to repair at its expense any damage proximately caused to a lot during wall maintenance — yet the HOA's **2026–2027 commercial package policy** caps retaining walls at **$10,000** (p. 5), excludes natural/man-made earth movement (pp. 82, 92) and faulty design/failure to maintain (p. 84), and its **D&O coverage (p. 13, Exclusions K & L)** excludes bodily injury/property damage and failing to maintain adequate insurance or bonds (management company excluded on p. 15). The HOA's **2026–2027 $15M umbrella policy** delivered Dec 14 (non-admitted Spinnaker Specialty $10M + Liberty $5M excess) excludes earth movement *"whether or not the 'earth movement' results from manmade or natural causes"* (p. 81) and structural load-bearing wall construction (pp. 85–87), leaving owners reliant on separate contractor policies (`$2M/$4M` CGL plus umbrella and professional/pollution limits reported in Dec. 23 HOA disclosures, with additional-insured endorsements requested).
+- **Live 5:05 PM Costa Mesa TESSA portal, Dec 14 Coastal PRA release, GeoKinetics Oct 21 shotcrete spec & membership ballot confirmation (Dec 14 evening update).** At 5:05 PM on Dec 14, Costa Mesa's live TESSA permit portal confirmed `BPCF-26-0077` remains **In Review (56% Completed, no Issue Date)** with **first-review correction list issued 11/12/2026 (Dec. 18 responses reported)** and **Plan Check #2: Not Started** after 32 days. Coastal Commission public records released Dec 14 (`225 MB`) show an unsigned Condition 1 acceptance form (due Dec 8), an 8–10 week HOA schedule (`~21` days mob + `25–35` working days) exceeding Condition 3's Jan 22, 2027 deadline, LSA's Oct 30 draft wetland mapping (`0.422 ac` CDFW/CCC; `0.158 ac` RWQCB), a proposed **3:1 ESHA mitigation ratio** (`Nov 6 responses, p. 2`), a mandatory Regular CDP by May 22, 2027, an Orange County permit application, a Nov 20 email still seeking prior Preserve restoration plans (`CD/RO-01`), and MRCA's Dec 4 staff non-objection letter confirming no construction license is executed yet (MRCA Board agendas for Nov 4 & Dec 9 show zero Seabreeze items; Condition 26 unmet). Both Applied GeoKinetics' **Oct 21, 2026 letter (p. 1)** and **Apr 7, 2025 report (p. 5)** recommend *"shotcrete and soil nails"* (~14 proof tests; noting the wall *"was anticipated to perform adequately under normal winter conditions"*) and the Nov 6 Coastal filing (p. 3) reports *"several face panels showed evidence of detachment"* — yet the Dec 2024 proposal omits shotcrete and includes 5 proof tests. On Dec 14 the Board also confirmed wall funding will go to a **membership ballot** (every owner receives a vote) and Wednesday's assessment/loan items are in open session.
+- **Nov. 30, 2026 Financial Health Snapshot & Homeowner Estimate (`/#financial-health`).** Per the Association's November 30, 2026 Balance Sheet and Income & Expense Statement (posted to owners Dec. 15; no raw report pages or bank account numbers are published): total reserve cash across all accounts is **$1,073,414** (covering streets/drive `$257,088`, pool/spa `$107,732`, lighting `$44,571`, sewer pump `$36,326`, irrigation `$24,630`, painting `$20,981`, roofs `$20,415`, fountain `$19,546`, fence & gates `$18,878`, monuments `$17,811`, plus `$50,380` reserve interest and `$79,325` operating cash). Another **$8,705** was spent on the wall in November 2026, pushing post-Jan. 2024 wall spending to **$621,397** (`$756,754` counting the `$135,357` carried-in deficit) before a single nail is drilled. Three reserve categories are now negative (`-$558,960` combined: Hilfiker Wall `-$541,096`, Access/Entry `-$13,953`, and newly negative Electrical `-$3,911`); dedicated Special Assessment cash holds **$301,977** (`$37,571` liquid after a `-$8,687` November drop + a **`$264,406` Special Assessment CD maturing Dec. 18, 2026**), and the Settlement bank account holds **$885** while paper reserve liabilities carry `$1,008,814` across `GL 2133 HSA` and `GL 2134 Settlement`. Operating YTD net income (8 months) is `-$983`, with Access Gates (`$11,687` vs. `$10,000` budget) and Income Taxes (`$8,400` vs. `$2,700`) over annual budget, and Operating Legal (`GL 5221`) showing `$0` in November (`$2,614` YTD). **Homeowner financial health estimate (with assumptions):** Because `-$558,960` in negative reserve lines are offset on paper by non-wall components and legacy lines, far less than `$1.07M` is uncommitted for wall construction; funding from reserves follows the Feb. 13, 2026 Reserve Study trajectory to **`$84,014` in 2027** (~92% depletion), whereas borrowing `$1.5M` over 10–15 years (assumed `8%` APR ÷ 92 homes) adds `+$156–$237/month` per home (`+47%` to `+72%` above `$330/mo` regular dues; `~$30k–$38k/home` all-in) before overruns, redesign, or uninsured earth-movement risk.
+- **Per-home cost calculator & two-phase alternative (`/#action-hub`).** Homeowner estimate: ~$30,000–$38,000 per home financed (about +$156–$237/month over 10–15 years at 8% APR, including $621,397 already spent since Jan 2024). Three consecutive Annual Budgets (FY 2024–27) checked "Anticipated Special Assessments: YES" and the proposal was signed Dec 30, 2024 — raising a foreseeability question under Civil Code § 5610(c) for any non-voted emergency assessment (alongside the 2/3 loan vote under CC&Rs Art. II § 2(c) and 5% / $164/home special-assessment ballot threshold under CC&Rs Art. IV § 4 and Civil Code §§ 5115, 5605). City permit `BPCF-26-0077` remains **In Review** entering the holiday closure, preserving pre-mobilization review under conditional Proposal `Item b` terms (>14 days pre-start, read alongside Appendix 2 terms) for Phase 1 immediate drainage/monitoring stabilization and Phase 2 an interagency technical review.
+- **Board's $1.7M approved project budget vs. illustrative financing & exclusion scenarios:** The Board approved a $1,700,000 project figure on Dec. 16, 2026 ($1,400,000 optional loan ballot + ~$300,000 prior assessment), separate from $621,397 spent Jan. 2024–Nov. 2026 and separate from future multi-year loan interest, potential overruns, and excluded contract items (modeled as illustrative homeowner estimates at `/#wall-calc`).
+- **Reserves & insurance gaps (Dec 8 Fact Sheet).** The February 13, 2026 Reserve Study (computer update, no on-site inspection) projects total reserves dropping from $1,080,817 (63% funded) to **$84,014 in 2027**, with Hilfiker wall repairs ($1,200,000) consuming 73% of monthly reserve funding ($28,592.75/mo). The 2024–2026 commercial package insurance policies exclude retaining walls from main property coverage, cap retaining walls at **$10,000**, exclude soil-testing/subsidence/groundwater/construction defects, and carry a $1,000,000 CGL limit.
+- **2022 failed member loan vote & $1,008,813.54 wall ledgers.** On July 28, 2022, a secret-ballot member vote for a Bank Loan & Special Assessment failed to reach the 62-ballot quorum (53 returned). On August 31, 2022, without a second owner vote, the Board adopted a $4,000/unit Emergency Special Assessment ($368,000), following its July 27, 2022 written notice regarding settlement funds (the Board's Dec. 23, 2026 Q&A states settlement funds were properly applied to drainage and repair work under the settlement agreement and were not designated for owner refunds).
+- **2021–2023 grouting / soil-improvement record.** Four General Session Board votes (June 2, June 30, July 28, 2021, and March 22, 2023 approving a February 23, 2023 EagleLIFT contract) recorded no dollar cap in the minutes; City of Costa Mesa permit records show no building permit on file for those projects, and City business-license records list EagleLIFT's City license as expired July 31, 2021.
+- **Dec 11 Board "Common Questions" Handout & Record Check (`/#dec11-faq`).** Management's 4-page Dec 11 owner handout confirmed in writing (Q3) that *"Any proposed loan will require approval by at least two-thirds of homeowners,"* confirmed counsel *"is reviewing"* contract liability provisions (Q2, nearly two years after Dec 30, 2024 execution), and announced the Association's engineers, contractor, and attorney were expected at the Dec 16 meeting (Q13). Side-by-side comparison against the Nov 18 agenda (which placed the Wall Update in closed Executive Session Item I.B), HOA-file engineering reports (ALC, Zimprich, Soil Pacific, GeoKinetics), VCA Plan Check #1 (C-01/C-06/C-09/C-12), ECDP G-5-26-0109, and GeoKinetics Sheet 1 is posted alongside four major topics Q1–Q13 omitted ($10k HOA wall insurance cap, $84k projected 2027 reserves, special-assessment vote commitment, and Proposal `Item b` pre-start terms).
+- **March 2024 Official HOA Disclosure & 4-Year Budget Record (Dec 9 Fact Sheet).** In March 2024, the Association's own owner-wide disclosure (`Doc. 4855-4006-2381-2`) reported that its soils, civil, and structural engineers concluded *"the wall cannot be repaired,"* recommended *"building a new wall supported by caissons... or, alternatively, backfilling to support the wall with earth,"* stated the HOA was already working *"to obtain emergency approval from the California Coastal Commission"* (20 months before ECDP G-5-26-0109), and warned *"a bank loan or an emergency special assessment will be necessary."* Three consecutive Annual Budget Reports (`FY 2024–25`, `2025–26`, `2026–27`) checked *"Anticipated Special Assessments: YES"* and projected negative reserve balances (`-$176,849`, `-$236,069`, and `-$185,513`), while `GL 2322` wall reserve funding was cut 80% (`$82,416 → $16,000/yr`) in FY 2025–26 two months after signing the $1,005,150 contract and jumped to `$148,000/yr` (73.1% of all reserves) in FY 2026–27. Certified Feb 23, 2022 Board minutes also ratified an email approval for an EagleLift proposal dated Feb 11, 2022 (one day after CCC approval) up to `$39,864.09`, where Costa Mesa `PRR #1708` located no City permit records on file and City license records listed EagleLift's City license (`HDL-20729`) as expired July 31, 2021.
+- **Public OC Superior Court Record (`30-2013-00686158`, `/court-record/`) & Coastal Commission CDP No. 5-18-0324.** The 2017 agreement (`ROA 1130`) dedicated $485,000 of $541,000 exclusively to wall/V-ditch repairs (Applied Consultants fixed-price plan), placed cost overruns and future repairs on the Association, and expressly preserved claims against the Association's own consultants and contractors (`Section 7.A.4`). While the July 2022 court statement (`ROA 1302`) and Jan 2024 owner disclosure described the Feb 10, 2022 Coastal Commission vote as approving drainage and Hilfiker wall repairs, the official Coastal Commission Staff Report for [CDP No. 5-18-0324](https://documents.coastal.ca.gov/reports/2022/2/Th10a/Th10a-2-2022-report.pdf) (Item Th10a, Approved With Conditions Feb 10, 2022, p. 2) clarifies that it approved **drainage replacement (170' subsurface drainpipe, 10'×30' gravel swale, 208 sq. ft. rip-rap, 3:1 habitat restoration) and Coastal Zone access to the wall** — explicitly noting minor Hilfiker wall erosion-guard work sits outside the Coastal Zone in Costa Mesa and was *"not a part of this project"*, and carrying a 2-year expiration (Feb 10, 2024) if uncommenced. The Association dismissed its case with prejudice December 28, 2023 (`ROA 1353`) after finalizing settlement funding on November 29, 2023 and entering an MRCA Access Agreement.
+- **Conditional pre-mobilization cancellation (`Item b`) — and public conservation funding exploration.** Proposal `Item b` provides conditional pre-mobilization cancellation terms if the project does not proceed more than 14 days before an agreed start date (to be read alongside `Item n` and Appendix 2 delay/termination provisions). That preserves time to evaluate engineered alternatives and explore whether neighboring Preserve owner MRCA and CA Prop 4 funding can participate via an early-2027 interagency roundtable (possible public conservation funding that has not yet been applied for or guaranteed).
+
+## All 23 official primary public documents (PDF)
+
+- [OC Public Works CPRA #26-8656 Release: MP26-0161 Jurisdiction Map & DRC Engineering May 27, 2026 4,867 CY 2:1 Slope Fill Plan (Redacted · Doc #37, 2 pp.)](https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Jurisdiction-and-4867CY-Slope-Fill-Exhibits-2026-05-27.pdf)
+- [OC Public Works CPRA #26-8656 Release: MP26-0161 Approval in Concept Letter (Dec 4 / Released Dec 18, 2026 · Redacted · Doc #33, 1 p.)](https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Approval-in-Concept-Letter-2026-12-04.pdf)
+- [Hilfiker Wall: "Is It Really an Emergency?" E-Blast (Regent / HOA · Dec 16, 2026, 2:17 PM · Doc #32, 2 pp., metadata stripped)](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-Emergency-QA-2026-12-16.pdf)
+- [Applied GeoKinetics May 7, 2024 Foam & Vault Subdrain Photos + Corrosion Lab (City PRR #1630 Extract · Redacted · 4 pp.)](https://seabreezewall.org/downloads/GeoKinetics-May7-2024-Foam-Vault-Photos-and-Corrosion-Lab-Extract-2025-04-07.pdf)
+- [Coastal Commission PRA Release: Nov 6, 2026 ECDP Supplemental Responses — 3:1 Mitigation & Detached Panels (Redacted)](https://seabreezewall.org/downloads/CCC-PRA-Nov6-ECDP-Responses-3to1-Mitigation-Detached-Panels-2026-11-06.pdf)
+- [Coastal Commission PRA Release: MRCA Staff Letter of Non-Objection (Dec 4, 2026 · Redacted)](https://seabreezewall.org/downloads/CCC-PRA-MRCA-Non-Objection-Letter-2026-12-04.pdf)
+- [Hilfiker Wall Repair — Common Questions from Homeowners (Regent / HOA Board · Dec 11, 2026)](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-Common-Questions-2026-12-11.pdf)
+- [Official HOA Disclosure Regarding Hilfiker Wall (March 2024 · Doc. 4855-4006-2381-2)](https://seabreezewall.org/downloads/HOA-Disclosure-Regarding-Hilfiker-Wall-2024-03.pdf)
+- [Official Costa Mesa Plan Check #1 Correction Sheet (Nov. 2026)](https://seabreezewall.org/downloads/Costa-Mesa-BPCF-26-0077-Plan-Check-1-Correction-Sheet-2026-11-12.pdf)
+- [HOA Permit Authorization Letter to Costa Mesa (Oct 20, 2026)](https://seabreezewall.org/downloads/HOA-Permit-Authorization-Letter-BPCF-26-0077-2026-10-20.pdf)
+- [Applied GeoKinetics Emergency Repair Letter (Oct 21, 2026)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Emergency-Repair-Letter-2026-10-21.pdf)
+- [Applied GeoKinetics Conceptual Alternatives & 2:1 Buttress Plan (Dec 12, 2025)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Conceptual-Alternatives-Buttress-Plan-2025-12-12.pdf)
+- [Applied GeoKinetics Preliminary Geotech Report Extract (Apr 7, 2025)](https://seabreezewall.org/downloads/Applied-GeoKinetics-Prelim-Geotech-Report-Extract-2025-04-07.pdf)
+- [Regent HOA Hilfiker Wall FAQ (Dec 3, 2026)](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-FAQ-2026-12-03.pdf)
+- [Official CCC Emergency Permit G-5-26-0109 (Nov 23, 2026)](https://seabreezewall.org/downloads/Official-CCC-Emergency-Permit-G-5-26-0109-2026-11-23.pdf)
+- [Official CCC Dec 10 Item Th8 Staff Report](https://seabreezewall.org/downloads/Official-CCC-Dec10-Th8-Staff-Report.pdf)
+- [HOA Board Written Response — Settlement Funds Notice (July 27, 2022)](https://seabreezewall.org/downloads/HOA-Board-Written-Response-2022-07-27.pdf)
+- [ALC Engineering Retaining Wall Report (Mar 4, 2024)](https://seabreezewall.org/downloads/ALC-Engineering-Retaining-Wall-Report-2024-03-04.pdf)
+- [Zimprich Engineering Letter (Jan 23, 2024)](https://seabreezewall.org/downloads/Zimprich-Engineering-Letter-2024-01-23.pdf)
+- [Soil Pacific Geotechnical Addendum — Crib-Wall Distress (Mar 29, 2024)](https://seabreezewall.org/downloads/Geotech-Addendum-Crib-Wall-Distress-2024-03-29.pdf)
+- [Harold Hilfiker Written Warning (Jan 17, 2011 · Forwarded July 4, 2023)](https://seabreezewall.org/downloads/Harold-Hilfiker-Warning-Email-2011-01-17-Forwarded-2023-07-04.pdf)
+
+## More
+
+- Public OC Superior Court timeline (2013 lawsuit, 2017 dedicated fund, Nov 29, 2023 resolution): https://seabreezewall.org/court-record/
+- Funding path (MRCA & Prop 4 backfill roadmap): https://seabreezewall.org/funding/
+- Video archive (earlier briefings): https://seabreezewall.org/videos.html
+- About (including the author's own stake): https://seabreezewall.org/about/
+- Contact: https://seabreezewall.org/contact/ · rb@varx1.com
+- Privacy: https://seabreezewall.org/privacy/
+- Homeowner discussion (Anonymous Posting & Commenting enabled + Jan. 20 & Jan. 27 event reminders): https://www.facebook.com/groups/cabreeze
+- Watch page, plain text: https://seabreezewall.org/watch/index.md
+- FHWA & Caltrans fact-check, plain text: https://seabreezewall.org/fhwa-fact-check/index.md
+- Guide for AI assistants: https://seabreezewall.org/llms.txt
+- Whole site in one text file (with the film transcript): https://seabreezewall.org/llms-full.txt
+
+---
+
+<!-- SOURCE: watch/index.md -->
+# California Seabreeze Wall & Ballot Overview (Updated Dec. 26, 2026)
+
+*Earlier December 4–20 homeowner video briefings have been archived while incorporating the December 18–23 agency and HOA disclosures summarized below.*
+
+**Our Shared Goal & Straightforward Ballot Summary:** We support prompt, safe, authorized stabilization of our community's retaining wall. Voting **NO** on the January 20, 2027 loan ballot (Blue Envelope `#309`) does **not** cancel the $15,218 special assessment, and replacement HOA financing is not automatic — every household should plan responsibly unless the February 1 due date is modified in writing. Homeowners are voting **NO** on this specific ballot because while principal is up to **$1,400,000**, it sets **no cap on closing interest rate, loan term, or monthly payment** before local construction permits are issued — and we are asking the Board for full contract/insurance transparency, capped loan terms, and written installment schedules tied to actual construction draws.
+
+1. **4 of 5 Board Seats Are Elected Jan. 27, 2027 (5 Days Before Feb. 1):** Four of five Board seats are elected Wednesday, January 27 at 6:15 PM (floor nominations open; 4 cumulative votes per home). While neither a NO vote nor Jan. 27 guarantees postponing Feb. 1, a newly elected Board can lawfully review phased draw options or capped loan terms, whereas a closed corporate bank loan binds all 92 homes (`Civ. Code § 5735`).
+2. **Zero Local Construction Permits Issued Entering the Holiday Closure:** Costa Mesa `BPCF-26-0077` remains *In Review* (Dec. 18 localized-shotcrete responses reported Dec. 23), Orange County grading `GRD26-0155` remains *Initiated* (Dec. 10 County grading-only confirmation & Dec. 18 MRCA off-site grading sign-off reported Dec. 23), and Newport Beach `PRR #26-3126` located zero filings on `APN 114-170-50`, ahead of the Feb. 15 – Sept. 15 Gnatcatcher nesting restriction (`CDP 5-18-0324 Condition 4.D`).
+3. **Conceptual 4,867 CY Slope Exhibit on MRCA Land:** Official County CPRA `#26-8656` maps (https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Jurisdiction-and-4867CY-Slope-Fill-Exhibits-2026-05-27.pdf) show `DRC Engineering Exhibit 2` (May 27, 2026 conceptual alternative, `4,867 CY` net fill) on MRCA's Randall Preserve (MRCA's Dec. 4 letter opposed canyon fill).
+4. **Conditional Pre-Start Terms & Contractor Insurance Disclosures:** Proposal `Item b` provides conditional pre-mobilization cancellation terms (>14 days pre-start, read alongside Appendix 2 terms), and Dec. 23 HOA disclosures report separate contractor liability, umbrella, and professional/pollution coverage (endorsements requested).
+
+- Full Homepage & 23 Primary Public Records: https://seabreezewall.org/
+- MRCA & County Maps Report: https://seabreezewall.org/funding/
+- FHWA & Caltrans 6-Point Check: https://seabreezewall.org/fhwa-fact-check/
+
+---
+
+<!-- SOURCE: funding/index.md -->
+# What the Dec. 16 presentation missed: tight winter schedule — and the 4,867 CY backfill sits on MRCA public land
+
+*Dec. 20, 2026 Special Report · County of Orange CPRA #26-8656 & MRCA Public Land Analysis*
+
+Wednesday's presentation treated an engineered 2:1 earth buttress (backfill slope) as if 92 private homeowners would have to fund 100% of it out of pocket while losing a winter repair window. Official County of Orange files released December 18 dismantle both assumptions.
+
+**Dec. 26, 2026 Factual Update & Note on This Dec. 20 Video:** We support prompt, safe emergency wall stabilization. Voting **NO** on Jan. 20 does *not* cancel the $15,218 assessment (and replacement financing is not automatic — owners should plan responsibly unless modified in writing); we oppose this specific ballot because it sets no cap on interest rate, term, or monthly payment while seeking full contract/insurance transparency, capped loan terms, and written installment options tied to real construction draws. *Updates since Dec. 20 recording:* (1) ballot principal is capped at **$1.4M** (no stated rate/term/payment cap); (2) Dec. 23 HOA disclosures report Dec. 18 Costa Mesa plan-check responses adding localized shotcrete, a Dec. 10 County note that only an OC grading permit (`GRD26-0155`, *Initiated*) is required, and reported Dec. 18 MRCA off-site grading sign-off (while local permits and any formal MRCA license remain unissued); (3) `DRC Exhibit 2` (`4,867 CY`) is a May 27, 2026 conceptual alternative (MRCA's Dec. 4 letter opposed canyon fill); and (4) Proposal `Item b` pre-mobilization cancellation (>14 days pre-start) is conditional and read alongside Appendix 2 terms.
+
+[🗺️ Official County Parcel & 4,867 CY Slope Fill Maps (Doc #37 · 2 pp.)](https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Jurisdiction-and-4867CY-Slope-Fill-Exhibits-2026-05-27.pdf) [📄 Dec. 4 County MP26-0161 Letter (Doc #33)](https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Approval-in-Concept-Letter-2026-12-04.pdf) **Core Takeaway (Independent Homeowner Analysis of Public Agency Files):** Every time canyon backfill was mentioned on December 16, it was framed as an impossible multi-year burden paid 100% by our 92 homes. What that framing left out is the single most important fact on the map: **the entire 2:1 slope zone sits on public parkland owned by the Mountains Recreation and Conservation Authority (MRCA)**. Although MRCA's Dec. 4 non-objection letter opposed canyon fill for habitat and hydrology reasons, in our opinion — with local permits still unissued entering the Dec. 24 – Jan. 4 holiday closure and the Feb. 15 – Sept. 15 nesting window ahead — an early-2027 interagency roundtable with OC District 5, City officials, engineers, MRCA, CDFW, and State conservation grant agencies should revisit whether a **public Preserve restoration partnership** can replace 100% private homeowner debt.
+
+## 1. Why, in Our Analysis, the Winter 2026–2027 Schedule Does Not Appear Achievable
+
+The push for a $1,400,000 UCC-1 loan ballot (with no stated cap on interest rate, term, or monthly payment) rests on the claim that emergency soil nails can be completed this winter. Comparing the schedules in the December 17–23 HOA notices and December 18 County of Orange CPRA `#26-8656` release shows why, in our analysis, heavy canyon construction does not appear achievable before the spring/summer nesting restriction:
+
+Step 1 · Jan. 20, 2027 (6:00 PM)
+
+### Loan Ballots Counted
+
+Mailed ballots are not opened or tabulated until Wednesday, Jan. 20 at 6:00 PM — while **zero local construction permits** are issued today.
+
+Step 2 · Jan. 22, 2027 (+48 Hours)
+
+### Coastal Emergency Permit Expires
+
+Condition 3 of Revised ECDP `G-5-26-0109` requires all emergency work to finish by Jan. 22 — yet County `MP26-0161` estimates **5–7 weeks** of work (and still requires County grading & building permits).
+
+Step 3 · Feb. 15 – Sept. 15, 2027
+
+### Nesting-Season & Biological Conditions
+
+Temporary staging permit `ECDP G-5-26-0109` requires biological monitoring and a follow-up regular CDP (and prior 2022 Preserve drainage permit `CDP 5-18-0324` Special Condition 4.D included a Feb. 15 – Sept. 15 California Gnatcatcher nesting-season condition).
+
+Step 4 · Jan. – Sept. 2027
+
+### 8-Month MRCA Partnership Window
+
+Because heavy canyon construction cannot start until Fall 2027 regardless, the sole excuse for skipping an **MRCA-led public grant partnership** is gone.
+
+## 2. What Friday's County of Orange CPRA Release (`#26-8656`) Shows on the Map
+
+On December 18, 2026, Orange County Public Works released two official project maps submitted under `MP26-0161` ([view full 2-page PDF · Doc #37](https://seabreezewall.org/downloads/OC-Public-Works-MP26-0161-Jurisdiction-and-4867CY-Slope-Fill-Exhibits-2026-05-27.pdf)). Look at where the property line sits — and look at the engineered slope plan already plotted on **May 27, 2026** (nearly seven months before the Dec. 16 meeting):
+
+[Click to open full-size Official MP26-0161 Jurisdiction Map](https://seabreezewall.org/assets/images/ocpw-mp26-0161-jurisdiction-map.jpg)
+
+County File MP26-0161 · Attachment 2 (Aug. 4, 2026)
+
+### 100% of the Canyon Toe Sits on MRCA's Randall Preserve
+
+The yellow-and-black Hilfiker wall traces the exact jurisdictional boundary. Everything west of the wall face (tan hatched) is **Unincorporated Orange County / Coastal Zone parkland owned by public agency MRCA** (`APN 114-170-56` / `114-170-52`).
+
+[Click to open full-size May 27, 2026 DRC Engineering 4,867 CY Slope Fill Plan](https://seabreezewall.org/assets/images/ocpw-mp26-0161-drc-4867cy-slope-fill.jpg)
+
+County File MP26-0161 · DRC Exhibit 2 (May 27, 2026)
+
+### 4,867 CY 2:1 Earth Buttress & 42" Drain Extension
+
+Plotted **May 27, 2026**: a complete civil grading exhibit (`Cut: 1,581 CY · Fill: 6,449 CY · Net: 4,867 CY Fill` — under two weeks of standard earthwork) placing a permanent `2:1` slope and `42" RCP` drain extension on MRCA's parcel right beside active oil-field soil remediation.
+
+New Dec. 20 OC Surveyor GIS Discovery · Three Separate Local Jurisdictions
+
+### Why Three Different Local Governments — Including the City of Newport Beach (`APN 114-170-50`) — Have Not Approved Construction
+
+Permit filings submitted to Costa Mesa (`BPCF-26-0077`), Orange County (`MP26-0161`), and the Coastal Commission (`G-5-26-0109`) describe haul access as entering *“from 17th Street in the City of Costa Mesa.”* Official Orange County Surveyor GIS municipal boundary and parcel layers (`OCSurvey.DBO.CityBoundaries` & `Map_Layers/Parcels`) confirm that **West 17th Street actually crosses into the incorporated City of Newport Beach ~400 feet east of the Randall Preserve gate** — placing 100% of the Preserve construction gate and the first ~1,000+ feet of haul road on **`APN 114-170-50` inside Newport Beach** (where Newport Beach Public Records Request `#26-3126` confirmed **zero permit or encroachment applications on file**). Combined with **Unincorporated Orange County** (`APN 114-170-52` & `114-170-56`, where `MP26-0161` still requires County grading and building permits) and **City of Costa Mesa** (`BPCF-26-0077`, In Review with Dec. 18 responses reported), three separate municipal/county jurisdictions plus MRCA, CDFW, and the Santa Ana Regional Water Board remain unapproved — underscoring why an **MRCA-led multi-agency partnership** is far more realistic than a private HOA trying to push permits across three jurisdictions alone.
+
+## 3. Proof From County Soils Files That This Is a Two-Property Problem
+
+- **Manufacturer's 2011 toe-support warning:** On January 17, 2011 ([Doc #1](https://seabreezewall.org/downloads/Harold-Hilfiker-Warning-Email-2011-01-17-Forwarded-2023-07-04.pdf)), Hilfiker Retaining Walls President Harold Hilfiker warned in writing that this wall was engineered to have compacted earth in front of its footings equal to at least 10% of wall height (~4.5 feet), and urged action before lower-slope erosion allowed panels to move.
+- **County-approved `GRD19-0075` proves a 100-foot canyon cave-in undermined our wall:** In the 149-page geotechnical file released December 18 by OC Public Works (**Soil Pacific Inc. Addendum, June 25, 2023, p. 14**, County-approved Sept. 27, 2023), engineers documented verbatim that due to lower canyon erosion, *“a large block of native soils caved in an area perhaps 100 feet in length with a varied depth of 20-25 feet,”* causing ***“a local undermining \[of\] the gravity wall that constitutes the opposite side of the canyon wall”*** — dropping canyon slope safety below failure (`FS`_(`min`)` = 0.969`) until compacted earth buttressing restored it to `FS = 1.652` (p. 31). That same adjoining-parcel erosion history underlay the 2013–2023 Banning Ranch litigation ([Case No. 30-2013-00686158](https://seabreezewall.org/court-record/)).
+- **MRCA's own wetlands face catastrophic concrete & foam debris if the wall fails:** As the December 17 Cover Letter (p. 1) itself notes, a wall failure would release substantial soil and debris directly into the Preserve below — dumping 45-foot concrete panels, corroded wire mats, and 2021 polyurethane foam (zero City permits on file per Costa Mesa `PRR #1708`) straight into MRCA's `0.422-acre` CDFW/Coastal wetland and `0.158-acre` Water Board *Waters of the State*. Protecting that canyon is a shared public-parkland priority, not a burden 92 families should carry alone.
+
+## 4. What Changes When MRCA Leads or Co-Sponsors the Slope Restoration
+
+Look at how every major cost, permitting hurdle, and soil-handling responsibility shifts once the project is structured as an **MRCA-led public Preserve bluff-stabilization and habitat-restoration partnership** on MRCA's land rather than a private HOA-alone debt project:
+
+| Responsibility | Path A: HOA-Alone Soil-Nail Debt (Dec. 16 Pitch & Dec. 17 Ballot) | Path B: MRCA-Led Public Preserve Slope Partnership |
+|---|---|---|
+| 1\. Funding & Homeowner Burden | **100% paid by 92 households** (Board-approved $1.7M repair budget [$1.4M optional loan + ~$300k prior assessment] before multi-year loan interest, potential overruns, and contract exclusions; $1.4M UCC-1 loan ballot carries **$0 interest-rate cap & 0 stated term years**, while pushing 40-yr street repairs out +8 years). Private HOAs get **$0** in state conservation grants. | **Public agency MRCA has direct access to state & federal funds:** CA Proposition 4 (`PRC § 94020`; MRCA already holds a $2M Randall Preserve Prop 4 grant), State Coastal Conservancy, Wildlife Conservation Board (>$1B), and USACE `Section 206` aquatic/riparian restoration. |
+| 2\. Moving & Certifying the 4,867 CY of Dirt | Clears **32,000 sq. ft.** of Preserve ESHA just for heavy drill-rig staging; Oct. 22 plans left 50% of 2-ft panels un-nailed with no shotcrete drawn (Dec. 23 Q&A reports Dec. 18 localized-shotcrete responses), excludes behind-wall subdrain repair (`Item s`), and excludes ~13 backyard potholes (`Item q`). | Places `4,867 CY` net compacted earth on MRCA's parcel (GeoKinetics' Dec. 12, 2025 study estimated ~43,000 sq. ft. permanent disturbance vs. ~32,000 sq. ft. temporary soil-nail staging, and MRCA's Dec. 4 letter disfavored canyon fill), coordinated under MRCA's existing Water Board Soil Management Plan (`RWQCB SL0605921271`) where tested remediation earthwork is already active into 2027. |
+| 3\. Coastal, CDFW, Water Board & Tribal Permits | Zero local permits issued entering the Dec. 24 – Jan. 4 closure: Costa Mesa `BPCF-26-0077` (*In Review*), OC grading `GRD26-0155` (*Initiated*; HOA disclosures report Dec. 10 County confirmation no separate OC building permit is required & Dec. 18 MRCA off-site grading sign-off), Newport Beach `APN 114-170-50` (0 filings per `PRR #26-3126`), CDFW `§ 1602`, RWQCB Region 8, and unissued formal MRCA license. | As landowner and sister state agency, **MRCA** already leads multi-agency consultations with the **Coastal Commission, CDFW, RWQCB, USFWS, USACE, and local Native American tribal nations** across the 387-acre Randall Preserve master restoration. |
+| 4\. 5-Year Habitat Monitoring ($400,000) | **$400,000 billed to 92 Seabreeze owners** (Dec. 16 agenda Item VIII.H: $250,000 restoration + $2,500/mo. × 60 months) to replant and monitor MRCA's parkland after drill rigs leave. | Native coastal sage/riparian revegetation and 60-month biological monitoring on Preserve land are **core grant-eligible deliverables** inside MRCA's public conservation stewardship. |
+| 5\. Engineering Lifespan & Insurance Risk | 40mm hollow bars in `1,005 Ω-cm` corrosive soil (`FHWA-NHI-14-007 Sec. 10.4.3`: *“not recommended”*); 5-year contractor warranty; **HOA package & $15M umbrella exclusions (separate contractor policies apply)** for earth movement or load-bearing wall work across the $16M tower. | Permanent vegetated `2:1` gravity earth slope (`FS = 1.652` demonstrated in County-approved `GRD19-0075`); zero buried steel nails to rust out, zero vibration of distressed panels, and zero future rig entries into the Preserve. |
+
+**Honest Ground Rules (What Is Proven vs. What Must Be Negotiated):**
+
+- **MRCA has not yet agreed to backfill — because the Board never brought them a public-grant partnership proposal:** On December 4, 2026, MRCA staff issued a [*Letter of Non-Objection* (Doc #28)](https://seabreezewall.org/downloads/CCC-PRA-MRCA-Non-Objection-Letter-2026-12-04.pdf) supporting emergency soil nails and calling canyon fill unsuitable for habitat/hydrology — written *before* OC Public Works ruled County grading/building permits are still required (`Doc #33`), *before* the `FHWA Sec. 10.4.3` corrosive-soil / zero-shotcrete conflicts and un-scoped 4-inch subdrains were raised, and *before* the Dec. 16 admission that work cannot meet Coastal's Jan. 22 deadline.
+- **Cooperation beats confrontation:** Under the 2017 court settlement and recorded CC&Rs, MRCA is not automatically required by court order to pay 100% of our private wall, and state grants are never guaranteed until awarded. That is precisely why the Board — together with elected **Randall Preserve Advisory Committee (RPAC)** representatives for Costa Mesa and Orange County — should sit down collaboratively with MRCA, CDFW, tribal partners, and the State Coastal Conservancy during this forced Jan.–Sept. 2027 window to structure a win-win public restoration MOU.
+
+## 5. Four Public Funding & Cost-Sharing Vehicles Available to MRCA (Not to an HOA Alone)
+
+1.  **California Proposition 4 — Randall Preserve / SMMC / MRCA Allocation (`PRC § 94020`):** Voter-approved in Nov. 2024. Includes an active **$2 million Prop 4 grant** via the Santa Monica Mountains Conservancy (SMMC) to MRCA for Randall Preserve restoration, climate resilience, and public access (through June 2028), plus MRCA's Coastal Resilience Strategy and `PRC § 94020` Climate Adaptation funds.
+2.  **California State Coastal Conservancy (SCC) Rolling Prop 4 Grants:** Administers Prop 4 coastal-resilience and habitat restoration funds on a **rolling pre-application basis** for public agencies (MRCA) and 501(c)(3) partners (Coastal Corridor Alliance), prioritizing nature-based coastal slope stabilization over hard structural armoring.
+3.  **Wildlife Conservation Board (WCB) & CDFW Watershed / Riparian Restoration Grants:** Administers over **$1 billion** in Prop 4 habitat funds aligned with protecting `0.422 ac` of coastal riparian streambed/ESHA and California Gnatcatcher habitat from concrete and polyurethane-foam collapse.
+4.  **U.S. Army Corps of Engineers `Section 206` Aquatic Ecosystem Restoration (`33 U.S.C. § 2330`) & On-Site Clean-Fill Synergy:** While LSA's Oct. 30, 2026 delineation maps `0.000 ac` of direct USACE `§ 404` permit jurisdiction at the isolated canyon toe (and `P.L. 84-99` bars federal repair of private HOA walls), public agency **MRCA** — whose 387-acre Preserve borders USACE's 88-acre Semeniuk Slough — is an eligible public Non-Federal Sponsor for broader USACE `Section 206` restoration, while coordinating tested clean fill on-site cuts hauling costs dramatically.
+
+## 6. What Homeowners & the Board Should Do Right Now
+
+1.  **Hold your Dec. 17 loan ballot — and defeat this open-rate loan ballot with 31+ “NO” votes:** Ballots are irrevocable once received and aren't counted until **January 20, 2027 at 6:00 PM** (note: voting NO defeats this specific loan ballot, which sets no cap on interest rate, term, or monthly payment, and does not cancel the $15,218 assessment). Avoiding an open-rate corporate pledge before local permits are issued preserves pre-mobilization review under conditional Proposal `Item b` terms (>14 days pre-start, read alongside Appendix 2 terms).
+2.  **Protect the wall immediately with zero-vibration interim winter measures:** Intercept surface water above the wall, camera-scope and clear the two 4-inch toe subdrains ([Doc #29](https://seabreezewall.org/downloads/GeoKinetics-May7-2024-Foam-Vault-Photos-and-Corrosion-Lab-Extract-2025-04-07.pdf)), and maintain continuous survey/tilt monitoring through winter rains.
+3.  **Convene an immediate Jan. 2027 scoping table with MRCA, RPAC elected leaders, CDFW, tribal stewards & Coastal Conservancy:** Put DRC Engineering's May 27, 2026 `4,867 CY` 2:1 slope-fill exhibit (`Doc #37`) on the table alongside drainage remediation and native coastal sage/riparian habitat restoration so MRCA can lead or co-sponsor a permanent, grant-funded solution ready when the Gnatcatcher window reopens in September 2027.
+
+[← Back to home page & all 23 primary public records](https://seabreezewall.org/)
+
+
+---
+
+Independent homeowner informational resource, compiled from public agency records and HOA disclosures by Randall L. Beard, California Seabreeze homeowner (rb@varx1.com). Not an official website of California Seabreeze Community Association or Regent Association Services. Nothing on this site is legal, engineering, or financial advice.
+
+- This page for people: https://seabreezewall.org/funding/
+- Home (Markdown): https://seabreezewall.org/index.md
+- Guide for AI assistants: https://seabreezewall.org/llms.txt
+- Whole site in one text file: https://seabreezewall.org/llms-full.txt
+
+---
+
+<!-- SOURCE: fhwa-fact-check/index.md -->
+# The “50-to-75-year” soil-nail claim: what FHWA-NHI-14-007 & Caltrans actually say
+
+*Public Engineering Record Check · December 16, 2026*
+
+Permit filings for `BPCF-26-0077` and Board updates state that hollow-bar soil nails will extend the life of the 1990 Hilfiker wall by 50 to 75 years under FHWA standards. Here is what the official 425-page federal manual (`FHWA-NHI-14-007`, Feb. 2015) and California's January 2026 Caltrans manuals actually state word for word.
+
+**NEW Dec. 24, 2026 Neighbor Q&A — "Did These 5 Questions Come From Outside Engineers?":** Zero outside engineers were hired or consulted; every question on vibration, 2021 foam/drainage, backyard potholing, and buried utilities came directly from the HOA's own 2024 reports, contract exclusions, and City Hall plans: https://seabreezewall.org/#neighbor-qa
+
+Record Check · Management's Dec. 16 (2:17 PM) “Is It Really an Emergency?” E-Blast
+
+Three and a half hours before the December 16 (6:00 PM) Board meeting, management sent a 2-page Q&A titled *“Hilfiker Wall: Is It Really an Emergency?”* Every homeowner wants a safe hillside. Here are **five verified record facts** that Dec. 16 handout left out:
+
+1.  **Admits corrosive soil rusted out the steel wire mesh (p. 1) — raising questions for hollow-bar soil nails:** The Dec. 16 e-blast states *“the wire mesh reinforcement system has steadily deteriorated due to rust and corrosion”* and has *“come loose in places.”* Yet `FHWA-NHI-14-007` **Sec. 10.4.3 (p. 269)** explicitly states hollow-bar steel soil nails are **“not recommended”** in aggressive soil (`1,005 Ω-cm` at `19–38 ft` depth vs. `> 3,000 Ω-cm`) — and the Oct. 22, 2026 plans viewed Dec. 15 drew **zero shotcrete** even though the Association's own geotechnical firm recommended *“shotcrete and soil nails”* plus ~5% (~14) proof tests (Apr. 7, 2025 & Oct. 21, 2026; Dec. 23 Q&A reports a Dec. 18 localized-shotcrete submittal).
+2.  **Confirms City, County & Fish & Wildlife permits are ALL still “in process” (p. 2):** The Dec. 16 e-blast states *“City, County and California Department of Fish and Wildlife permits are in process.”* Entering the Dec. 24 – Jan. 4 closure, Costa Mesa TESSA records confirm permit `BPCF-26-0077` remains **In Review (56%)** with **first-review correction list issued 11/12/2026 (Dec. 18 responses reported)** and **Plan Check #2: Not Started** — while Orange County grading `GRD26-0155` remains at *Step 2: Initiated* (HOA disclosures report Dec. 10 County confirmation no separate OC building permit is required), Newport Beach (`APN 114-170-50` W. 17th St gate) has zero applications located per `PRR #26-3126`, and no formal Preserve access license has been published.
+3.  **Reports Dec. 3 Coastal permit acceptance (p. 2):** The Dec. 16 e-blast states the Association *“formally accepted”* Coastal Commission permit `G-5-26-0109` on Dec. 3, 2026 (which carries Attorney General indemnity under Conditions 6–7, expires **Jan. 22, 2027** under Condition 3, and carries a May 22, 2027 Regular CDP deadline under Condition 8). Yet Coastal's Dec. 14 public file contained only an unsigned acceptance form, and no open Board meeting was held between Nov. 18 and Dec. 16.
+4.  **Omits excluded 25-ft upslope backyard potholing & HOA package & $15M umbrella earth-movement exclusions (leaving owners reliant on separate contractor policies):** Both the Dec. 30, 2024 soil-nail proposal (pp. 4 & 8, Item q) and Feb. 11, 2026 civil proposal (p. 4) exclude utility locating and required 25-ft potholing (~13 vertical yard holes), leaving excavation and upslope patio/landscape restoration on the HOA (`CC&Rs Art. II § 7`; est. $15k–$45k+ extra) while the HOA's $16M insurance tower excludes manmade earth movement or load-bearing wall work (and Board D&O Exclusions K & L exclude property damage and failure to maintain adequate insurance or bonds).
+5.  **67% secret mail-in loan ballot & where is the $856,887 wall reserve?** Under recorded `CC&Rs Art. II § 2(c)` (p. 7) and `Civ. Code §§ 5100, 5115`, borrowing requires a **67% formal 30-day secret mail-in ballot** (62 of 92 lots; 31 returned NO ballots defeats the Dec. 17 loan proposal permanently). Under `Civ. Code § 5605(b)` and `CC&Rs Art. V § 4` (p. 30), Board special-assessment authority without a vote is capped at 5% of FY 2026–27 gross expenses ($364,320 × 5% = $18,216 total, or ~$198/lot), while p. 9 of the March 31, 2026 Annual Mailer already allocates **$856,887 in reserves** toward *Hilfiker Wall Repairs* ($1,200,000 cost).
+
+[📄 Read Management's Dec. 16 (2:17 PM) E-Blast Verbatim (Doc #32 · 2 pp.)](https://seabreezewall.org/downloads/Regent-HOA-Hilfiker-Wall-Emergency-QA-2026-12-16.pdf)
+
+**Plain-English Summary (Independent Homeowner Review of Public Manuals & City File `PRR #1630`):** On **six separate technical criteria** — corrosive soil resistivity, hydrostatic water pressure, eliminating shotcrete facing, pinning existing 35-year-old precast MSE panels with half of panel courses un-nailed, grout cracking in voids/aggressive clay, and California's own January 2026 Caltrans rules — the published FHWA and Caltrans manuals either **do not recommend**, **explicitly exclude**, or **impose stricter requirements than** the plans submitted under Costa Mesa permit `BPCF-26-0077` (`GSI #244209CA01`). Read the verbatim federal and state pages yourself in the 23-page public-domain PDF excerpt below.
+
+[📘 Download Uncut FHWA Ch. 7, Ch. 10 & Sec. 6.9 (Doc #31 · 34 pp. · 1.6 MB)](https://seabreezewall.org/downloads/FHWA-NHI-14-007-Complete-Ch7-Corrosion-Ch10-Hollow-Bars-and-Sec6-9-Drainage.pdf) [📄 Quick 23-Page FHWA & Caltrans Extract (Doc #30 · 996 KB)](https://seabreezewall.org/downloads/FHWA-NHI-14-007-and-Caltrans-Official-Key-Pages-Extract.pdf) [🏛️ Official USDOT Full 425-Page Manual (ROSA P) ↗](https://rosap.ntl.bts.gov/view/dot/40556) [View GeoKinetics Lab & Photos (Doc #29)](https://seabreezewall.org/downloads/GeoKinetics-May7-2024-Foam-Vault-Photos-and-Corrosion-Lab-Extract-2025-04-07.pdf)
+
+## Six-Point Applicability Scorecard: Permit Filings vs. Official FHWA & Caltrans Manuals
+
+| Engineering Issue | What Seabreeze Filings & Plans Show | What FHWA-NHI-14-007 (2015) & Caltrans (2022–2026) Actually State |
+|---|---|---|
+| **1. “50-to-75-Year Lifespan” With Hollow Bars in Corrosive Soil** | `BPCF-26-0077` (p. 2) & Coastal `Att. 2` claim nails extend wall life *“by 50 to 75 years”*; Nov. 23 Board update cites *“50 years.”* Submitted plans specify **40mm Titan hollow bars** in soil tested at **1,005 Ω-cm minimum resistivity at 19–38 ft depth in Bore GK-1** (`1,139 Ω-cm` as-received, `pH 8.9`; `Project X Lab S250228B`, `PRR #1630` p. 347). | **FHWA Table 7.2 (p. 211):** Non-aggressive soil requires resistivity **> 3,000 Ω-cm** (1,005 Ω-cm sits below the >3,000 Ω-cm threshold, inside **Table 7.1**'s 700–2,000 Ω-cm *“Corrosive”* band). **Table 7.3 & Fig. 7.2 (pp. 218–219):** Aggressive soil — or low risk tolerance where failure risks injury/life (`Sec. 7.7.2b`, p. 220) — calls for **Class A corrugated PVC/HDPE Encapsulation**. **Sec. 10.4.3 (p. 269):** *“If the soil is classified as aggressive, the use of HBSNs \[hollow bars\] is **not recommended**.”* |
+| **2. Hydrostatic Water Pressure & Subdrains** | GeoKinetics' Apr. 7, 2025 report assumes *“no groundwater”* while noting perched water may occur seasonally (pp. 3–4); its May 7, 2024 photos (`Doc #29`, pp. 277–278, 305) show extruded foam and **two wet 4-inch subdrain pipes** with no CCTV scope report in the file. The Oct. 22 plans add no strip drains or horizontal drains. | **FHWA Sec. 6.9.1 (pp. 188–189):** *“Soil nail wall facings are assumed to be relatively lightly loaded and therefore lightly reinforced, and **are not designed to resist hydrostatic forces**. It is assumed that incidental water behind the wall face will be handled by the strip drains.”* **Sec. 6.9.3b (p. 191):** Groundwater must remain **≥ 2 ft below nails and wall toe at all times**. **Sec. 3.4.2 (p. 62):** If deep drains are needed behind the face, a soil nail wall *“may not be the most appropriate alternative.”* |
+| **3. Shotcrete Facing Details (Oct. 22 Plans vs. Reported Dec. 18 Revision)** | GeoKinetics' Apr. 7, 2025 report (p. 4) and Oct. 21, 2026 letter (p. 1) both recommend *“shotcrete and soil nails,”* and GSI's calcs cite `ACI 506.2` shotcrete — yet an in-person Dec. 15 viewing of the Oct. 22, 2026 plan set confirmed **zero shotcrete drawn on those sheets** (exposed `8"×8"×1/2"` plates; Dec. 23 Q&A reports Dec. 18 localized-shotcrete responses). | **FHWA Sec. 2.2.2 (p. 10) & Sec. 2.3 (p. 13):** Standard soil nail walls are **top-down excavations** requiring a continuous reinforced shotcrete initial facing (WWM + waler bars + vertical bars) plus a continuous structural final facing. **Sec. 7.6.7 (p. 217):** Nail-head plates, nuts, and washers require at least **2 in. of exterior concrete/shotcrete cover** (3 in. on the soil side) — not exposed exterior plates in a coastal marine environment. |
+| **4. Existing Precast Hilfiker Panels (50% Un-Nailed on Oct. 22 Plans)** | On the Oct. 22 plan set, ten nail rows spaced **4 ft vertically** across **2-ft-tall** 1990 Hilfiker precast panels (where the Nov. 6 Coastal filing, p. 3, notes *“several face panels showed evidence of detachment”*) leave **every other horizontal panel course (50% of panels) with zero nails** and no shotcrete bridging (Dec. 18 revision requested). | **FHWA Sec. 3.3.7c (p. 59):** Structural precast panels in soil nail walls use dedicated stud connectors or hoop rebar grouted with low-strength concrete backing; if panels are non-structural, *“the initial facing \[shotcrete\] requires adequate strengthening to resist the design loads.”* Existing-wall repair gets just **3 paragraphs** in 425 pages (**Sec. 2.4.5**, p. 19), warning the existing face must resist drilling without collapse and bearing plates *“may control the design.”* **VCA Plan Check #1 (Sheet C-09 #2)** already required punching-shear and flexural proof on existing panels. |
+| **5. Subsurface Voids, Grout Cracking & Hollow-Bar Coatings** | 2021 polyurethane foam was injected into voids behind the MSE wall (visible erupting in `Doc #29` Photos 509–511). Permit `BPCF-26-0077` describes *“281 epoxy-coated steel soil nails,”* while plans specify bare 40mm `TITAN 40/20` hollow bars with `0.47–0.56` w/c grout. | **FHWA Sec. 7.6.2 (p. 213):** *“The protection provided by the grout cover **cannot be relied upon in aggressive conditions** because some cracking of the grout must be expected.”* **Sec. 10.4.1 (pp. 267–268) & FHWA-CFL/TD-10-002 (pp. 9–10, 15, 37):** Rotary drilling inevitably damages epoxy/zinc coatings, primary cracks > 0.1 mm admit corrosive ions, couplers have thin grout cover, and open voids cause *“excessive grout loss”* (**Sec. 2.7.4**, p. 29). Standard neat grout w/c is `0.40–0.50` / SG 1.8–1.9 (**Sec. 3.2.3**, p. 38). |
+| **6. California Caltrans Standards (2022–Jan. 2026)** | GeoKinetics ran 2D limit-equilibrium `SLIDE` only, tested a **single composite corrosion sample** (`19–38 ft`), plans specify **20°** nail inclination, and the Dec. 2024 proposal includes only **5 proof tests** (< 1.8% of ~281–288 nails). | **Caltrans Soil Nail Walls (Jan. 2026):** Top-down excavation only (p. 1); *“Corrosive soil and groundwater”* & *“Groundwater table above toe”* = **Unfavorable** (p. 2); *“Utilities behind the wall”* & strict movement limits near structures = **Not Feasible** (p. 2); calls for finite-element deformation modeling (`Plaxis`/`FLAC`, p. 5); optimum inclination is **10°–15°** (p. 4); mandates **8% proof testing** (~23 nails, p. 6; FHWA minimum is **5%**, `Sec. 9.4.1b` p. 243). **Caltrans Corrosion Eval. (Mar. 2022, p. 3):** *“Do not take or combine composite or bulk samples from more than one soil type or formation.”* |
+
+## Where the “50-to-75-Year” Number Actually Came From — and Its Built-In Gate
+
+The 50-to-75-year figure in `FHWA-NHI-14-007` comes from **Equation 7.1** (Manual pp. 216 & 268): `X(μm) = 80 (μm/yr) × t`_(`f`)^(`0.8`), which calculates extra “sacrificial steel” thickness subtracted from a bare bar over a design life `t`_(`f`) of 50 to 75 years. Three critical limits built right into `FHWA-NHI-14-007` govern whether that equation can be used at all:
+
+1.  **It stops at the very first diamond of FHWA Figure 7.2 (p. 218):** Before anyone may use Class C sacrificial steel (the *only* corrosion protection FHWA recognizes as reliably available for rotary-drilled hollow bars, `Sec. 10.4.1`, p. 268), the soil must pass **all five limits in Table 7.2 (p. 211)** — including electrical resistivity **> 3,000 Ω-cm** — and the Owner must accept **High Risk Tolerance** (`Table 7.3`, p. 219). Where soil is aggressive (`≤ 3,000 Ω-cm`) *or* where failure could threaten homes or human safety (`Low Risk Tolerance`, `Sec. 7.7.2b`, p. 220), FHWA routes straight to **Class A corrugated PVC/HDPE Encapsulation** — and **Section 10.4.3 (p. 269)** concludes that hollow bars are *“not recommended.”*
+2.  **Equation 7.1 was calibrated on controlled MSE backfill, not corrosive coastal clay:** FHWA states explicitly on pp. 216 and 268 that Equation 7.1 comes from Fishman & Withiam (2011) for MSE walls *“where the aggressiveness of the fill can be controlled by setting acceptance criteria for fill quality,”* and assumes uniform corrosion in soils whose electro-chemical conditions do not change over time (p. 212). Meanwhile, **Section 7.9 (p. 223)** warns that marine/chloride-rich environments are *“Unusual Conditions”* that *“may not be suitable for soil nailing applications.”*
+3.  **Internal contradiction inside the City permit file (`PRR #1630`):** GeoKinetics' April 7, 2025 report (pp. 4–5) referenced the older **2003 FHWA ASD** method (`200% VTL` / `1.5 PTL`) rather than the current 2015 LRFD manual, stated on p. 3 that the measured 1,005 Ω-cm soil was *“not expected to have a high potential to corrode ferrous metals”* — even as the HOA's own `BPCF-26-0077` permit filing states the existing buried galvanized wire mats in that exact soil are *“experiencing advanced corrosion”* — and closed on p. 5 with: *“No other warranty, expressed or implied, is given.”*
+
+## Why Behind-Wall Drainage & Existing Precast Panels Make This Different From a Highway Cut
+
+In both `FHWA-NHI-14-007` (Sec. 2.3, p. 13) and **Caltrans Soil Nail Walls (Jan. 2026, p. 1)**, a conventional soil nail wall is excavated **top-down** from bare hillside soil. That top-down sequence allows crews to (a) pin continuous vertical **geocomposite strip drains** covering 10–20%+ of the bare soil face behind the wall and connect them to a gravel-wrapped toe underdrain (`Sec. 2.2.3` p. 11; `Sec. 6.9.3a` p. 190), and (b) spray a continuous **reinforced shotcrete facing** tied together with welded-wire mesh, waler bars, and vertical bearing bars across every nail head.
+
+Retrofitting an existing 35-year-old, 40-foot-tall Hilfiker precast MSE wall built across a natural coastal drainage (`PRR #1630` p. 3) cannot place strip drains behind the existing panels — and GSI's submitted plans neither add horizontal relief drains nor include the shotcrete facing GeoKinetics itself recommended in both April 2025 and October 2026. As VCA Code noted in its November 12, 2026 Plan Check #1 correction sheet (`Doc #2`, Sheets C-01, C-06, C-09, C-12), the plans still require GeoKinetics' written conformance letter, contractor instructions for drilling through existing welded-wire mesh mats, and two-way punching-shear and flexural calculations proving the aged panels can even carry concentrated soil-nail loads.
+
+## What “Potholing Every 25 Feet” Looks Like — And Who Bears the Excluded Cost
+
+The final sheet of the submitted structural plans viewed at Costa Mesa City Hall (`GSI #244209CA01`) notes **potholing every 25 feet** and keeping those locations exposed and monitored. On a 318-foot wall, that equals roughly **13 vertical vacuum-excavated holes** (8"–18" wide, 2–10+ ft deep) dug straight down from the **horizontal ground surface** — primarily in the six upslope backyards where 38-ft nails at 20° reach ~35.7 ft horizontally beneath patios, turf, and buried pipes (and/or along buried toe drains) — rather than into the vertical concrete wall face.
+
+[Open full-size illustrative potholing cross-section diagram](https://seabreezewall.org/assets/images/soil-nail-potholing-diagram.svg)
+
+- **Excluded from both proposals:** On page 4 (Scope Responsibility table) of the **Dec. 30, 2024 soil-nail contractor proposal**, both **Utilities Location** and **Potholing** are checked **Excluded**, and page 8 (`Item q`) assigns pre-mobilization utility locating to the Owner (HOA) while excluding potholing, removal, and relocation from the contractor's price (page 4 also conditions pricing on continuous unobstructed work). The **Feb. 11, 2026 civil engineering proposal (p. 4)** likewise excludes **Geophysical Utility Survey** and **Potholing**.
+- **Who pays & yard restoration (`CC&Rs Art. II § 7`, p. 11):** Because potholing is excluded by both vendors, the **Association (all 92 homeowners)** pays 100% of private utility locating, hydro-vac digging/monitoring (~13 holes), any utility relocation or rig standby, and restoring cut concrete patios, pavers, turf, and irrigation. In Southern California residential work, an illustrative homeowner estimate for ~13 tight-access backyard potholes plus monitoring and patio/landscape restoration is **$15,000–$45,000+** before any utility relocation or rig standby *(homeowner estimate; no vendor potholing quote has been published by the Board)*.
+- **Caltrans warning (Jan. 2026, pp. 2 & 6):** Caltrans lists *“Utilities behind the wall and within the soil nails reinforced zone”* as a condition where soil nail walls are **not feasible** and requires at least **2.5 ft clearance** between nails and buried utilities.
+
+## Verbatim Federal & State Reference Citations (Included in Doc #30)
+
+- **`FHWA-NHI-14-007`, Sec. 10.4.3 (Manual p. 269 / PDF p. 309):** *“(2) Use Table 7.2 to classify soil as non-aggressive or aggressive, based on results of corrosion testing as described in Chapters 4 and 7. If the soil is classified as aggressive, the use of HBSNs is not recommended.”*
+- **`FHWA-NHI-14-007`, Tables 7.1 & 7.2 (Manual p. 211 / PDF p. 251):** Non-aggressive soil requires Electrical Resistivity **> 3,000 Ω-cm** (`AASHTO T-288`), 5.0 < pH < 10, Sulfates < 200 ppm, Chlorides < 100 ppm, Organics < 1%; `700–2,000 Ω-cm` is classified **“Corrosive.”**
+- **`FHWA-NHI-14-007`, Sec. 7.6.2 (Manual p. 213 / PDF p. 253):** *“The protection provided by the grout cover cannot be relied upon in aggressive conditions because some cracking of the grout must be expected to occur.”*
+- **`FHWA-NHI-14-007`, Sec. 6.9.1 (Manual pp. 188–189 / PDF pp. 228–229):** *“Soil nail wall facings are assumed to be relatively lightly loaded and therefore lightly reinforced, and are not designed to resist hydrostatic forces. It is assumed that incidental water behind the wall face will be handled by the strip drains.”*
+- **`FHWA-NHI-14-007`, Sec. 9.4.1b (Manual p. 243 / PDF p. 283):** *“Proof tests are conducted during construction on a minimum of 5 percent of the total production nails that are installed... Verification tests should not be counted towards the minimum of 5 percent.”*
+- **`FHWA-CFL/TD-10-002`, Ch. 7 Conclusion 1 (Manual p. 37 / PDF p. 49):** *“From the photos in Figure 1 it is apparent that damage to epoxy coatings is inevitable due to the rotary ‘whipping’ action of HBSNs during installation.”*
+- **`Caltrans Geotechnical Manual — Soil Nail Walls` (Jan. 2026, pp. 1, 2, 4, 5, 6):** Top-down excavation only; corrosive soil & groundwater above toe listed as *Unfavorable*; utilities in nail zone & strict movement limits listed as *Not Feasible*; optimum nail inclination `10°–15°`; **8 percent** proof-test nails required.
+- **`Caltrans Geotechnical Manual — Corrosion Evaluation` (Mar. 2022, p. 3):** *“Do not take or combine composite or bulk samples from more than one soil type or formation.”*
+
+**Source & Correction Note:** Compiled strictly from public-domain U.S. Department of Transportation (FHWA) and California Department of Transportation (Caltrans) technical publications alongside City of Costa Mesa public records (`PRR #1630`, Dec. 7, 2026) and the Dec. 15, 2026 in-person `H&S Code § 19851` plan viewing. Earlier summaries on this site cited `FHWA Table 3.9` (< 2,000 Ω-cm) from the superseded 2003 GEC 7 edition; all site references have been tightened to the current 2015 `FHWA-NHI-14-007` citations (Tables 7.1–7.3, > 3,000 Ω-cm non-aggressive / 700–2,000 Ω-cm corrosive, and Section 10.4.3). Independent homeowner summary — not licensed engineering or legal advice.
+
+[← Back to home page & all 37 public records](https://seabreezewall.org/)  ·  [See Nov. 30 Financials & Cost Per Home →](https://seabreezewall.org/#action-hub)
+
+---
+
+Independent homeowner informational resource, compiled from public agency records and HOA disclosures by Randall L. Beard, California Seabreeze homeowner (rb@varx1.com). Not an official website of California Seabreeze Community Association or Regent Association Services. Nothing on this site is legal, engineering, or financial advice.
+
+- This page for people: https://seabreezewall.org/fhwa-fact-check/
+- Home (Markdown): https://seabreezewall.org/index.md
+- Guide for AI assistants: https://seabreezewall.org/llms.txt
+- Whole site in one text file: https://seabreezewall.org/llms-full.txt
+
+---
+
+<!-- SOURCE: court-record/index.md -->
+# What the court record shows about the wall
+
+*Orange County Superior Court · Case No. 30-2013-00686158 · Public Record*
+
+The Association sued its downhill neighbors over this wall in 2013, settled in 2017, finalized a follow-up settlement on November 29, 2023, and dismissed the case with prejudice in December 2023. The court file is public. Here is what it says, paired with the Association's own January and March 2024 owner disclosures.
+
+**How to read this page:** Everything in quotation marks is copied from a document filed in the public court file (with its docket "ROA" number) or from the Association's own owner-wide disclosures sent to all 92 homes. Anyone can read the docket for free and buy copies on the [Orange County Superior Court website](https://www.occourts.org/online-services/case-access). The last two sections are one homeowner's questions and opinion, and are marked that way. This page is not legal advice. The file shows that the 2017 agreement was amended later; those amendments are not attached to the public court filings read so far, so final terms may differ from the 2017 text quoted here.
+
+## The short version
+
+- **The stated cause was drainage.** The Association's case was that a collapsed drainage ditch below the wall let storm water undermine it.
+- **The settlement money was set aside for the wall and the ditch.** The 2017 agreement dedicated the main fund exclusively to those repairs, and the Association's January 2024 owner disclosure states the November 29, 2023 final settlement funded the repairs approved by the Coastal Commission in February 2022. *Clarification from the Coastal Commission's own file:* [CDP No. 5-18-0324](https://documents.coastal.ca.gov/reports/2022/2/Th10a/Th10a-2-2022-report.pdf) (approved with conditions Feb. 10, 2022, p. 2) approved **drainage replacement, habitat restoration, and Coastal Zone access to the wall** — not structural Hilfiker wall repairs, which lie outside the Coastal Zone in Costa Mesa.
+- **Costs above the settlement fall on the Association.** The 2017 agreement says so in plain words — while expressly preserving claims against the Association's own consultants and contractors (Section 7.A.4).
+- **The repair plan in the court file is not the plan on the table today.** The file describes a 2015 fixed-price drainage/wall plan, then a 2020–2022 revised drainage plan (leading to Coastal Commission [CDP No. 5-18-0324](https://documents.coastal.ca.gov/reports/2022/2/Th10a/Th10a-2-2022-report.pdf) for a 170-foot subsurface drainpipe, gravel swale, rip-rap dissipator, and Coastal Zone access to the wall), and the Association's [March 2024 owner disclosure](https://seabreezewall.org/downloads/HOA-Disclosure-Regarding-Hilfiker-Wall-2024-03.pdf) reported its engineers concluded "the wall cannot be repaired" and recommended a caisson wall or "backfilling to support the wall with earth." The current contract is for soil nails.
+- **The land below the wall has a new owner.** It was sold in 2023 to the Mountains Recreation and Conservation Authority (MRCA). The Association's January 2024 owner disclosure states it entered an access agreement with MRCA for the 2022-approved wall and drainage repairs — distinct from the 32,000 sq. ft. 2026 emergency soil-nail clearing.
+
+## Timeline from the court file & owner disclosures
+
+- **November 7, 2013.** The Association files suit against Newport Banning Ranch LLC (owner of the land below the wall), Olen Properties Corp., OCR Capital Corp. and AA Storage LLC. Other business-park owners uphill of the ditch are later brought in by cross-complaint.
+- **November 13, 2015.** The court approves a first, smaller settlement with one group of those owners (described in ROA 1302).
+- **February 7, 2017.** The remaining parties sign a conditional Settlement Agreement and Mutual Release. It is attached as Exhibit A to a filing of February 8, 2017 (ROA 1130). The court pauses the case while the Association seeks permits.
+- **2017 to 2022.** The trial date is postponed repeatedly while permits are pursued from the City, the County, and the Coastal Commission.
+- **February 10, 2022 — Coastal Commission CDP No. 5-18-0324 (Drainage & Access, Not Structural Wall Repair).** The July 1, 2022 Joint Status Conference Statement (ROA 1302) states: "In February, 2022, the Coastal Commission approved the application for the drainage facility and Hilfiker wall repairs" (date echoed in the Association's August 31, 2022 Resolution and January 2024 owner disclosure). However, the official Coastal Commission [Staff Report for CDP No. 5-18-0324](https://documents.coastal.ca.gov/reports/2022/2/Th10a/Th10a-2-2022-report.pdf) (Item Th10a, Consent Calendar, Approved With Conditions; [Exhibits & Plans](https://documents.coastal.ca.gov/reports/2022/2/Th10a/Th10a-2-2022-exhibits.pdf)) clarifies what was actually approved: removing ~105 ft. of damaged V-ditch, installing a 170-foot subsurface drainpipe, a 10' × 30' gravel swale, a 208 sq. ft. rock rip-rap energy dissipator, 225 cu. yds. of fill, and 3:1 native habitat restoration with 5-year monitoring. Page 2 explicitly states that minor erosion-guard work at the base of the Hilfiker wall "is located just outside of the Coastal Zone within the City of Costa Mesa and is not a part of this project," while *access* through the Coastal Zone to perform that earthwork was covered. Issuance was subject to prior-to-issuance conditions (revised final plans, 5-year restoration plan, signed acknowledgment) and a 2-year expiration (February 10, 2024) if development had not commenced unless extended (Standard Condition 2, pp. 4–5).
+- **July 1 & July 6, 2022.** The joint statement reports "an increase in anticipated construction costs" and a "shortfall in funds needed to construct the drainage structure" (ROA 1302). Five days later, Olen/OCR/Mesa West file a separate statement objecting to reopening the 2017 terms (ROA 1305) — three weeks before the Association's July 28, 2022 member vote for a $750,000 bank loan and special assessment failed quorum.
+- **June 30, 2023.** A later joint statement (ROA 1323) says the defendants "have not agreed to payment of any additional sums." It also reports: "Recently, NBR sold its property where the failed V-ditch is located to Mountains Recreation and Conservation Authority."
+- **November 29, 2023.** Per the Association's January 2024 Litigation Disclosure Statement to owners, all parties finalized a settlement "to fund the repairs approved by the Coastal Commission, including the required environmental monitoring and habitat restoration," paid all funds due, and the Association entered an access agreement with MRCA to perform those repairs and maintain the wall and drainage facility.
+- **December 28, 2023.** The Association files a request to dismiss its complaint with prejudice (ROA 1353). "With prejudice" means the claims cannot be filed again.
+- **March 2024.** After clearing vegetation and debris exposed severe wall distress, the Association sends all owners its [March 2024 Disclosure Regarding Hilfiker Wall](https://seabreezewall.org/downloads/HOA-Disclosure-Regarding-Hilfiker-Wall-2024-03.pdf) stating engineers concluded "that the wall cannot be repaired," recommending a caisson wall or "backfilling to support the wall with earth," and warning that "the settlement proceeds will not be enough" so "a bank loan or an emergency special assessment will be necessary."
+
+## What the 2017 agreement says
+
+From the Settlement Agreement and Mutual Release, ROA 1130, Exhibit A. "CSCA" is the Association.
+
+- **What the dispute was about.** "CSCA claims and/or alleges that a portion of the V-ditch has collapsed, diverting storm water runoff and undermining the Retaining Wall." (Joint Stipulation filed August 25, 2017, ROA 1174, paragraph 4.)
+- **The total.** Settlement Funds of $541,000 from all sides, including $119,000 from the Association itself. (Section 3.)
+- **A dedicated repair fund.** $485,000 was to go into an account "irrevocably dedicated exclusively to pay for the Wall/V-Ditch Repairs." Any unused sums "will revert to the Parties in proportion to their original contributions." (Section 3.A.)
+- **An accounting.** The Association must document what it spends from that fund, and the other parties may ask for an accounting within 10 business days. (Section 3.A.)
+- **A specific plan at a fixed price.** The repairs were those in "the February 2015 repair plan submitted by Applied Consultants," and "Applied Consultants has agreed to perform its portion of the Wall/V-Ditch Repairs on a fixed price basis." (Sections 3.A and 4.A.)
+- **Who pays if it costs more.** "any and all costs to complete the Wall/V-Ditch Repairs in excess of the Settlement Funds shall be CSCA's sole responsibility." (Section 4.A.2.)
+- **Future repairs — and contractor carve-out.** After the others pay, the Association "shall be solely responsible for any future repairs to the Retaining Wall" (Section 4.E). However, claims against the Association's own consultants and contractors are expressly *not* released (Section 7.A.4).
+- **Ditch upkeep.** After the repairs, four parties, the Association among them, share the yearly cost ($1,200/year) of maintaining the V-ditch. (Section 5.)
+
+## Three repair plans (and the March 2024 engineer options)
+
+1.  **2015: wall and V-ditch repair.** The February 2015 Applied Consultants plan named in the settlement, at a fixed price.
+2.  **2020–2022: the "New Repair Plan" & CDP No. 5-18-0324 (Drainage & Access).** The July 2022 court statement says conditions had changed, "including the actual water course moving away from the Wall and towards the river," and that the new plan "will involve less hardscape and provide for a bioengineered solution instead." (ROA 1302.) The Coastal Commission's [February 10, 2022 approval (CDP No. 5-18-0324)](https://documents.coastal.ca.gov/reports/2022/2/Th10a/Th10a-2-2022-report.pdf) approved the subsurface drainpipe, gravel swale, rip-rap dissipator, native habitat restoration, and Coastal Zone access — while explicitly noting (p. 2) that the retaining wall itself sits outside the Coastal Zone in Costa Mesa and was not part of that Coastal permit.
+3.  **March 2024: caisson wall or earth backfill.** The Association's [March 2024 owner disclosure](https://seabreezewall.org/downloads/HOA-Disclosure-Regarding-Hilfiker-Wall-2024-03.pdf) reported its soils, civil, and structural engineers concluded the wall could not be repaired and recommended "building a new wall supported by caissons to cover the existing wall or, alternatively, backfilling to support the wall with earth."
+4.  **Today: soil nails.** The Association signed a $1,005,150 soil-nail contract on December 30, 2024 and described it in its December 3, 2026 FAQ. This method is not described in the court documents read so far or in the March 2024 owner disclosure.
+
+## What the public file does not show
+
+- The written amendments to the 2017 agreement (including the November 29, 2023 final resolution). The 2022 and 2023 court statements say one addendum was signed and a second was being negotiated.
+- What each party finally paid (the Association's ledger shows $642,020 received in Jan–Feb 2024, plus a $2,621.54 deposit in Aug 2025), and whether the dedicated-fund / reverter terms survived.
+- A complete line-by-line accounting of how the settlement funds were applied across drainage and engineering expenses ($885.28 balance as of late 2026; Dec. 23 Q&A states funds were used for drainage/repair work as allowed by the agreement), the full terms of the 2023/2024 MRCA Access Agreement, and whether [CDP No. 5-18-0324](https://documents.coastal.ca.gov/reports/2022/2/Th10a/Th10a-2-2022-report.pdf) ever satisfied its prior-to-issuance conditions or was extended past its February 10, 2024 two-year expiration date.
+
+## Questions for the Board (one homeowner's questions)
+
+1.  **Is the drainage being fixed?** The Association's own case was that the failed V-ditch undermined the wall, and the February 2022 Coastal Commission approval ([CDP No. 5-18-0324](https://documents.coastal.ca.gov/reports/2022/2/Th10a/Th10a-2-2022-report.pdf)) was strictly for drainage replacement and Coastal Zone access — not structural wall repairs. Does the current soil-nail contract repair the ditch and drainage, and if not, what is the plan and budget for it?
+2.  **Do the permits match the design?** Because CDP No. 5-18-0324 covered drainage and access (with a two-year expiration of February 10, 2024 if uncommenced) rather than structural wall repairs, and the January 2024 disclosure ties the MRCA access agreement to those 2022 drainage/erosion repairs, which current permits and written MRCA permissions cover the 2026 soil-nail work and 32,000 sq. ft. preserve clearing?
+3.  **Where is the accounting?** The other parties to the 2017 settlement were given the right to a documented accounting of the repair fund within 10 business days. Owners should see the same accounting.
+4.  **What do the 2018–2023 amendments say?** Owners are being asked to fund everything the settlement does not cover. They should be able to review the final spending terms and use restrictions.
+5.  **Are contractor/consultant claims being preserved?** Section 7.A.4 carved out claims against the Association's own consultants and contractors — relevant ahead of the three-year mark from the January 23, 2024 Zimprich engineering warning.
+
+## A better order of work (opinion)
+
+The court file answers one question for good: no downhill neighbor is expected to pay for this wall. In my opinion that makes the order of the next steps matter more, and I would ask the Board to take them in this order.
+
+1.  **Publish the accounting** of the settlement funds and the final settlement spending restrictions to all owners.
+2.  **Get an independent engineering review** that starts with the drainage and compares the soil-nail plan with the alternatives recommended in March 2024, including an [earth buttress with MRCA as a partner](https://seabreezewall.org/funding/).
+3.  **Put the financing to a member vote** once owners have the numbers.
+
+**Corrections.** If anything on this page is wrong, write to me and I will correct it. [Contact](https://seabreezewall.org/contact/).
+
+[← Back to home page](https://seabreezewall.org/)
+
+---
+
+Independent homeowner informational resource, compiled from public agency records and HOA disclosures by Randall L. Beard, California Seabreeze homeowner (rb@varx1.com). Not an official website of California Seabreeze Community Association or Regent Association Services. Nothing on this site is legal, engineering, or financial advice.
+
+- This page for people: https://seabreezewall.org/court-record/
+- Home (Markdown): https://seabreezewall.org/index.md
+- Guide for AI assistants: https://seabreezewall.org/llms.txt
+- Whole site in one text file: https://seabreezewall.org/llms-full.txt
+
+---
+
+<!-- SOURCE: about/index.md -->
+# About this site
+
+*About*
+
+An independent homeowner resource on the California Seabreeze hillside retaining wall in Costa Mesa.
+
+## Who runs it
+
+seabreezewall.org is put together by **Randall L. Beard**, a homeowner in the California Seabreeze community in Costa Mesa, California. It is a personal effort by one homeowner.
+
+## My own stake
+
+I have a personal stake in this, and you should know it. Like every owner, I would pay my share of the repair cost, which I estimate at $20,000 to $30,000 per home. My home is not one of the 6 homes above the wall, so my house is not at risk if the wall moves; my stake is the same financial one every other homeowner has.
+
+## Why it exists
+
+The community's 318-foot, 45-foot-tall Hilfiker retaining wall needs repair, and the HOA has signed a $1,005,150 repair contract. The decisions being made now affect what every one of the 92 homeowners may pay, and the California Coastal Commission heard the emergency coastal permit on December 10, 2026. The HOA Board meets on December 16, 2026. This site puts the public records in one place so every owner can read the source documents and reach their own conclusions before the Board meets.
+
+## Where the information comes from
+
+Everything here is drawn from public agency records and HOA disclosures: the City of Costa Mesa building permit file (BPCF-26-0077), the California Coastal Commission emergency permit (G-5-26-0109) and staff report for agenda item Th8, Orange County Public Works CPRA #26-8656 releases, published FHWA/Caltrans manuals, owner-wide HOA notices/FAQs, and posted 2024 engineering reports (no confidential member-records production pages are published).
+
+## What this site is not
+
+This is not an official website of the California Seabreeze Community Association or of Regent Association Services, and it does not speak for the Board. If you see a mistake, please [send a correction](https://seabreezewall.org/contact/). Corrections are welcome.
+
+---
+
+Independent homeowner informational resource, compiled from public agency records and HOA disclosures by Randall L. Beard, California Seabreeze homeowner (rb@varx1.com). Not an official website of California Seabreeze Community Association or Regent Association Services. Nothing on this site is legal, engineering, or financial advice.
+
+- This page for people: https://seabreezewall.org/about/
+- Home (Markdown): https://seabreezewall.org/index.md
+- Guide for AI assistants: https://seabreezewall.org/llms.txt
+- Whole site in one text file: https://seabreezewall.org/llms-full.txt
+
+---
+
+<!-- SOURCE: contact/index.md -->
+# Contact
+
+*Contact*
+
+Questions, corrections and documents are welcome.
+
+## Email
+
+Write to **Randall L. Beard** at [rb@varx1.com](mailto:rb@varx1.com?subject=seabreezewall.org). Please put "seabreezewall.org" in the subject line so your message is easy to find.
+
+## Corrections and new documents
+
+If anything on this site is wrong or out of date, please say which page or document it is and what the correct information is, with a source if you have one. If you have a public record about the wall that is not posted here, such as a permit, a Board letter or an engineering report, you are welcome to send it for review before it is added.
+
+## Talk with neighbors
+
+Homeowners discuss the wall, vote in neighbor polls, and ask questions under their name or completely anonymously (Anonymous Participation is enabled) in the [California Seabreeze Community Facebook group](https://www.facebook.com/groups/cabreeze).
+
+## Contact the agencies directly
+
+The California Coastal Commission heard the emergency coastal permit (agenda item Th8, permit G-5-26-0109) on December 10, 2026. Questions about the permit go to the Commission's analyst, <Vince.Lee@coastal.ca.gov>, and the South Coast District Office can be reached at <southcoast@coastal.ca.gov> or (562) 590-5071. The HOA Board meets December 16, 2026 at 6:00 PM at the Greenleaf Park Clubhouse.
+
+---
+
+Independent homeowner informational resource, compiled from public agency records and HOA disclosures by Randall L. Beard, California Seabreeze homeowner (rb@varx1.com). Not an official website of California Seabreeze Community Association or Regent Association Services. Nothing on this site is legal, engineering, or financial advice.
+
+- This page for people: https://seabreezewall.org/contact/
+- Home (Markdown): https://seabreezewall.org/index.md
+- Guide for AI assistants: https://seabreezewall.org/llms.txt
+- Whole site in one text file: https://seabreezewall.org/llms-full.txt
+
+---
+
+<!-- SOURCE: privacy/index.md -->
+# Privacy
+
+*Privacy*
+
+Short version: this site counts visits anonymously and does not collect, store or sell any information about you.
+
+## What this site collects
+
+Almost nothing. There are no accounts, no sign-up forms, no comment boxes, and no advertising or tracking cookies. You can read every page and download every document without giving any information.
+
+## Visit counts
+
+To see how many people visit and which pages and documents are read, the site uses [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/). It counts page visits anonymously: it sets no cookies, does not use your IP address to identify you, and does not follow you to other websites. The numbers are only seen as totals, such as visits per day, the most-read pages and the referring site (for example, Facebook).
+
+## Hosting
+
+The site is hosted on GitHub Pages and delivered through Cloudflare. Like any web host, their servers may record basic technical information such as your IP address when your browser requests a page, for security and to keep the service running. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Cloudflare's privacy policy](https://www.cloudflare.com/privacypolicy/).
+
+## Embedded videos and outside links
+
+Links to external sites (such as Facebook, USDOT, or the Coastal Commission) take you to those sites, which have their own policies.
+
+## Email
+
+If you email <rb@varx1.com>, your message and address are used only to reply to you and are never shared, sold or added to a mailing list.
+
+*Last updated December 5, 2026.*
+
+---
+
+Independent homeowner informational resource, compiled from public agency records and HOA disclosures by Randall L. Beard, California Seabreeze homeowner (rb@varx1.com). Not an official website of California Seabreeze Community Association or Regent Association Services. Nothing on this site is legal, engineering, or financial advice.
+
+- This page for people: https://seabreezewall.org/privacy/
+- Home (Markdown): https://seabreezewall.org/index.md
+- Guide for AI assistants: https://seabreezewall.org/llms.txt
+- Whole site in one text file: https://seabreezewall.org/llms-full.txt
